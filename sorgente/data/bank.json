@@ -41876,7 +41876,7 @@
   "opts": [
    "Con ponti salini tra una corona di lisine attorno all'eme e residui del c1",
    "Con un ponte disolfuro temporaneo tra due cisteine vicine ai due gruppi eme",
-   "Con il coenzima Q, che fa da ponte idrofobico tra i due gruppi eme",
+   "Con il coenzima Q, che si inserisce tra i due e fa da ponte idrofobico tra i gruppi eme",
    "Con un legame covalente tra i gruppi vinilici dei due gruppi eme",
    "Con interazioni idrofobiche tra le code isopreniche dei due eme"
   ],
@@ -41914,7 +41914,7 @@
   "opts": [
    "La respirazione riparte: gli elettroni entrano dal complesso II nel Q, a valle del blocco",
    "Non succede nulla: il succinato deve prima formare NADH, che resta bloccato al complesso I",
-   "La respirazione riparte, ma senza pompare protoni perché il complesso III è spento",
+   "La respirazione riparte, ma senza pompare protoni perché il complesso III resta spento dal rotenone",
    "Riparte solo la glicolisi: il succinato viene trasformato in piruvato nel citosol",
    "Il consumo di O₂ aumenta, ma il rotenone viene spiazzato dal complesso I"
   ],
@@ -42047,7 +42047,7 @@
   "opts": [
    "Sono idrofobiche e formano una faccia apolare con cui due eliche si avvolgono l'una sull'altra",
    "Sono cisteine che formano i ponti disolfuro covalenti tra due eliche vicine dello stesso filamento",
-   "Sono glicine che, essendo piccole, permettono alle eliche di stare vicine al centro",
+   "Sono glicine che, essendo molto piccole, permettono alle due eliche di stare vicinissime al centro",
    "Sono cariche e formano ponti salini con l'acqua sulla superficie esterna dell'elica",
    "Sono proline che interrompono l'elica a ogni giro, permettendo il superavvolgimento"
   ],
@@ -42085,7 +42085,7 @@
   "opts": [
    "Si riducono i ponti disolfuro della cheratina e se ne formano di nuovi con un ossidante",
    "Si idrolizzano i legami peptidici della cheratina e poi si risaldano con il calore del phon",
-   "Si rompono i legami a idrogeno della tripla elica con l'urea concentrata",
+   "Si rompono i legami a idrogeno della tripla elica della cheratina con l'urea molto concentrata",
    "Si formano nuovi legami crociati di allisina grazie alla lisil ossidasi",
    "Si denatura la cheratina con il calore e la si lascia ripiegare da sola"
   ],
@@ -42353,7 +42353,7 @@
    "Hanno molti più legami crociati covalenti, quindi resistono meglio alle forti trazioni della crescita rapida",
    "Non sono glicosilati, quindi legano meno acqua e formano fibre più compatte e sottili",
    "Non richiedono la vitamina C per maturare, che nel feto è carente fino alla nascita",
-   "Sono resistenti a collagenasi e gelatinasi, quindi restano stabili per tutto lo sviluppo"
+   "Sono resistenti a collagenasi e gelatinasi, quindi restano stabili e intatti per tutto lo sviluppo fetale"
   ],
   "ans": 0,
   "why": "I FACIT (Fibril Associated Collagens with Interrupted Triple helices, tipi 9, 12, 14) hanno tratti globulari che disturbano l'ordine testa-coda: le fibre sono più elastiche e vengono rimodellate facilmente; sono degradati dalla gelatinasi.",
@@ -42369,7 +42369,7 @@
   "q": "Nella gliceraldeide 3-fosfato deidrogenasi, a che cosa serve il dominio piatto fatto quasi solo di foglietti β?",
   "opts": [
    "A formare il contatto con un'altra catena polipeptidica",
-   "A legare il NAD⁺ nella tasca idrofobica centrale",
+   "A legare il NAD⁺ nella tasca idrofobica centrale dell'enzima",
    "A ancorare l'enzima alla membrana plasmatica",
    "A legare il substrato fosforilato con le sue lisine basiche",
    "A cambiare conformazione quando si lega l'ATP"
@@ -42655,7 +42655,7 @@
   "opts": [
    "Lo ione metallico del sito attivo permette all'acqua di attaccare il carbonile",
    "Lo ione metallico forma un intermedio acil-enzima stabile con il carbonile del legame",
-   "Una cisteina del sito attivo attacca il carbonile come nucleofilo",
+   "Una cisteina del sito attivo attacca il carbonile come nucleofilo, come nelle serin proteasi",
    "Due aspartati attivano l'acqua senza bisogno di alcun metallo",
    "Lo ione metallico ossida il legame peptidico e lo spezza"
   ],
@@ -42939,7 +42939,7 @@
   "q": "Perché un eccesso di substrato può spiazzare l'ametopterina dalla diidrofolato reduttasi, ma non il DIPF dall'acetilcolinesterasi?",
   "opts": [
    "L'ametopterina è un inibitore competitivo reversibile; il DIPF lega in modo covalente la serina del sito attivo",
-   "L'ametopterina lega un sito allosterico lontano; il DIPF compete con l'acetilcolina nel sito attivo",
+   "L'ametopterina lega un sito allosterico lontano dal sito attivo; il DIPF compete con l'acetilcolina nel sito attivo",
    "L'ametopterina è un inibitore incompetitivo; il DIPF è un inibitore misto che abbassa soltanto la Vmax dell'enzima",
    "L'ametopterina viene idrolizzata dalla reduttasi; il DIPF non viene riconosciuto da alcuna esterasi",
    "L'ametopterina lega solo il complesso ES; il DIPF lega solo l'enzima libero, senza substrato"
@@ -42959,7 +42959,7 @@
   "opts": [
    "Inverte la configurazione del C1' da α a β, quella presente nei nucleotidi",
    "Toglie il fosfato in 5', che verrà riaggiunto solo dopo la sintesi dell'IMP",
-   "Riduce il C2' e trasforma il ribosio in desossiribosio per il DNA",
+   "Riduce il C2' e trasforma subito il ribosio in desossiribosio per la sintesi del DNA",
    "Sposta il pirofosfato dal C1' al C5' del ribosio, attivandolo",
    "Isomerizza il ribosio 5-fosfato a ribulosio 5-fosfato"
   ],
@@ -42977,7 +42977,7 @@
   "q": "Quale tappa della sintesi de novo delle purine, a differenza della chiusura dell'anello a 5 termini, non richiede ATP?",
   "opts": [
    "La chiusura dell'anello a 6 termini da parte della IMP cicloidrolasi",
-   "L'aggiunta dell'intera glicina alla 5-fosforibosilamina",
+   "L'aggiunta dell'intera molecola di glicina alla 5-fosforibosilamina da parte della GAR sintetasi",
    "Il trasferimento dell'ammino della glutammina al FGAR",
    "L'aggiunta dell'intero aspartato al CAIR",
    "La carbossilazione dell'aminoimidazolo ribonucleotide (AIR) da parte della carbossilasi"

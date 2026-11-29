@@ -94,7 +94,7 @@ q("u1129-008", C, "a", "93", "Nel complesso I il NADH cede due elettroni insieme
 q("u1129-009", C, "l", "97", "Come si avvicinano il citocromo c e il citocromo c1 per scambiarsi l'elettrone?", [
   "Con ponti salini tra una corona di lisine attorno all'eme e residui del c1",
   "Con un ponte disolfuro temporaneo tra due cisteine vicine ai due gruppi eme",
-  "Con il coenzima Q, che fa da ponte idrofobico tra i due gruppi eme",
+  "Con il coenzima Q, che si inserisce tra i due e fa da ponte idrofobico tra i gruppi eme",
   "Con un legame covalente tra i gruppi vinilici dei due gruppi eme",
   "Con interazioni idrofobiche tra le code isopreniche dei due eme",
   ], 0,
@@ -114,7 +114,7 @@ q("u1129-010", C, "h", "104", "In mitocondri che ossidano malato (quindi NADH) s
 q("u1129-011", C, "h", "104", "Mitocondri bloccati con rotenone non consumano più O₂. Se aggiungi succinato, che cosa succede?", [
   "La respirazione riparte: gli elettroni entrano dal complesso II nel Q, a valle del blocco",
   "Non succede nulla: il succinato deve prima formare NADH, che resta bloccato al complesso I",
-  "La respirazione riparte, ma senza pompare protoni perché il complesso III è spento",
+  "La respirazione riparte, ma senza pompare protoni perché il complesso III resta spento dal rotenone",
   "Riparte solo la glicolisi: il succinato viene trasformato in piruvato nel citosol",
   "Il consumo di O₂ aumenta, ma il rotenone viene spiazzato dal complesso I",
   ], 0,
@@ -190,7 +190,7 @@ q("u1129-017", C, "m", "35", "Perché la seta non si può allungare ma resta fle
 q("u1129-018", C, "a", "35", "Nell'α-cheratina si ripete un'unità di sette residui (a b c d e f g). Che ruolo hanno le posizioni a e d?", [
   "Sono idrofobiche e formano una faccia apolare con cui due eliche si avvolgono l'una sull'altra",
   "Sono cisteine che formano i ponti disolfuro covalenti tra due eliche vicine dello stesso filamento",
-  "Sono glicine che, essendo piccole, permettono alle eliche di stare vicine al centro",
+  "Sono glicine che, essendo molto piccole, permettono alle due eliche di stare vicinissime al centro",
   "Sono cariche e formano ponti salini con l'acqua sulla superficie esterna dell'elica",
   "Sono proline che interrompono l'elica a ogni giro, permettendo il superavvolgimento",
   ], 0,
@@ -210,7 +210,7 @@ q("u1129-019", C, "a", "35–36", "Quale abbinamento sul senso di avvolgimento �
 q("u1129-020", C, "m", "36", "Su che cosa si basa la permanente dei capelli?", [
   "Si riducono i ponti disolfuro della cheratina e se ne formano di nuovi con un ossidante",
   "Si idrolizzano i legami peptidici della cheratina e poi si risaldano con il calore del phon",
-  "Si rompono i legami a idrogeno della tripla elica con l'urea concentrata",
+  "Si rompono i legami a idrogeno della tripla elica della cheratina con l'urea molto concentrata",
   "Si formano nuovi legami crociati di allisina grazie alla lisil ossidasi",
   "Si denatura la cheratina con il calore e la si lascia ripiegare da sola",
   ], 0,
@@ -360,7 +360,7 @@ q("u1129-034", C, "a", "44", "Perché nell'embrione e nella pelle del feto preva
   "Hanno molti più legami crociati covalenti, quindi resistono meglio alle forti trazioni della crescita rapida",
   "Non sono glicosilati, quindi legano meno acqua e formano fibre più compatte e sottili",
   "Non richiedono la vitamina C per maturare, che nel feto è carente fino alla nascita",
-  "Sono resistenti a collagenasi e gelatinasi, quindi restano stabili per tutto lo sviluppo",
+  "Sono resistenti a collagenasi e gelatinasi, quindi restano stabili e intatti per tutto lo sviluppo fetale",
   ], 0,
   "I FACIT (Fibril Associated Collagens with Interrupted Triple helices, tipi 9, 12, 14) hanno tratti globulari che disturbano l'ordine testa-coda: le fibre sono più elastiche e vengono rimodellate facilmente; sono degradati dalla gelatinasi.",
   src=BI)
@@ -368,7 +368,7 @@ q("u1129-034", C, "a", "44", "Perché nell'embrione e nella pelle del feto preva
 # ── Biochimica I: struttura terziaria e folding (p. 46–60) ─────────────────
 q("u1129-035", "d3-terziaria", "m", "46–47", "Nella gliceraldeide 3-fosfato deidrogenasi, a che cosa serve il dominio piatto fatto quasi solo di foglietti β?", [
   "A formare il contatto con un'altra catena polipeptidica",
-  "A legare il NAD⁺ nella tasca idrofobica centrale",
+  "A legare il NAD⁺ nella tasca idrofobica centrale dell'enzima",
   "A ancorare l'enzima alla membrana plasmatica",
   "A legare il substrato fosforilato con le sue lisine basiche",
   "A cambiare conformazione quando si lega l'ATP",

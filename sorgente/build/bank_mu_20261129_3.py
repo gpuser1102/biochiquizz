@@ -7,7 +7,7 @@ BM = "Biologia molecolare"
 q("u1129-201", "bm8-denovo", "a", "lezione 8", "Oltre a trasferire l'ammino della glutammina, che cosa cambia l'amidotransferasi sul ribosio del PRPP?", [
   "Inverte la configurazione del C1' da α a β, quella presente nei nucleotidi",
   "Toglie il fosfato in 5', che verrà riaggiunto solo dopo la sintesi dell'IMP",
-  "Riduce il C2' e trasforma il ribosio in desossiribosio per il DNA",
+  "Riduce il C2' e trasforma subito il ribosio in desossiribosio per la sintesi del DNA",
   "Sposta il pirofosfato dal C1' al C5' del ribosio, attivandolo",
   "Isomerizza il ribosio 5-fosfato a ribulosio 5-fosfato",
   ], 0,
@@ -16,7 +16,7 @@ q("u1129-201", "bm8-denovo", "a", "lezione 8", "Oltre a trasferire l'ammino dell
 
 q("u1129-202", "bm8-denovo", "m", "lezione 8", "Quale tappa della sintesi de novo delle purine, a differenza della chiusura dell'anello a 5 termini, non richiede ATP?", [
   "La chiusura dell'anello a 6 termini da parte della IMP cicloidrolasi",
-  "L'aggiunta dell'intera glicina alla 5-fosforibosilamina",
+  "L'aggiunta dell'intera molecola di glicina alla 5-fosforibosilamina da parte della GAR sintetasi",
   "Il trasferimento dell'ammino della glutammina al FGAR",
   "L'aggiunta dell'intero aspartato al CAIR",
   "La carbossilazione dell'aminoimidazolo ribonucleotide (AIR) da parte della carbossilasi",

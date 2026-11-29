@@ -74,7 +74,7 @@ q("u1129-106", C, "f", "137", "Quale di questi enzimi è un'aspartil proteasi?",
 q("u1129-107", C, "m", "137", "Come idrolizzano il legame peptidico le metalloproteasi?", [
   "Lo ione metallico del sito attivo permette all'acqua di attaccare il carbonile",
   "Lo ione metallico forma un intermedio acil-enzima stabile con il carbonile del legame",
-  "Una cisteina del sito attivo attacca il carbonile come nucleofilo",
+  "Una cisteina del sito attivo attacca il carbonile come nucleofilo, come nelle serin proteasi",
   "Due aspartati attivano l'acqua senza bisogno di alcun metallo",
   "Lo ione metallico ossida il legame peptidico e lo spezza",
   ], 0,
@@ -236,7 +236,7 @@ q("u1129-121", "d6-meccanismi", "h", "141–142", "Nel lisozima il Glu35 viene s
 
 q("u1129-122", "d6-inibizione", "h", "144, 147–148, 164", "Perché un eccesso di substrato può spiazzare l'ametopterina dalla diidrofolato reduttasi, ma non il DIPF dall'acetilcolinesterasi?", [
   "L'ametopterina è un inibitore competitivo reversibile; il DIPF lega in modo covalente la serina del sito attivo",
-  "L'ametopterina lega un sito allosterico lontano; il DIPF compete con l'acetilcolina nel sito attivo",
+  "L'ametopterina lega un sito allosterico lontano dal sito attivo; il DIPF compete con l'acetilcolina nel sito attivo",
   "L'ametopterina è un inibitore incompetitivo; il DIPF è un inibitore misto che abbassa soltanto la Vmax dell'enzima",
   "L'ametopterina viene idrolizzata dalla reduttasi; il DIPF non viene riconosciuto da alcuna esterasi",
   "L'ametopterina lega solo il complesso ES; il DIPF lega solo l'enzima libero, senza substrato",

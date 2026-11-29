@@ -41715,6 +41715,823 @@
   "fixed": false
  },
  {
+  "id": "u1129-001",
+  "topic": "m3-krebs",
+  "level": "m",
+  "page": "87–88",
+  "src": "Biochimica II",
+  "q": "Nella piruvato carbossilasi, quale ruolo ha la biotina legata a una lisina dell'enzima?",
+  "opts": [
+   "Porta il carbossile attivato dal sito che usa ATP e bicarbonato al sito dove sta il piruvato",
+   "Accetta gli elettroni del piruvato nel primo sito e li cede al NAD⁺ nel secondo sito",
+   "Lega il piruvato nel primo sito e lo decarbossila, liberando CO₂ nel secondo sito",
+   "Trasporta l'acetile dal piruvato al coenzima A, passando dal primo dominio al secondo dominio",
+   "Fosforila il piruvato con l'ATP nel primo sito, formando fosfoenolpiruvato nel secondo"
+  ],
+  "ans": 0,
+  "why": "Nel dominio A l'ATP attiva il bicarbonato (carbossifosfato) e la CO₂ si lega alla biotina (carbossibiotina); il braccio biotinil-lisina si sposta nel dominio B e cede il carbossile al piruvato, che diventa ossalacetato. È un braccio mobile come il lipoato della PDH.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-002",
+  "topic": "m3-krebs",
+  "level": "m",
+  "page": "81",
+  "src": "Biochimica II",
+  "q": "Perché l'aconitasi viene definita una «moonlighting protein»?",
+  "opts": [
+   "Oltre a trasformare il citrato in isocitrato, fa da sensore del ferro e regola l'espressione genica",
+   "Catalizza due reazioni consecutive del ciclo di Krebs usando sempre lo stesso sito attivo con il ferro",
+   "Si trova sia nella matrice sia nella membrana interna, dove fa parte del complesso II",
+   "A seconda del ferro disponibile cambia substrato e passa dal citrato al succinato del ciclo",
+   "Funziona con NAD⁺ nel mitocondrio e con NADP⁺ nel citosol, come l'isocitrato deidrogenasi"
+  ],
+  "ans": 0,
+  "why": "Moonlighting = proteina con due funzioni. Senza ferro il centro 4Fe-4S si smonta: secondo la sbobina l'aconitasi mitocondriale lega il DNA mitocondriale, e l'isoforma citosolica regola gli mRNA del recettore della transferrina e della ferritina. Disidratazione e reidratazione sono le due tappe di un'unica reazione.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-003",
+  "topic": "m3-krebs",
+  "level": "l",
+  "page": "81",
+  "src": "Biochimica II",
+  "q": "Quale coenzima usa l'isocitrato deidrogenasi del ciclo di Krebs e quale la sua isoforma citosolica?",
+  "opts": [
+   "NAD⁺ quella mitocondriale, NADP⁺ quella citosolica",
+   "NADP⁺ quella mitocondriale, NAD⁺ quella citosolica",
+   "FAD quella mitocondriale, NAD⁺ quella citosolica",
+   "NAD⁺ entrambe, ma con affinità diverse per l'isocitrato",
+   "NADP⁺ entrambe, perché producono potere riducente"
+  ],
+  "ans": 0,
+  "why": "L'enzima del ciclo, nella matrice, usa NAD⁺; l'isoforma citosolica usa NADP⁺ (il NADP differisce dal NAD per il fosfato sul 2' del ribosio) e fornisce NADPH.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-004",
+  "topic": "m3-krebs",
+  "level": "l",
+  "page": "83",
+  "src": "Biochimica II",
+  "q": "Il deficit di quale enzima del ciclo di Krebs viene associato nella sbobina a una predisposizione ai tumori?",
+  "opts": [
+   "Succinato deidrogenasi",
+   "Citrato sintasi",
+   "Aconitasi",
+   "Succinil-CoA sintetasi",
+   "Citrato liasi"
+  ],
+  "ans": 0,
+  "why": "La sbobina cita la carenza di succinato deidrogenasi (complesso II) come fattore predisponente ai tumori, senza spiegarne il motivo. Non è nelle sbobine, ma anche i difetti della fumarasi hanno lo stesso effetto (Lehninger), per questo non compare tra le opzioni.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-005",
+  "topic": "m3-krebs",
+  "level": "a",
+  "page": "85",
+  "src": "Biochimica II",
+  "q": "Perché in America Latina, dove il mais era l'alimento base, la pellagra era rara?",
+  "opts": [
+   "Il mais veniva trattato con la calce, che rende disponibile la niacina",
+   "Il mais veniva fermentato a lungo, e i lieviti producevano molta tiamina",
+   "Il mais veniva mangiato con il riso integrale, ricco di riboflavina",
+   "Il mais veniva tostato, e il calore distruggeva gli antivitaminici",
+   "Il mais locale conteneva biotina libera al posto della niacina legata"
+  ],
+  "ans": 0,
+  "why": "La pellagra è la carenza di niacina (B3, vitamina PP): nel mais la niacina non è disponibile. La nixtamalizzazione, il trattamento del mais con calce, la libera; per questo in Veneto, dove si mangiava polenta, la pellagra era endemica e in America Latina no.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-006",
+  "topic": "m3-catena",
+  "level": "m",
+  "page": "90–91",
+  "src": "Biochimica II",
+  "q": "Secondo il bilancio della sbobina, quanti ATP si ottengono dall'ossidazione completa di un glucosio?",
+  "opts": [
+   "32: 28 dalla fosforilazione ossidativa, 2 dalla glicolisi e 2 dal ciclo di Krebs",
+   "38: 34 dalla fosforilazione ossidativa, 2 dalla glicolisi e 2 dal ciclo di Krebs",
+   "36: 32 dalla fosforilazione ossidativa, 2 dalla glicolisi e 2 dal ciclo di Krebs",
+   "30: 26 dalla fosforilazione ossidativa, 2 dalla glicolisi e 2 dal ciclo di Krebs",
+   "32: 30 dalla fosforilazione ossidativa e 2 dalla glicolisi, nessuno dal ciclo"
+  ],
+  "ans": 0,
+  "why": "10 NADH × 2,5 = 25 e 2 FADH₂ × 1,5 = 3, cioè 28 ATP dalla fosforilazione ossidativa, più 2 della glicolisi e 2 del ciclo (GTP convertito in ATP dalla nucleoside difosfato chinasi). Il Lehninger dà 30–32 a seconda della navetta usata per il NADH citosolico.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-007",
+  "topic": "m3-catena",
+  "level": "f",
+  "page": "93",
+  "src": "Biochimica II",
+  "q": "Quanti protoni pompa il complesso I per ogni NADH ossidato, e in quale direzione?",
+  "opts": [
+   "4, dalla matrice allo spazio intermembrana",
+   "4, dallo spazio intermembrana alla matrice",
+   "2, dalla matrice allo spazio intermembrana",
+   "10, dalla matrice allo spazio intermembrana",
+   "Nessuno: pompano solo i complessi III e IV"
+  ],
+  "ans": 0,
+  "why": "Il complesso I è una pompa protonica vettoriale: per ogni coppia di elettroni ceduta al coenzima Q sposta 4 H⁺ dal lato N (matrice) al lato P (spazio intermembrana), iperpolarizzando la membrana interna.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-008",
+  "topic": "m3-catena",
+  "level": "a",
+  "page": "93",
+  "src": "Biochimica II",
+  "q": "Nel complesso I il NADH cede due elettroni insieme, ma i centri Fe-S ne trasportano uno alla volta. Che cosa lo rende possibile?",
+  "opts": [
+   "L'FMN, che può esistere anche come semichinone ridotto di un solo elettrone",
+   "Il NADH, che cede prima un elettrone e poi l'altro a due centri Fe-S diversi",
+   "I centri Fe-S, che accettano due elettroni ciascuno passando da Fe³⁺ a Fe¹⁺",
+   "Il coenzima Q, che entra nel complesso e accetta subito il primo elettrone",
+   "Il citocromo c1 interno al complesso, che trattiene il secondo elettrone"
+  ],
+  "ans": 0,
+  "why": "Il NADH cede uno ione idruro (2 e⁻) all'FMN; l'FMN, come il FAD, può passare per la forma semichinonica e quindi cedere gli elettroni uno per volta ai centri Fe-S (Fe³⁺/Fe²⁺), fino al Q che ne raccoglie due.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-009",
+  "topic": "m3-catena",
+  "level": "l",
+  "page": "97",
+  "src": "Biochimica II",
+  "q": "Come si avvicinano il citocromo c e il citocromo c1 per scambiarsi l'elettrone?",
+  "opts": [
+   "Con ponti salini tra una corona di lisine attorno all'eme e residui del c1",
+   "Con un ponte disolfuro temporaneo tra due cisteine vicine ai due gruppi eme",
+   "Con il coenzima Q, che fa da ponte idrofobico tra i due gruppi eme",
+   "Con un legame covalente tra i gruppi vinilici dei due gruppi eme",
+   "Con interazioni idrofobiche tra le code isopreniche dei due eme"
+  ],
+  "ans": 0,
+  "why": "Le lisine che circondano la tasca dell'eme del citocromo c non si lasciano marcare quando è legato al c1: formano legami salini con residui complementari del c1, che tengono i due eme vicinissimi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-010",
+  "topic": "m3-catena",
+  "level": "h",
+  "page": "104",
+  "src": "Biochimica II",
+  "q": "In mitocondri che ossidano malato (quindi NADH) si aggiunge rotenone. In che stato saranno i trasportatori?",
+  "opts": [
+   "NADH ridotto; coenzima Q, citocromo c e complesso IV ossidati",
+   "NADH ossidato; coenzima Q, citocromo c e complesso IV ridotti",
+   "NADH e coenzima Q ridotti; citocromo c e complesso IV ossidati",
+   "Tutti ridotti, dal NADH fino al complesso IV compreso",
+   "Tutti ossidati, dal NADH fino al complesso IV compreso"
+  ],
+  "ans": 0,
+  "why": "Il rotenone blocca il complesso I: il NADH non si riossida e resta ridotto, mentre tutto ciò che sta a valle cede i suoi elettroni all'O₂ e resta ossidato. La terza opzione è il quadro dell'antimicina A (blocco del complesso III).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-011",
+  "topic": "m3-catena",
+  "level": "h",
+  "page": "104",
+  "src": "Biochimica II",
+  "q": "Mitocondri bloccati con rotenone non consumano più O₂. Se aggiungi succinato, che cosa succede?",
+  "opts": [
+   "La respirazione riparte: gli elettroni entrano dal complesso II nel Q, a valle del blocco",
+   "Non succede nulla: il succinato deve prima formare NADH, che resta bloccato al complesso I",
+   "La respirazione riparte, ma senza pompare protoni perché il complesso III è spento",
+   "Riparte solo la glicolisi: il succinato viene trasformato in piruvato nel citosol",
+   "Il consumo di O₂ aumenta, ma il rotenone viene spiazzato dal complesso I"
+  ],
+  "ans": 0,
+  "why": "Il rotenone blocca solo il complesso I. La succinato deidrogenasi (complesso II) passa gli elettroni del FADH₂ direttamente al coenzima Q; da lì procedono ai complessi III e IV, che pompano protoni. Ragionamento non esplicito nelle sbobine, basato sulla sequenza dei trasportatori (p. 95, 104).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-012",
+  "topic": "m3-atpsintasi",
+  "level": "f",
+  "page": "100",
+  "src": "Biochimica II",
+  "q": "Quale condizione è indispensabile perché il mitocondrio sintetizzi ATP secondo l'ipotesi di Mitchell?",
+  "opts": [
+   "Una membrana interna integra e impermeabile ai protoni",
+   "Una membrana esterna integra e impermeabile ai protoni",
+   "Una membrana interna permeabile ai protoni e all'ATP",
+   "Un'alta concentrazione di protoni nella matrice",
+   "Il contatto diretto tra complesso IV e ATP sintasi"
+  ],
+  "ans": 0,
+  "why": "Mitchell dimostrò che l'ATP si forma solo se la membrana interna è intatta e impermeabile agli ioni H⁺: altrimenti il gradiente elettrochimico creato dalla catena si scarica. I protoni si accumulano fuori dalla matrice, non dentro.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-013",
+  "topic": "m3-atpsintasi",
+  "level": "l",
+  "page": "102",
+  "src": "Biochimica II",
+  "q": "Come è stata dimostrata la rotazione delle subunità dell'ATP sintasi?",
+  "opts": [
+   "Legando al rotore un filamento di actina fluorescente e osservandolo girare quando l'ATP veniva idrolizzato",
+   "Marcando l'ATP con fosforo radioattivo e seguendo il fosfato che passava da una subunità β alla successiva",
+   "Bloccando lo statore con l'oligomicina e misurando la corrente di protoni attraverso la membrana interna",
+   "Cristallizzando l'enzima nelle conformazioni O, L e T e confrontando la posizione delle tre β",
+   "Misurando la fluorescenza del NADH mentre i protoni rientravano nella matrice mitocondriale"
+  ],
+  "ans": 0,
+  "why": "All'enzima, ancorato a un supporto, fu legato con un sistema biotina-avidina un filamento di actina fluorescente: idrolizzando ATP il filamento compiva giri completi, quindi la parte centrale ruota davvero. Non è nelle sbobine, ma nell'esperimento originale il filamento era legato alla subunità γ (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-014",
+  "topic": "m3-atpsintasi",
+  "level": "l",
+  "page": "104",
+  "src": "Biochimica II",
+  "q": "Che cos'è l'ATP sintasoma?",
+  "opts": [
+   "Il complesso di ATP sintasi, ATP/ADP traslocasi e trasportatore del fosfato",
+   "Il complesso di ATP sintasi con i complessi I, III e IV della catena",
+   "Il dimero di ATP sintasi che dà la curvatura alle creste mitocondriali",
+   "Il complesso di ATP sintasi, termogenina e carnitina-acilcarnitina traslocasi",
+   "L'insieme delle subunità α₃β₃ con la subunità γ al centro"
+  ],
+  "ans": 0,
+  "why": "Si pensa che ATP sintasi, ATP/ADP traslocasi e traslocatore del fosfato formino un unico complesso di membrana: così l'ATP appena prodotto viene subito portato fuori e ADP e fosfato arrivano direttamente all'enzima.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-015",
+  "topic": "m3-atpsintasi",
+  "level": "m",
+  "page": "104",
+  "src": "Biochimica II",
+  "q": "Come entra il fosfato inorganico nella matrice mitocondriale?",
+  "opts": [
+   "In simporto con un H⁺, sfruttando il gradiente protonico",
+   "In antiporto con l'ATP, sfruttando il potenziale di membrana",
+   "Per diffusione, perché la membrana interna è permeabile agli ioni",
+   "Insieme all'ADP, già legato a esso come complesso ADP-fosfato",
+   "Con una pompa che idrolizza ATP e lo spinge contro gradiente"
+  ],
+  "ans": 0,
+  "why": "Il fosfato entra insieme a un protone (o, il che è equivalente, in cambio di un OH⁻). Il gradiente elettrochimico serve quindi a tre cose: sintesi di ATP, uscita dell'ATP con la traslocasi e ingresso del fosfato.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-016",
+  "topic": "d3-collagene",
+  "level": "f",
+  "page": "35",
+  "src": "Biochimica I",
+  "q": "Quali residui abbondano nella fibroina della seta, permettendo foglietti β molto compatti?",
+  "opts": [
+   "Alanina e glicina",
+   "Prolina e idrossiprolina",
+   "Cisteina e metionina",
+   "Lisina e arginina",
+   "Triptofano e tirosina"
+  ],
+  "ans": 0,
+  "why": "La fibroina è quasi tutta in conformazione β; le catene laterali piccole di Ala e Gly permettono di impaccare strettamente i foglietti, stabilizzati da molti legami a idrogeno.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-017",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "35",
+  "src": "Biochimica I",
+  "q": "Perché la seta non si può allungare ma resta flessibile?",
+  "opts": [
+   "La fibroina è già tutta in conformazione β distesa, e i foglietti sono tenuti insieme da interazioni deboli",
+   "La fibroina è un'α-elica superavvolta, e le catene sono tenute insieme da numerosissimi ponti disolfuro",
+   "La fibroina è una tripla elica sinistrorsa, e la flessibilità viene dalle idrossiproline delle catene",
+   "La fibroina è in α-elica, e le grosse catene laterali di triptofano impediscono ogni ulteriore stiramento",
+   "La fibroina forma legami crociati di allisina, e l'acqua legata tra i foglietti la rende flessibile"
+  ],
+  "ans": 0,
+  "why": "La conformazione β è già completamente estesa, quindi non c'è margine per allungarla; i foglietti però sono uniti solo da interazioni deboli e possono scorrere, per questo la fibra è flessibile.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-018",
+  "topic": "d3-collagene",
+  "level": "a",
+  "page": "35",
+  "src": "Biochimica I",
+  "q": "Nell'α-cheratina si ripete un'unità di sette residui (a b c d e f g). Che ruolo hanno le posizioni a e d?",
+  "opts": [
+   "Sono idrofobiche e formano una faccia apolare con cui due eliche si avvolgono l'una sull'altra",
+   "Sono cisteine che formano i ponti disolfuro covalenti tra due eliche vicine dello stesso filamento",
+   "Sono glicine che, essendo piccole, permettono alle eliche di stare vicine al centro",
+   "Sono cariche e formano ponti salini con l'acqua sulla superficie esterna dell'elica",
+   "Sono proline che interrompono l'elica a ogni giro, permettendo il superavvolgimento"
+  ],
+  "ans": 0,
+  "why": "Poiché nell'elica dell'α-cheratina i residui a e d cadono sullo stesso lato, ogni elica ha una striscia apolare; due eliche si affiancano con queste strisce (interazioni idrofobiche) formando il coiled coil.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-019",
+  "topic": "d3-collagene",
+  "level": "a",
+  "page": "35–36",
+  "src": "Biochimica I",
+  "q": "Quale abbinamento sul senso di avvolgimento è corretto?",
+  "opts": [
+   "α-cheratina: eliche destrorse in una superelica sinistrorsa; collagene: eliche sinistrorse in una superelica destrorsa",
+   "α-cheratina: eliche sinistrorse in una superelica destrorsa; collagene: eliche destrorse in una superelica sinistrorsa",
+   "α-cheratina: eliche destrorse in una superelica destrorsa; collagene: eliche sinistrorse in una superelica sinistrorsa",
+   "α-cheratina: eliche sinistrorse in una superelica sinistrorsa; collagene: eliche destrorse in una superelica destrorsa",
+   "α-cheratina: eliche destrorse in una superelica sinistrorsa; collagene: eliche destrorse in una superelica sinistrorsa"
+  ],
+  "ans": 0,
+  "why": "Le α-eliche delle cheratine sono destrorse e si avvolgono tra loro in senso sinistrorso (coiled coil). Le catene α del collagene hanno un'elica sinistrorsa propria, con circa 3 residui per giro, e le tre si avvolgono in una superelica destrorsa.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-020",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "36",
+  "src": "Biochimica I",
+  "q": "Su che cosa si basa la permanente dei capelli?",
+  "opts": [
+   "Si riducono i ponti disolfuro della cheratina e se ne formano di nuovi con un ossidante",
+   "Si idrolizzano i legami peptidici della cheratina e poi si risaldano con il calore del phon",
+   "Si rompono i legami a idrogeno della tripla elica con l'urea concentrata",
+   "Si formano nuovi legami crociati di allisina grazie alla lisil ossidasi",
+   "Si denatura la cheratina con il calore e la si lascia ripiegare da sola"
+  ],
+  "ans": 0,
+  "why": "L'α-cheratina è ricca di cisteina (circa 14%) con ponti disolfuro. Un riducente li apre, i capelli vengono messi in forma e un ossidante forma nuovi ponti tra cisteine che ora sono vicine in posizioni diverse.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-021",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "40",
+  "src": "Biochimica I",
+  "q": "Oltre all'idrossilazione del collagene, in quale di queste biosintesi serve la vitamina C?",
+  "opts": [
+   "Della noradrenalina e della carnitina",
+   "Dell'eme e della bilirubina",
+   "Del glicogeno e dell'amido",
+   "Dei nucleotidi purinici e pirimidinici",
+   "Dei corpi chetonici e dell'acetone"
+  ],
+  "ans": 0,
+  "why": "La sbobina cita, tra gli altri ruoli dell'acido ascorbico, la biosintesi della noradrenalina (un'ossidazione), della carnitina e l'amidazione dell'estremità C-terminale di ormoni come l'ossitocina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-022",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "39",
+  "src": "Biochimica I",
+  "q": "Perché l'uomo deve assumere la vitamina C con la dieta?",
+  "opts": [
+   "Gli manca l'ultimo enzima della via che la produce a partire dal glucosio",
+   "Non assorbe nell'intestino il glucuronato da cui la vitamina si forma",
+   "La sintetizza, ma la flora intestinale la distrugge prima che venga assorbita",
+   "La produce solo il fegato fetale, che perde l'enzima subito dopo la nascita",
+   "La sintetizza dal triptofano, ma in quantità troppo basse per il fabbisogno"
+  ],
+  "ans": 0,
+  "why": "Molti animali e vegetali la sintetizzano dal glucosio; uomo, primati e pipistrelli non hanno l'enzima dell'ultima tappa. Non è nelle sbobine, ma l'enzima è la L-gulono-γ-lattone ossidasi (Lehninger).",
+  "note": "Sbobina di Biochimica I, p. 39: parla di «quinta tappa» mancante; più precisamente manca l'ultima tappa della via, catalizzata dalla L-gulono-γ-lattone ossidasi.",
+  "fixed": false
+ },
+ {
+  "id": "u1129-023",
+  "topic": "d3-collagene",
+  "level": "l",
+  "page": "39",
+  "src": "Biochimica I",
+  "q": "Che cosa succede all'acido deidroascorbico se il suo anello lattonico viene idratato?",
+  "opts": [
+   "Diventa inattivo e non può più essere ridotto ad acido ascorbico",
+   "Torna acido ascorbico da solo, senza bisogno di accettare elettroni",
+   "Diventa un ossidante più forte e riossida il ferro della prolil idrossilasi",
+   "Diventa la forma di deposito, che il fegato riattiva quando serve",
+   "Si lega alla prolina e la idrossila al posto della prolil idrossilasi"
+  ],
+  "ans": 0,
+  "why": "L'ossidazione ascorbico ⇄ deidroascorbico (perdita di 2 elettroni) è reversibile e la cellula può ridurre di nuovo il deidroascorbico. Se però l'anello viene idratato, la molecola perde la funzione in modo irreversibile.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-024",
+  "topic": "d2-peptidico",
+  "level": "l",
+  "page": "27",
+  "src": "Biochimica I",
+  "q": "Quanto è lungo il legame peptidico C–N e che cosa indica questo valore?",
+  "opts": [
+   "Circa 1,33 Å, intermedio tra legame singolo e legame doppio",
+   "Circa 1,47 Å, come un normale legame singolo carbonio-azoto",
+   "Circa 1,23 Å, come il doppio legame carbonio-ossigeno",
+   "Circa 1,54 Å, come un legame singolo carbonio-carbonio",
+   "Circa 1,00 Å, come un legame azoto-idrogeno"
+  ],
+  "ans": 0,
+  "why": "Per la risonanza il legame C–N peptidico ha parziale carattere di doppio legame: è più corto di un singolo e più lungo di un doppio, planare e non ruota. La forma cis è meno stabile della trans di circa 2 kcal/mol.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-025",
+  "topic": "d3-secondaria",
+  "level": "a",
+  "page": "31",
+  "src": "Biochimica I",
+  "q": "In un ripiegamento β, perché la prolina si trova spesso in posizione i+1 e la glicina in i+2?",
+  "opts": [
+   "La prolina forma facilmente anche legami peptidici cis; la glicina, senza catena laterale, è molto flessibile",
+   "La prolina ha un NH libero che stabilizza la curva; la glicina ha una catena laterale che fa un ponte idrogeno",
+   "La prolina è carica e attira l'acqua all'esterno; la glicina è idrofobica e si nasconde nel nucleo",
+   "La prolina forma un ponte disolfuro con il residuo i+3; la glicina fornisce il carbonile del legame",
+   "La prolina è la più piccola e sta all'interno; la glicina è rigida e blocca la curva a 180°"
+  ],
+  "ans": 0,
+  "why": "Nel ripiegamento β la catena cambia direzione di 180° in 4 residui, con un legame a H tra C=O di i e N–H di i+3. La prolina può stare in configurazione cis, che piega la catena; la glicina, minuscola e flessibile, accetta angoli φ e ψ insoliti. La prolina non ha H sull'azoto.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-026",
+  "topic": "d3-collagene",
+  "level": "f",
+  "page": "41",
+  "src": "Biochimica I",
+  "q": "Quali di queste cellule producono collagene?",
+  "opts": [
+   "Fibroblasti, osteoblasti, condroblasti e odontoblasti",
+   "Fibroblasti, osteoclasti, eritrociti e piastrine",
+   "Epatociti, adipociti, osteoclasti e cellule di Kupffer",
+   "Linfociti, macrofagi, neutrofili e fibroblasti",
+   "Cheratinociti, melanociti, osteoclasti e neuroni"
+  ],
+  "ans": 0,
+  "why": "Il collagene è sintetizzato dalle cellule del connettivo: fibroblasti, osteoblasti, condroblasti e odontoblasti. Gli osteoclasti invece riassorbono l'osso.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-027",
+  "topic": "d3-collagene",
+  "level": "f",
+  "page": "41",
+  "src": "Biochimica I",
+  "q": "Quale enzima rimuove i domini globulari N- e C-terminali del procollagene?",
+  "opts": [
+   "La procollagene peptidasi",
+   "La prolil idrossilasi",
+   "La lisil ossidasi",
+   "La collagenasi della matrice",
+   "La gelatinasi"
+  ],
+  "ans": 0,
+  "why": "Dopo la secrezione, nello spazio extracellulare, la procollagene peptidasi taglia i domini globulari: il tropocollagene diventa bastoncellare e può disporsi in fibrille.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-028",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "41",
+  "src": "Biochimica I",
+  "q": "Che cosa tiene insieme le tre catene di procollagene quando iniziano ad associarsi?",
+  "opts": [
+   "Ponti disolfuro tra le loro estremità C-terminali",
+   "Legami crociati di allisina tra le estremità N-terminali",
+   "Legami a idrogeno tra le idrossilisine glicosilate",
+   "Ponti salini tra le glicine del tratto centrale",
+   "Legami covalenti formati dalla procollagene peptidasi"
+  ],
+  "ans": 0,
+  "why": "Le tre catene di α-procollagene si associano dopo aver formato ponti disolfuro tra i domini C-terminali; poi si avvolgono a tripla elica e vengono secrete. I legami crociati di allisina si formano solo fuori dalla cellula, nelle fibrille.",
+  "note": "Sbobina di Biochimica I, p. 41: scrive che la glicosilazione avviene su «Pro o OH-Pro» e che il procollagene viene secreto «nello spazio extracellulare (citosol)»; la glicosilazione è sull'idrossilisina e lo spazio extracellulare non è il citosol.",
+  "fixed": false
+ },
+ {
+  "id": "u1129-029",
+  "topic": "d3-collagene",
+  "level": "f",
+  "page": "41–42",
+  "src": "Biochimica I",
+  "q": "Quale minerale si deposita sul collagene nell'osso?",
+  "opts": [
+   "L'idrossiapatite, un fosfato di calcio",
+   "La fluoroapatite, un fluoruro di sodio",
+   "Il carbonato di calcio, come nelle conchiglie",
+   "L'ossalato di calcio, come nei calcoli renali",
+   "Il solfato di calcio, come nel gesso"
+  ],
+  "ans": 0,
+  "why": "Nell'osso la fase minerale è l'idrossiapatite, 3Ca₃(PO₄)₂·Ca(OH)₂. Nello smalto il fluoro può sostituire l'OH formando fluoroapatite, 3Ca₃(PO₄)₂·CaF₂, che non è un fluoruro di sodio.",
+  "note": "Sbobina di Biochimica I, p. 41–42: indica la fluoroapatite come minerale dello smalto; lo smalto è fatto soprattutto di idrossiapatite, in cui il fluoro sostituisce in parte l'OH formando fluoroapatite (più resistente agli acidi).",
+  "fixed": false
+ },
+ {
+  "id": "u1129-030",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "42",
+  "src": "Biochimica I",
+  "q": "Nell'osso, a che cosa servono gli spazi tra una molecola di tropocollagene e la successiva?",
+  "opts": [
+   "Sono i punti dove si depositano i cristalli di idrossiapatite",
+   "Lasciano passare l'acqua che idrata le catene glicosilate",
+   "Ospitano le lisil ossidasi che formano i legami crociati covalenti",
+   "Permettono agli osteoclasti di agganciarsi alle fibre",
+   "Contengono i domini globulari non ancora rimossi"
+  ],
+  "ans": 0,
+  "why": "Nella disposizione sfalsata testa-coda tra una molecola (circa 3000 Å) e la successiva restano vuoti di circa 400 Å, dove si depositano i cristalli di idrossiapatite (fase minerale) che danno rigidità alla fase organica.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-031",
+  "topic": "d3-collagene",
+  "level": "m",
+  "page": "42",
+  "src": "Biochimica I",
+  "q": "Quali enzimi degradano il collagene fuori dalla cellula?",
+  "opts": [
+   "Metalloproteasi della matrice: la collagenasi per il collagene fibrillare, la gelatinasi per quello non fibrillare",
+   "Catepsine dei lisosomi: la catepsina B per il collagene fibrillare, la D per quello non fibrillare",
+   "Serina proteasi: la tripsina per il collagene fibrillare, l'elastasi per quello non fibrillare",
+   "Metalloproteasi della matrice: la gelatinasi per il collagene fibrillare, la collagenasi per quello non fibrillare",
+   "Il proteasoma extracellulare, dopo che il collagene vecchio è stato marcato con ubiquitina"
+  ],
+  "ans": 0,
+  "why": "La degradazione extracellulare è opera delle metalloproteasi della matrice (MMP): collagenasi per il fibrillare, gelatinasi per il non fibrillare (FACIT). Quella intracellulare del collagene anomalo avviene nei lisosomi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-032",
+  "topic": "d3-collagene",
+  "level": "l",
+  "page": "43",
+  "src": "Biochimica I",
+  "q": "Quale legame crociato del collagene si forma da un residuo di lisina e due di idrossilisina?",
+  "opts": [
+   "Idrossipiridinio",
+   "Lisinonorleucina",
+   "Desmosina",
+   "Base di Schiff",
+   "Aldolo dell'allisina"
+  ],
+  "ans": 0,
+  "why": "Tra due allisine si forma un aldolo; tra allisina e lisina una base di Schiff, che ridotta dà lisinonorleucina; da una lisina e due idrossilisine si forma l'idrossipiridinio. La desmosina, da quattro lisine, è il legame crociato dell'elastina (non è nelle sbobine, Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-033",
+  "topic": "d3-collagene",
+  "level": "h",
+  "page": "43",
+  "src": "Biochimica I",
+  "q": "Nella formazione dei legami crociati del collagene, da quali gruppi si forma la base di Schiff?",
+  "opts": [
+   "Dall'aldeide di un'allisina e dal gruppo ε-amminico di una lisina, con perdita di acqua",
+   "Dal carbossile di un'allisina e dal gruppo ε-amminico di una lisina, con perdita di acqua",
+   "Da due aldeidi di allisina affiancate, per condensazione aldolica con perdita di acqua",
+   "Dall'ossidrile di un'idrossilisina e dall'aldeide di un'allisina, con perdita di acqua",
+   "Da due gruppi ε-amminici di lisina, ossidati insieme dalla lisil ossidasi con perdita di acqua"
+  ],
+  "ans": 0,
+  "why": "La lisil ossidasi trasforma l'ε-NH₂ di una lisina in aldeide (allisina). L'aldeide reagisce con l'ε-NH₂ di una lisina vicina formando un doppio legame C=N (base di Schiff); due allisine danno invece una condensazione aldolica.",
+  "note": "Sbobina di Biochimica I, p. 43: scrive che nella base di Schiff «reagiscono il gruppo amminico e il gruppo carbossilico»; reagiscono il gruppo amminico della lisina e il gruppo aldeidico dell'allisina.",
+  "fixed": false
+ },
+ {
+  "id": "u1129-034",
+  "topic": "d3-collagene",
+  "level": "a",
+  "page": "44",
+  "src": "Biochimica I",
+  "q": "Perché nell'embrione e nella pelle del feto prevalgono collageni di tipo FACIT?",
+  "opts": [
+   "Hanno triple eliche interrotte da tratti globulari, quindi fibre meno rigide e più facili da rimodellare",
+   "Hanno molti più legami crociati covalenti, quindi resistono meglio alle forti trazioni della crescita rapida",
+   "Non sono glicosilati, quindi legano meno acqua e formano fibre più compatte e sottili",
+   "Non richiedono la vitamina C per maturare, che nel feto è carente fino alla nascita",
+   "Sono resistenti a collagenasi e gelatinasi, quindi restano stabili per tutto lo sviluppo"
+  ],
+  "ans": 0,
+  "why": "I FACIT (Fibril Associated Collagens with Interrupted Triple helices, tipi 9, 12, 14) hanno tratti globulari che disturbano l'ordine testa-coda: le fibre sono più elastiche e vengono rimodellate facilmente; sono degradati dalla gelatinasi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-035",
+  "topic": "d3-terziaria",
+  "level": "m",
+  "page": "46–47",
+  "src": "Biochimica I",
+  "q": "Nella gliceraldeide 3-fosfato deidrogenasi, a che cosa serve il dominio piatto fatto quasi solo di foglietti β?",
+  "opts": [
+   "A formare il contatto con un'altra catena polipeptidica",
+   "A legare il NAD⁺ nella tasca idrofobica centrale",
+   "A ancorare l'enzima alla membrana plasmatica",
+   "A legare il substrato fosforilato con le sue lisine basiche",
+   "A cambiare conformazione quando si lega l'ATP"
+  ],
+  "ans": 0,
+  "why": "Le superfici piatte di foglietti β sono tipiche delle regioni con cui una catena si associa a un'altra: le facce piatte di due subunità si affiancano e formano il contatto intermolecolare.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-036",
+  "topic": "d3-folding",
+  "level": "f",
+  "page": "55",
+  "src": "Biochimica I",
+  "q": "Che tipo di agenti sono l'urea e la guanidina?",
+  "opts": [
+   "Agenti caotropici che denaturano le proteine",
+   "Agenti riducenti che rompono i ponti disolfuro",
+   "Agenti ossidanti che formano i ponti disolfuro",
+   "Chaperoni chimici che stabilizzano il folding",
+   "Agenti alchilanti che bloccano le cisteine"
+  ],
+  "ans": 0,
+  "why": "Urea e guanidina sono agenti caotropici: competono con le interazioni idrofobiche tra i residui apolari e denaturano la proteina. Per rompere i ponti disolfuro serve in più un riducente come il β-mercaptoetanolo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-037",
+  "topic": "d3-folding",
+  "level": "l",
+  "page": "57",
+  "src": "Biochimica I",
+  "q": "Quale reagente con due gruppi -SH si usa, in alternativa al β-mercaptoetanolo, per ridurre i ponti disolfuro?",
+  "opts": [
+   "Il ditiotreitolo (DTT)",
+   "Lo iodoacetato",
+   "Il glutatione ossidato",
+   "L'urea",
+   "La guanidina"
+  ],
+  "ans": 0,
+  "why": "Il ditiotreitolo, con due gruppi tiolici, è un riducente molto forte. Lo iodoacetato carbossimetila le cisteine e l'acido performico le ossida ad acido cisteico; urea e guanidina sono caotropici.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-038",
+  "topic": "d3-folding",
+  "level": "h",
+  "page": "58",
+  "src": "Biochimica I",
+  "q": "Nell'esperimento di Anfinsen, perché i ponti disolfuro corretti si riformano spontaneamente?",
+  "opts": [
+   "Il ripiegamento corretto porta le cisteine giuste una di fronte all'altra prima dell'ossidazione",
+   "L'ossigeno riconosce le coppie di cisteine corrette e ossida solo quelle tra loro più vicine",
+   "Il β-mercaptoetanolo rimasto in soluzione forma lui stesso i ponti corretti al posto della proteina",
+   "L'urea rimasta lega le cisteine sbagliate e impedisce che formino ponti disolfuro",
+   "Le cisteine si legano in ordine di sequenza, la prima con la seconda e così via"
+  ],
+  "ans": 0,
+  "why": "Con 8 cisteine le combinazioni possibili sono 105, ma ritorna sempre l'unica corretta: i gruppi SH giusti si trovano affacciati perché la catena si ripiega prima nella conformazione nativa, determinata dalla sequenza.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-039",
+  "topic": "d3-folding",
+  "level": "l",
+  "page": "59",
+  "src": "Biochimica I",
+  "q": "Quale famiglia di chaperoni eucariotici facilita soprattutto le fasi tardive del ripiegamento di proteine della trasduzione del segnale?",
+  "opts": [
+   "Hsp90",
+   "Hsp70",
+   "Hsp60",
+   "Hsp10",
+   "Proteina disolfuro isomerasi"
+  ],
+  "ans": 0,
+  "why": "Hsp70 (DnaK) lega le catene nascenti sul ribosoma; Hsp60 e Hsp10 (GroEL e GroES) formano la camera delle chaperonine; Hsp90 aiuta le fasi tardive del ripiegamento, per esempio di proteine della trasduzione del segnale.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-040",
+  "topic": "d3-folding",
+  "level": "m",
+  "page": "59–60",
+  "src": "Biochimica I",
+  "q": "Che cosa distingue l'intervento di Hsp70 da quello delle chaperonine GroEL/GroES?",
+  "opts": [
+   "Hsp70 lega le catene già sul ribosoma; le chaperonine ripiegano quelle rimaste malripiegate",
+   "Hsp70 forma una camera chiusa con 14 subunità; le chaperonine legano le catene sul ribosoma",
+   "Hsp70 degrada le catene malripiegate; le chaperonine le marcano con l'ubiquitina",
+   "Hsp70 lavora solo nel reticolo; le chaperonine solo nei mitocondri e nei lisosomi",
+   "Hsp70 non consuma ATP; le chaperonine consumano 14 ATP per ogni ciclo completo"
+  ],
+  "ans": 0,
+  "why": "Circa l'85% delle catene si ripiega da solo o con Hsp70 (con DnaJ e GrpE), che le lega già durante la sintesi; il restante 15% richiede anche GroEL/GroES, che non legano le proteine native ma solo quelle malripiegate. Anche Hsp70 idrolizza ATP.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-041",
+  "topic": "d3-terziaria",
+  "level": "h",
+  "page": "33–34",
+  "src": "Biochimica I",
+  "q": "Un peptide con un solo triptofano (ε₂₈₀ ≈ 5500 M⁻¹ cm⁻¹, gli altri residui non assorbono) dà A₂₈₀ = 0,55 in una cuvetta da 1 cm. Qual è la sua concentrazione?",
+  "opts": [
+   "0,1 mM",
+   "1 mM",
+   "0,01 mM",
+   "0,55 mM",
+   "10 mM"
+  ],
+  "ans": 0,
+  "why": "Legge di Lambert-Beer: A = ε · c · l, quindi c = 0,55 / (5500 × 1) = 1 × 10⁻⁴ M = 0,1 mM. La sbobina dà per il triptofano un ε «di quasi 5 mila»; il valore usato qui (circa 5500) è quello del Lehninger.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-042",
+  "topic": "m3-atpsintasi",
+  "level": "h",
+  "page": "103–105",
+  "src": "Biochimica II",
+  "q": "In mitocondri che respirano si blocca l'ATP/ADP traslocasi. Che cosa succede al consumo di O₂?",
+  "opts": [
+   "Cala: senza ADP nella matrice l'ATP sintasi si ferma, il gradiente resta alto e frena la catena",
+   "Aumenta: l'ATP non esce, si accumula nella matrice e attiva allostericamente la catena",
+   "Non cambia: la traslocasi serve solo a esportare ATP e non tocca il trasporto di elettroni",
+   "Aumenta: i protoni rientrano attraverso la traslocasi ferma, come con un disaccoppiante",
+   "Cala solo se manca anche il fosfato: l'ADP entra comunque per diffusione dalla membrana esterna"
+  ],
+  "ans": 0,
+  "why": "Senza traslocasi l'ADP citosolico non entra: l'ATP sintasi resta senza substrato, i protoni non rientrano, il gradiente rimane alto e il trasporto di elettroni rallenta, come con l'oligomicina. La membrana interna è impermeabile all'ADP. Ragionamento non esplicito nelle sbobine, basato su p. 103–105.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1129-043",
+  "topic": "d3-folding",
+  "level": "h",
+  "page": "56–57",
+  "src": "Biochimica I",
+  "q": "Per determinare la sequenza di una proteina si riducono i ponti disolfuro con β-mercaptoetanolo e poi si aggiunge iodoacetato. Perché?",
+  "opts": [
+   "Per carbossimetilare le cisteine ridotte e impedire che i ponti disolfuro si riformino",
+   "Per ossidare le cisteine ad acido cisteico e rendere la proteina più solubile in acqua",
+   "Per eliminare il β-mercaptoetanolo in eccesso, che altrimenti taglierebbe la catena",
+   "Per denaturare la proteina, perché il β-mercaptoetanolo da solo non rompe i legami deboli",
+   "Per tagliare la catena dopo ogni cisteina e ottenere frammenti di lunghezza nota"
+  ],
+  "ans": 0,
+  "why": "Dopo la riduzione le cisteine -SH possono riossidarsi formando ponti a caso. Lo iodoacetato si lega covalentemente al tiolo (cisteina carbossimetilata) e lo blocca. In alternativa l'acido performico ossida le cisteine ad acido cisteico (-SO₃⁻), con lo stesso scopo.",
+  "note": null,
+  "fixed": false
+ },
+ {
   "id": "x1c-01",
   "topic": "m1-catabolismo",
   "level": "a",

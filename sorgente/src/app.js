@@ -746,6 +746,7 @@
   function examCard(c) {
     const x = c.ex;
     const kicker = c.bank ? (x.level === "h" ? "Domanda in stile esame" : x.level === "l" ? "Rifinitura da 30 e lode" : "Domanda")
+      : x.unverified ? "Domanda d'esame"
       : h("span", { class: "verified" }, "Verificata", h("span", { class: "vbadge", role: "img", "aria-label": "verificata", html: VERIFIED_SVG }), x.times > 1 ? ` · uscita ${x.times} volte` : "");
     const { card, body } = shell(c, kicker, c.bank ? (x.level === "h" ? "t-peach" : x.level === "l" ? "t-lilac" : "t-rose") : "t-sky", c.bank ? (x.level === "h" ? "flame" : x.level === "l" ? "star" : "hex") : "board");
     const qEl = h("h2", { class: "q ex-q" });

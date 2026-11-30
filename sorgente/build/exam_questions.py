@@ -142,9 +142,10 @@ q("glut-placenta", "m2-ingresso", None, "Quale trasportatore del glucosio vi asp
   "Nella placenta il trasportatore principale è il GLUT1: come nella barriera ematoencefalica, deve far passare glucosio già a glicemia basale.",
   note="Non è nelle sbobine (Lehninger).")
 q("peptide-c", "m2-ingresso", "36", "Un paziente con iperglicemia presenta nel sangue valori normali del peptide C originato dal taglio della proinsulina. Questo dato indica che:",
-  ["L'insulina non viene prodotta dalle cellule del pancreas", "L'insulina non trasporta i GLUT4 sulle membrane delle cellule muscolari",
-   "Il trasporto del glucosio nel fegato è rallentato", "La glucochinasi del pancreas è c… (fine illeggibile nella foto)"], 1,
-  "Peptide C normale = l'insulina viene prodotta. L'iperglicemia dipende dall'insulino-resistenza: i GLUT4 non vengono esposti sulla membrana.")
+  ["L'insulina non viene prodotta dalle cellule del pancreas", "Il muscolo non espone i GLUT4 in risposta all'insulina",
+   "Il trasporto del glucosio nel fegato è rallentato", "La glucochinasi delle cellule β non riconosce il glucosio"], 1,
+  "Peptide C normale = l'insulina viene prodotta. L'iperglicemia dipende dall'insulino-resistenza: l'insulina c'è, ma i GLUT4 non vengono portati sulla membrana del muscolo. Se la glucochinasi delle cellule β non funzionasse, calerebbero insulina e peptide C.",
+  note="Domanda presa dalla foto di un compito: un'opzione era illeggibile ed è stata sostituita, e la risposta giusta è stata riformulata (nel compito: «l'insulina non trasporta i GLUT4 sulle membrane delle cellule muscolari»). Per questo non porta il segno «Verificata».")
 
 # ---------------- Fosforilazione del glucosio ----------------
 q("glc-atp", "m2-fosforilazione", "37, 40", "Nella reazione: Glucosio + ATP → Glucosio 6P + ADP",
@@ -318,6 +319,11 @@ LEVELS = dict(
   "pompe-h": "m", "fes": "l", "coq-falsa": "m", "flavinico": "m", "inib-c3": "a", "c3-falsa": "l", "ubichinone": "a"})
 for x in Q:
     x["level"] = LEVELS[x["id"]]
+# Domande d'esame modificate rispetto al compito originale: niente spunta «Verificata»
+UNVERIFIED = {"peptide-c"}
+for x in Q:
+    if x["id"] in UNVERIFIED:
+        x["unverified"] = True
 
 out = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "exam.json")
 # Novembre 2026: quinta opzione per tutte le domande verificate (distrattori aggiunti, testo del docente invariato)

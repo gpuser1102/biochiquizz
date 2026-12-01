@@ -546,7 +546,7 @@
    "Circa 10–12 mg/dl"
   ],
   "ans": 0,
-  "why": "La fosfatemia normale nell'adulto è circa 2,5–4,5 mg/dl.",
+  "why": "La fosfatemia normale nell'adulto è circa 2,5–4,5 mg/dl: l'opzione giusta cade in questo intervallo.",
   "note": "Sbobina di Biochimica II, p. 15: indica una fosfatemia di «30 mg/decilitro». Il valore normale è circa 3–4,5 mg/dl. Il range non è nella sbobina: viene dai testi di riferimento.",
   "fixed": false
  },
@@ -3472,7 +3472,7 @@
    "Quando il complesso IV lavora troppo veloce e libera ossigeno parzialmente ridotto nella matrice"
   ],
   "ans": 0,
-  "why": "HIF sostituisce la subunità COX4-1 con COX4-2, più affine all'ossigeno.",
+  "why": "In ipossia HIF sostituisce la subunità COX4-1 con COX4-2, che rende il complesso IV più efficiente con poco ossigeno e riduce la produzione di radicali.",
   "note": null,
   "fixed": false
  },
@@ -3957,7 +3957,7 @@
   "level": "a",
   "page": "122",
   "src": "Biochimica II",
-  "q": "Quanti legami fosfoanidridici costa aggiungere un glucosio al glicogeno partendo da glucosio 6-P?",
+  "q": "Quanti legami fosfoanidridici si scindono per formare l'UDP-glucosio dal glucosio 1-P, contando anche l'idrolisi del pirofosfato?",
   "opts": [
    "Due (UTP → UDP + PPi, poi PPi → 2 Pi)",
    "Uno (UTP → UDP + PPi)",
@@ -3966,7 +3966,7 @@
    "Quattro (due ATP e due UTP)"
   ],
   "ans": 0,
-  "why": "L'UDP poi viene rifosforilato a UTP spendendo un ATP.",
+  "why": "UTP + glucosio 1-P → UDP-glucosio + PPi scinde un legame; l'idrolisi del PPi in 2 Pi ne scinde un secondo e rende la reazione irreversibile. Per rigenerare l'UTP dall'UDP liberato dalla sintasi la cellula spenderà poi un ATP, ma questo non fa parte della formazione dell'UDP-glucosio.",
   "note": null,
   "fixed": false
  },
@@ -4570,7 +4570,8 @@
    "Omoplasmia",
    "Eteroplasmia",
    "Aneuploidia",
-   "Mosaicismo nucleare"
+   "Mosaicismo nucleare",
+   "Poliploidia"
   ],
   "ans": 0,
   "why": "Con una proporzione variabile di mitocondri mutati e sani si parla di eteroplasmia.",
@@ -4740,7 +4741,8 @@
    "Estremità non riducenti",
    "Estremità riducente",
    "Dal centro della molecola",
-   "Dalla glicogenina"
+   "Dalla glicogenina",
+   "Dai punti α-1,6"
   ],
   "ans": 0,
   "why": "Ogni ramificazione termina con un'estremità non riducente: tanti punti d'attacco.",
@@ -4891,7 +4893,8 @@
    "UTP",
    "ATP",
    "GTP",
-   "CTP"
+   "CTP",
+   "NADPH"
   ],
   "ans": 0,
   "why": "UTP + glucosio 1-P → UDP-glucosio + PPi.",
@@ -4909,7 +4912,8 @@
    "α-1,4",
    "α-1,6",
    "β-1,4",
-   "β-1,6"
+   "β-1,6",
+   "α-1,1"
   ],
   "ans": 0,
   "why": "I legami α-1,6 delle ramificazioni li forma l'enzima ramificante.",
@@ -5041,7 +5045,8 @@
    "ATP e glucosio 6-P",
    "AMP e Ca²⁺",
    "cAMP e glucagone",
-   "Glucosio 1-P e UTP"
+   "Glucosio 1-P e UTP",
+   "Glucagone e adrenalina"
   ],
   "ans": 0,
   "why": "Con tanto ATP la glicolisi è inutile; con tanto G6P è inutile degradare il glicogeno.",
@@ -5059,7 +5064,8 @@
    "Forma a, defosforilata",
    "Forma b, fosforilata",
    "Forma a, fosforilata",
-   "Entrambe allo stesso modo"
+   "Entrambe allo stesso modo",
+   "Forma b, defosforilata"
   ],
   "ans": 0,
   "why": "È l'opposto della fosforilasi: la stessa fosforilazione spegne la sintesi e accende la degradazione.",
@@ -5229,7 +5235,8 @@
    "(αβγδ)₄",
    "α₂β₂",
    "Un solo monomero",
-   "(αβγ)₂"
+   "(αβγ)₂",
+   "(αβ)₃"
   ],
   "ans": 0,
   "why": "La δ è simile alla calmodulina e lega il Ca²⁺ con mani EF.",
@@ -9289,17 +9296,17 @@
   "level": "a",
   "page": "236",
   "src": "Biochimica II",
-  "q": "Perché il pH acido del lisosoma favorisce il rilascio delle LDL dal loro recettore?",
+  "q": "Perché l'ambiente acido favorisce il rilascio delle LDL dal loro recettore dopo l'endocitosi?",
   "opts": [
-   "A pH 4 si protonano gli aspartati del recettore e si perde il ponte salino",
-   "A pH 4 si denatura l'ApoB-100 e il colesterolo si stacca dal recettore",
-   "A pH 4 si attiva l'ACAT, che esterifica il colesterolo e lo stacca dal recettore",
-   "A pH 4 il recettore viene fosforilato e perde affinità per l'ApoE",
-   "A pH 4 si protonano le lisine dell'ApoB-100, che diventano negative"
+   "A pH acido il recettore si protona, cambia conformazione e perde l'ApoB-100",
+   "A pH acido l'ApoB-100 si denatura e il colesterolo si stacca dal recettore",
+   "A pH acido si attiva l'ACAT, che esterifica il colesterolo e lo stacca dal recettore",
+   "A pH acido il recettore viene fosforilato e perde l'affinità per l'ApoE",
+   "A pH acido le lisine dell'ApoB-100 si deprotonano e respingono il recettore"
   ],
   "ans": 0,
-  "why": "Il recettore torna in membrana, la lipoproteina viene degradata.",
-  "note": null,
+  "why": "Il recettore si stacca già nell'endosoma (pH ~5–6) e torna in membrana; la LDL prosegue verso il lisosoma ed è degradata.",
+  "note": "Sbobina di Biochimica II, p. 236: dice che il distacco avviene nel lisosoma a pH 4 per protonazione di aspartati del recettore. Il distacco avviene nell'endosoma, che è meno acido; secondo lo Stryer sono le istidine protonate del recettore a spostare la LDL dai siti di legame.",
   "fixed": false
  },
  {
@@ -10058,7 +10065,7 @@
    "Restano sugli amminoacidi, che escono intatti nel sangue"
   ],
   "ans": 0,
-  "why": "Il muscolo non ha la GDH: l'NH₄⁺ non viene liberato (la sbobina avverte che le figure su questo sono sbagliate).",
+  "why": "Nel muscolo la GDH ha un'attività molto bassa: l'NH₄⁺ in pratica non viene liberato e l'azoto esce come alanina (e glutammina). La sbobina avverte che le figure su questo sono sbagliate.",
   "note": null,
   "fixed": false
  },
@@ -10989,7 +10996,7 @@
    "Il GABA si forma dal glutammato per transaminazione"
   ],
   "ans": 0,
-  "why": "La melatonina si forma per acetilazione e metilazione (SAM); la serotonina è prodotta anche dalle piastrine; l'istamina deriva dall'istidina.",
+  "why": "La melatonina si forma per acetilazione e metilazione (SAM); in periferia la serotonina è prodotta soprattutto dalle cellule enterocromaffini intestinali (le piastrine la captano e la immagazzinano); l'istamina deriva dall'istidina.",
   "note": null,
   "fixed": false
  },
@@ -11360,7 +11367,7 @@
   "level": "m",
   "page": "288",
   "src": "Biochimica II",
-  "q": "Quale via di segnalazione usano i fattori di rilascio ipotalamici per liberare gli ormoni ipofisari?",
+  "q": "Secondo la sbobina, quale via di segnalazione usano i fattori di rilascio ipotalamici per liberare gli ormoni ipofisari?",
   "opts": [
    "Gq → IP₃/DAG: il Ca²⁺ favorisce l'esocitosi delle vescicole",
    "Gs → cAMP: la PKA fosforila le vescicole e ne causa la fusione",
@@ -11369,7 +11376,7 @@
    "Canale ionico: l'ingresso di Na⁺ depolarizza la cellula"
   ],
   "ans": 0,
-  "why": "Il GHRH usa anche la via del cAMP (CREB).",
+  "why": "Vale soprattutto per TRH e GnRH. Non è nelle sbobine, ma CRH e GHRH agiscono soprattutto tramite Gs e cAMP.",
   "note": null,
   "fixed": false
  },
@@ -11521,7 +11528,7 @@
    "GLP-1"
   ],
   "ans": 0,
-  "why": "Leptina e insulina, tramite la POMC e l'α-MSH, ne bloccano la produzione.",
+  "why": "Leptina e insulina inibiscono i neuroni che producono neuropeptide Y e stimolano quelli che producono POMC (e quindi α-MSH, che dà sazietà).",
   "note": null,
   "fixed": false
  },
@@ -11578,7 +11585,7 @@
    "Sulla neuroipofisi, che riduce la secrezione di ossitocina"
   ],
   "ans": 0,
-  "why": "L'α-MSH blocca il neuropeptide Y.",
+  "why": "Stimolano i neuroni POMC (α-MSH, sazietà) e, in parallelo, inibiscono quelli che producono il neuropeptide Y.",
   "note": "La sbobina dice che la POMC viene prodotta «nell'ipofisi»; nella regolazione dell'appetito la POMC che conta è quella dei neuroni del nucleo arcuato.",
   "fixed": false
  },
@@ -11647,7 +11654,7 @@
   "src": "Biochimica II",
   "q": "Quale catena di eventi dopo un pasto ricco porta a ridurre l'assunzione di cibo?",
   "opts": [
-   "Più trigliceridi → leptina → arcuato → α-MSH → meno neuropeptide Y",
+   "Più trigliceridi → leptina → arcuato → più α-MSH e meno neuropeptide Y",
    "Più trigliceridi nell'adipe → grelina → arcuato → più neuropeptide Y → sazietà",
    "Più glucosio nel sangue → glucagone → ipofisi → ACTH → meno cortisolo",
    "Più leptina → parasimpatico → acetilcolina → più lipogenesi nell'adipe",
@@ -12433,7 +12440,7 @@
    "Nessun effetto, perché le vie sono intercambiabili"
   ],
   "ans": 0,
-  "why": "Le vie sono intercambiabili e gli intermedi hanno attività biologica: un blocco ne fa accumulare alcuni.",
+  "why": "Il blocco fa accumulare i precursori a monte, che vengono deviati verso gli androgeni. Il calo del cortisolo toglie il feedback negativo: l'ACTH sale e la corticale diventa iperplastica.",
   "note": "Sbobina di Biochimica II, p. 305: la conseguenza è chiamata genericamente «insufficienza surrenalica». Il quadro tipico è l'iperplasia surrenalica congenita; il dettaglio della 21-idrossilasi non è nella sbobina.",
   "fixed": false
  },
@@ -12695,7 +12702,8 @@
    "6",
    "4",
    "12",
-   "2"
+   "2",
+   "8"
   ],
   "ans": 0,
   "why": "Due connessoni affiancati, uno per cellula, formano una gap junction.",
@@ -12846,7 +12854,8 @@
    "Kd = 1/Ka",
    "Kd = Ka",
    "Kd = Ka²",
-   "Non sono collegate"
+   "Non sono collegate",
+   "Kd = Ka − 1"
   ],
   "ans": 0,
   "why": "Kd bassa significa alta affinità.",
@@ -12959,7 +12968,8 @@
    "SH2",
    "SH3",
    "PH",
-   "Zinc finger"
+   "Zinc finger",
+   "Bromodominio"
   ],
   "ans": 0,
   "why": "Anche il dominio PTB lega fosfotirosine; SH3 lega sequenze ricche di prolina; PH lega fosfoinositidi.",
@@ -12996,7 +13006,8 @@
    "Tirosina",
    "Colesterolo",
    "Triptofano",
-   "Glutammato"
+   "Glutammato",
+   "Istidina"
   ],
   "ans": 0,
   "why": "Gli ormoni steroidei derivano dal colesterolo.",
@@ -13204,7 +13215,8 @@
    "L'elica 2",
    "L'elica 1",
    "L'elica 4",
-   "L'elica 7"
+   "L'elica 7",
+   "L'elica 3"
   ],
   "ans": 0,
   "why": "Porta residui acidi che rendono il canale selettivo per i cationi; nel GABA-A porta residui basici (anioni).",
@@ -13241,7 +13253,8 @@
    "Colina acetiltransferasi",
    "Acetilcolinesterasi (AChE)",
    "Butirrilcolinesterasi",
-   "Glutammato decarbossilasi"
+   "Glutammato decarbossilasi",
+   "Colina chinasi"
   ],
   "ans": 0,
   "why": "Acetil-CoA + colina → acetilcolina.",
@@ -13316,7 +13329,8 @@
    "GTP",
    "GDP",
    "ATP",
-   "cAMP"
+   "cAMP",
+   "UTP"
   ],
   "ans": 0,
   "why": "È una piccola proteina G monomerica ancorata alla membrana per prenilazione.",
@@ -13410,7 +13424,8 @@
    "Thr183 e Tyr185",
    "Ser e Thr qualsiasi",
    "Tyr del dominio SH2",
-   "His e Asp"
+   "His e Asp",
+   "Ser218 e Ser222"
   ],
   "ans": 0,
   "why": "Si trovano nella regione «labbro» e ne cambiano la conformazione.",
@@ -13485,7 +13500,8 @@
    "HER2",
    "HER1 (EGFR)",
    "HER3",
-   "Recettore dell'insulina"
+   "Recettore dell'insulina",
+   "VEGFR-2"
   ],
   "ans": 0,
   "why": "È un anticorpo monoclonale umanizzato ricombinante; il cetuximab è contro HER1.",
@@ -13597,7 +13613,8 @@
    "Le Smad",
    "Le STAT",
    "MAP chinasi",
-   "CREB"
+   "CREB",
+   "NF-κB"
   ],
   "ans": 0,
   "why": "Fosforilate, formano eterodimeri, aumentano l'affinità per il DNA e attivano geni.",
@@ -13653,7 +13670,8 @@
    "JAK-STAT",
    "Ras-MAPK",
    "cAMP-PKA",
-   "IP₃-Ca²⁺"
+   "IP₃-Ca²⁺",
+   "cGMP-PKG"
   ],
   "ans": 0,
   "why": "È coinvolta in processi immunitari, divisione e morte cellulare.",
@@ -13747,7 +13765,8 @@
    "7",
    "12",
    "4",
-   "1"
+   "1",
+   "2"
   ],
   "ans": 0,
   "why": "N-terminale extracellulare, C-terminale citosolico.",
@@ -13765,7 +13784,8 @@
    "α",
    "β",
    "γ",
-   "Tutte e tre"
+   "Tutte e tre",
+   "Nessuna: il GDP lega il recettore"
   ],
   "ans": 0,
   "why": "β e γ l'accompagnano; α e γ hanno ancore lipidiche (acile sulla α, prenile sulla γ).",
@@ -13840,7 +13860,8 @@
    "gsp",
    "ras",
    "raf",
-   "erbB"
+   "erbB",
+   "myc"
   ],
   "ans": 0,
   "why": "Trovato in quasi metà dei tumori ipofisari con alta produzione di GH.",
@@ -13877,7 +13898,8 @@
    "Adenilato ciclasi",
    "Fosfodiesterasi 4",
    "Guanilato ciclasi",
-   "Fosfolipasi C (β)"
+   "Fosfolipasi C (β)",
+   "Adenilato chinasi"
   ],
   "ans": 0,
   "why": "ATP → cAMP + PPi; la fosfodiesterasi lo degrada ad AMP.",
@@ -13895,7 +13917,8 @@
    "PKA",
    "PKC",
    "PKG",
-   "MAP chinasi"
+   "MAP chinasi",
+   "PKB (Akt)"
   ],
   "ans": 0,
   "why": "PKA = protein chinasi A, attivata dall'AMP ciclico.",
@@ -14008,7 +14031,8 @@
    "AKAP",
    "β-arrestina",
    "βARK",
-   "Calmodulina"
+   "Calmodulina",
+   "Clatrina"
   ],
   "ans": 0,
   "why": "AKAP5 recluta anche una fosfatasi per spegnere il segnale.",
@@ -14026,7 +14050,8 @@
    "La inattiva",
    "La attiva",
    "Nessun effetto",
-   "La porta nel nucleo"
+   "La porta nel nucleo",
+   "La degrada"
   ],
   "ans": 0,
   "why": "La PKA attiva invece la fosforilasi chinasi, che attiva la degradazione del glicogeno.",
@@ -14215,7 +14240,8 @@
    "Guanilato ciclasi",
    "Adenilato ciclasi",
    "Fosfolipasi C",
-   "Fosfodiesterasi 5"
+   "Fosfodiesterasi 5",
+   "Guanilato chinasi"
   ],
   "ans": 0,
   "why": "GTP → cGMP + PPi; la fosfodiesterasi lo degrada a GMP.",
@@ -14233,7 +14259,8 @@
    "PKG",
    "PKA",
    "PKC",
-   "PKB"
+   "PKB",
+   "CaMKII"
   ],
   "ans": 0,
   "why": "La PKG è un omodimero, in due isoforme (PKG-1 e PKG-2).",
@@ -14346,7 +14373,8 @@
    "Eme",
    "FAD",
    "Biotina",
-   "Centro Fe-S"
+   "Centro Fe-S",
+   "Molibdopterina"
   ],
   "ans": 0,
   "why": "L'NO si coordina al ferro in sesta posizione.",
@@ -14535,7 +14563,8 @@
    "4",
    "2",
    "1",
-   "7"
+   "7",
+   "3"
   ],
   "ans": 0,
   "why": "Due domini a mano EF, ciascuno con due siti, separati da una lunga α-elica.",
@@ -14667,7 +14696,8 @@
    "IP₃ e DAG",
    "Acido arachidonico",
    "Acido fosfatidico",
-   "PIP₃"
+   "PIP₃",
+   "Ceramide"
   ],
   "ans": 0,
   "why": "Il DAG resta in membrana; l'IP₃ diffonde fino al reticolo endoplasmatico.",
@@ -14685,7 +14715,8 @@
    "Fosfolipasi A2",
    "Fosfolipasi A1",
    "Fosfolipasi C",
-   "Fosfolipasi D"
+   "Fosfolipasi D",
+   "Sfingomielinasi"
   ],
   "ans": 0,
   "why": "Taglia l'estere in posizione 2 del glicerolo; la D libera l'acido fosfatidico.",
@@ -14703,7 +14734,8 @@
    "PLCβ da Gq, PLCγ da RTK",
    "PLCγ da Gq, PLCβ da RTK",
    "PLCδ da entrambi",
-   "Solo PLCβ da entrambi"
+   "Solo PLCβ da entrambi",
+   "PLCε da Gq, PLCζ da RTK"
   ],
   "ans": 0,
   "why": "La PLCβ può essere attivata anche dalle βγ delle proteine Gi.",
@@ -14792,7 +14824,7 @@
   "level": "l",
   "page": "lezione 4",
   "src": "Biologia molecolare",
-  "q": "Quali proteine attivate dalla PKB controllano la proliferazione secondo la sbobina?",
+  "q": "Quali proteine regolate dalla PKB, coinvolte in proliferazione e sopravvivenza, cita la sbobina?",
   "opts": [
    "c-Myc, Bcl-2, Bad",
    "fos, jun e Myc",
@@ -14801,7 +14833,7 @@
    "CREB, CBP, p300"
   ],
   "ans": 0,
-  "why": "fos e jun sono a valle della MAP chinasi.",
+  "why": "fos e jun sono a valle della MAP chinasi. Non è nelle sbobine, ma Bad è pro-apoptotica: la PKB la fosforila e la inattiva, favorendo la sopravvivenza (Lehninger).",
   "note": null,
   "fixed": false
  },
@@ -14854,7 +14886,8 @@
    "Sull'ipofisi anteriore",
    "Direttamente sui tessuti bersaglio",
    "Sul pancreas",
-   "Sulla midollare del surrene"
+   "Sulla midollare del surrene",
+   "Sulla neuroipofisi"
   ],
   "ans": 0,
   "why": "L'ipofisi anteriore produce poi ACTH, TSH, LH, FSH, GH.",
@@ -16070,7 +16103,7 @@
    "Cortisolo",
    "Aldosterone",
    "Estradiolo",
-   "Vitamina D3"
+   "Progesterone"
   ],
   "ans": 0,
   "why": "Anche l'acido retinoico è un ormone idrofobico non steroideo.",
@@ -16358,7 +16391,7 @@
    "L'epitelio pigmentato"
   ],
   "ans": 0,
-  "why": "Sono circa 10⁹ per retina; i coni (colori) circa 10⁶.",
+  "why": "Sono circa 120 milioni per retina; i coni, per i colori, circa 6 milioni (Stryer).",
   "note": null,
   "fixed": false
  },
@@ -17004,7 +17037,7 @@
    "Circa 4"
   ],
   "ans": 0,
-  "why": "5 fino all'IMP (glicina, glutammina, chiusura, carbossilazione, aspartato) + 2 equivalenti per IMP → GMP. Con il salvataggio: 0 ATP.",
+  "why": "Secondo la lezione ~5 ATP fino all'IMP + 2 equivalenti per IMP → GMP. Non è nelle sbobine, ma nell'uomo la carbossilazione dell'AIR non consuma ATP: lo usano GAR sintetasi, FGAM sintetasi, AIR sintetasi e SAICAR sintetasi, più la sintesi del PRPP (Lehninger). Con il salvataggio: 0 ATP.",
   "note": null,
   "fixed": false
  },
@@ -17187,15 +17220,15 @@
   "src": "Biologia molecolare",
   "q": "Sul coenzima della metilen-THF reduttasi le sbobine non concordano. Che cosa è corretto?",
   "opts": [
-   "Usa NADPH (come dice Biochimica II); la reazione è irreversibile",
+   "Usa NADPH nell'enzima umano; la reazione è irreversibile",
    "Usa NADH (come dice Biologia molecolare); la reazione è reversibile",
    "Usa FADH₂ come unico donatore; la reazione è reversibile",
    "Non usa coenzimi; la reazione è un'isomerizzazione",
    "Usa NAD⁺ e ossida il metilene a formile"
   ],
   "ans": 0,
-  "why": "L'enzima contiene FAD legato; il donatore di elettroni è il NADPH.",
-  "note": "Sbobina di Biologia molecolare, lezione 8: la metilen-THF reduttasi usa «il NADH» e la conversione metilene → metenile è attribuita a una «metenil THF reduttasi che utilizza NADP». Nei testi di riferimento la reduttasi usa NADPH (come la sbobina di Biochimica II, p. 266) e la seconda reazione è della metilen-THF deidrogenasi.",
+  "why": "L'enzima contiene FAD legato e riduce il metilene a metile in modo irreversibile: il metil-THF può solo cedere il metile all'omocisteina. L'enzima umano usa NADPH; il Lehninger nella figura dei folati scrive NADH.",
+  "note": "Sbobina di Biologia molecolare, lezione 8: la conversione metilene → metenile è attribuita a una «metenil THF reduttasi che utilizza NADP»; è la metilen-THF deidrogenasi. Sul donatore della reduttasi (NADH nella lezione 8, NADPH in Biochimica II, p. 266) le due sbobine si possono considerare entrambe accettabili.",
   "fixed": false
  },
  {
@@ -18524,7 +18557,7 @@
    "Lega la tioredossina e blocca la RNR"
   ],
   "ans": 0,
-  "why": "La polimerasi non distingue l'arabinosio dal ribosio; il DNA che ne risulta non viene replicato correttamente.",
+  "why": "Come Ara-CTP compete con il dCTP: la DNA polimerasi non distingue l'arabinosio dal deossiribosio e lo incorpora, e il DNA che ne risulta blocca l'allungamento e la replicazione.",
   "note": null,
   "fixed": false
  },
@@ -19527,7 +19560,8 @@
    "H, O, N, C",
    "C, O, P, S",
    "H, O, Na, K",
-   "C, N, Fe, Ca"
+   "C, N, Fe, Ca",
+   "C, H, S, Mg"
   ],
   "ans": 0,
   "why": "Insieme sono circa il 99% della massa cellulare: sono i più leggeri e formano rispettivamente 1, 2, 3 e 4 legami.",
@@ -19545,7 +19579,8 @@
    "Un chetone",
    "Un'aldeide",
    "Un acido carbossilico",
-   "Un estere"
+   "Un estere",
+   "Un etere"
   ],
   "ans": 0,
   "why": "L'alcol primario dà aldeide (e poi acido carbossilico); il secondario dà chetone.",
@@ -19601,7 +19636,8 @@
    "8",
    "6",
    "3",
-   "9"
+   "9",
+   "4"
   ],
   "ans": 0,
   "why": "Con n centri chirali gli stereoisomeri sono 2ⁿ: 2³ = 8.",
@@ -19676,7 +19712,8 @@
    "4",
    "2",
    "3",
-   "6"
+   "6",
+   "1"
   ],
   "ans": 0,
   "why": "La disposizione quasi tetraedrica degli orbitali dell'ossigeno permette 4 legami a H.",
@@ -19694,7 +19731,8 @@
    "Sono apolari",
    "Sono troppo grandi",
    "Sono carichi",
-   "Reagiscono con l'acqua"
+   "Reagiscono con l'acqua",
+   "Sono ionici"
   ],
   "ans": 0,
   "why": "Per questo l'O₂ è trasportato da emoglobina e mioglobina e la CO₂ soprattutto come bicarbonato.",
@@ -19750,7 +19788,8 @@
    "I tre atomi coinvolti allineati su una retta",
    "Un angolo di 90° tra donatore e accettore",
    "La presenza di un doppio legame vicino",
-   "La distanza massima tra i due atomi elettronegativi"
+   "La distanza massima tra i due atomi elettronegativi",
+   "La presenza di uno ione metallico vicino"
   ],
   "ans": 0,
   "why": "Il legame a idrogeno è direzionale: è massimo quando l'H sta tra i due atomi elettronegativi in linea.",
@@ -19825,7 +19864,8 @@
    "Il mantenimento del potenziale di membrana",
    "La diffusione dell'O₂ attraverso la membrana",
    "La formazione dei legami a idrogeno dell'acqua",
-   "La rotazione attorno ai legami singoli"
+   "La rotazione attorno ai legami singoli",
+   "Lo scorrimento laterale dei fosfolipidi"
   ],
   "ans": 0,
   "why": "L'ATP serve a contrazione muscolare, biosintesi e mantenimento dei gradienti ionici.",
@@ -19843,7 +19883,8 @@
    "Glicoma",
    "Lipidoma",
    "Proteoma",
-   "Metaboloma"
+   "Metaboloma",
+   "Genoma"
   ],
   "ans": 0,
   "why": "Proteoma = proteine, genoma = DNA, glicoma = carboidrati, lipidoma = lipidi.",
@@ -19861,7 +19902,8 @@
    "Glicina",
    "Alanina",
    "Prolina",
-   "Serina"
+   "Serina",
+   "Valina"
   ],
   "ans": 0,
   "why": "La catena laterale della glicina è un H: il carbonio α ha due sostituenti uguali.",
@@ -19879,7 +19921,8 @@
    "L",
    "D",
    "Sia L sia D in egual misura",
-   "Nessuna delle due"
+   "Nessuna delle due",
+   "D, tranne la glicina"
   ],
   "ans": 0,
   "why": "I D-amminoacidi si trovano solo in piccoli peptidi (parete batterica, antibiotici), sintetizzati senza ribosomi.",
@@ -19916,7 +19959,8 @@
    "L-cisteina (R)",
    "L-prolina (R)",
    "L-serina (R)",
-   "L-treonina (R)"
+   "L-treonina (R)",
+   "L-metionina (R)"
   ],
   "ans": 0,
   "why": "Lo zolfo della catena laterale ha priorità sul carbossile, quindi la sequenza dei sostituenti risulta in verso orario.",
@@ -19972,7 +20016,8 @@
    "Eutomero",
    "Distomero",
    "Racemo",
-   "Anomero"
+   "Anomero",
+   "Epimero"
   ],
   "ans": 0,
   "why": "Il distomero è quello inattivo o dannoso.",
@@ -20009,7 +20054,8 @@
    "Prolina",
    "Istidina",
    "Triptofano",
-   "Glicina"
+   "Glicina",
+   "Lisina"
   ],
   "ans": 0,
   "why": "La catena laterale si richiude sul gruppo amminico, che resta senza H.",
@@ -20027,7 +20073,8 @@
    "Triptofano",
    "Fenilalanina",
    "Tirosina",
-   "Istidina"
+   "Istidina",
+   "Cisteina"
   ],
   "ans": 0,
   "why": "Assorbono gli aromatici: triptofano più di tirosina, la fenilalanina meno.",
@@ -20064,7 +20111,8 @@
    "Nei ripiegamenti β",
    "Nei foglietti β paralleli",
    "Nell'α-elica dell'α-cheratina",
-   "Nel nucleo idrofobico"
+   "Nel nucleo idrofobico",
+   "Nei foglietti β della fibroina"
   ],
   "ans": 0,
   "why": "Il suo legame peptidico può stare anche in cis, utile per invertire la catena di 180°.",
@@ -20101,7 +20149,8 @@
    "5",
    "3",
    "4",
-   "6"
+   "6",
+   "7"
   ],
   "ans": 0,
   "why": "Apolari alifatici, aromatici, polari non carichi, carichi positivamente, carichi negativamente.",
@@ -20195,7 +20244,8 @@
    "≈ 5,97",
    "≈ 7,3",
    "≈ 3,6",
-   "≈ 11,9"
+   "≈ 11,9",
+   "≈ 4,8"
   ],
   "ans": 0,
   "why": "Senza catene laterali ionizzabili il pI è la media dei due pK: (2,3 + 9,6)/2.",
@@ -20232,7 +20282,8 @@
    "+1",
    "0",
    "−1",
-   "+2"
+   "+2",
+   "−2"
   ],
   "ans": 0,
   "why": "Tutti i gruppi sono protonati: i due carbossili sono neutri, il gruppo amminico è positivo.",
@@ -20497,7 +20548,8 @@
    "50 amminoacidi",
    "10 amminoacidi",
    "100 amminoacidi",
-   "20 amminoacidi"
+   "20 amminoacidi",
+   "200 amminoacidi"
   ],
   "ans": 0,
   "why": "Peptide < 50 aa, polipeptide > 50 aa.",
@@ -20553,7 +20605,8 @@
    "Sull'mRNA",
    "Sul tRNA",
    "Sul ribosoma",
-   "Sul DNA stampo"
+   "Sul DNA stampo",
+   "Sull'rRNA 16S"
   ],
   "ans": 0,
   "why": "L'anticodone è la tripletta complementare sul tRNA.",
@@ -20609,7 +20662,8 @@
    "Almeno due",
    "Esattamente quattro",
    "Almeno tre",
-   "Una sola, ripiegata due volte"
+   "Una sola, ripiegata due volte",
+   "Almeno cinque"
   ],
   "ans": 0,
   "why": "La struttura quaternaria è l'associazione di più subunità.",
@@ -20703,7 +20757,8 @@
    "Prolina e glicina",
    "Alanina e leucina",
    "Glutammato e lisina",
-   "Metionina e cisteina"
+   "Metionina e cisteina",
+   "Glutammina e arginina"
   ],
   "ans": 0,
   "why": "La prolina non ha H sull'azoto ed è rigida; la glicina è troppo flessibile.",
@@ -20816,7 +20871,8 @@
    "Vitamina C",
    "Vitamina K",
    "Vitamina B12",
-   "Vitamina D"
+   "Vitamina D",
+   "Vitamina A"
   ],
   "ans": 0,
   "why": "L'acido ascorbico riporta il ferro dell'enzima da Fe³⁺ a Fe²⁺.",
@@ -20929,7 +20985,8 @@
    "Lisil ossidasi",
    "Lisil idrossilasi",
    "Prolil idrossilasi",
-   "Procollagene peptidasi"
+   "Procollagene peptidasi",
+   "Transglutaminasi"
   ],
   "ans": 0,
   "why": "Il latirismo (tossina di alcune leguminose) blocca proprio la lisil ossidasi.",
@@ -21042,7 +21099,8 @@
    "Le proteine fibrose",
    "Le proteine globulari",
    "Gli enzimi",
-   "Le immunoglobuline"
+   "Le immunoglobuline",
+   "Le proteine di membrana"
   ],
   "ans": 0,
   "why": "Sono insolubili in acqua e conferiscono resistenza ed elasticità.",
@@ -21079,7 +21137,8 @@
    "≈ 540 Å",
    "≈ 230 Å",
    "≈ 54 Å",
-   "≈ 5400 Å"
+   "≈ 5400 Å",
+   "≈ 1080 Å"
   ],
   "ans": 0,
   "why": "In α-elica sarebbe un bastoncello di ≈230 Å; solo la forma globulare compatta è funzionale.",
@@ -21097,7 +21156,8 @@
    "Barile α/β",
    "Chiave greca",
    "Coiled coil",
-   "Foglietto β piatto"
+   "Foglietto β piatto",
+   "Elica-giro-elica"
   ],
   "ans": 0,
   "why": "La chiave greca è fatta solo di filamenti β.",
@@ -21153,7 +21213,8 @@
    "Riduce i ponti disolfuro",
    "Denatura rompendo le interazioni idrofobiche",
    "Ossida le cisteine",
-   "Idrolizza i legami peptidici"
+   "Idrolizza i legami peptidici",
+   "Lega gli ioni metallici"
   ],
   "ans": 0,
   "why": "L'urea (agente caotropico) denatura; il β-mercaptoetanolo riduce.",
@@ -21247,7 +21308,8 @@
    "105",
    "28",
    "16",
-   "840"
+   "840",
+   "64"
   ],
   "ans": 0,
   "why": "7 × 5 × 3 × 1 = 105, di cui una sola corretta: il folding è deterministico.",
@@ -21284,7 +21346,8 @@
    "≈ 15%",
    "≈ 85%",
    "≈ 50%",
-   "≈ 1%"
+   "≈ 1%",
+   "≈ 30%"
   ],
   "ans": 0,
   "why": "L'85% si ripiega da sola o con Hsp70.",
@@ -21416,7 +21479,8 @@
    "Omo-oligomero",
    "Etero-oligomero",
    "Protomero",
-   "Monomero"
+   "Monomero",
+   "Polipeptide"
   ],
   "ans": 0,
   "why": "Se le subunità sono diverse è un etero-oligomero (es. l'anticorpo).",
@@ -21510,7 +21574,8 @@
    "Isologa",
    "Eterologa",
    "Eterologa aperta",
-   "Diedrica"
+   "Diedrica",
+   "Elicoidale"
   ],
   "ans": 0,
   "why": "Nell'eterologa le subunità si concatenano traslando lungo un asse; due associazioni isologhe ruotate danno il tetramero isologo.",
@@ -22304,7 +22369,7 @@
   "src": "Biochimica II",
   "q": "Nella cellula si parla di «piruvato» e non di «acido piruvico» perché:",
   "opts": [
-   "Il carbossile ha pKa ≈ 3,5: a pH 7,4 è quasi tutto deprotonato",
+   "Il carbossile ha pKa ≈ 2,5: a pH 7,4 è quasi tutto deprotonato",
    "L'acido piruvico è instabile e si decarbossila subito a acetaldeide",
    "Il piruvato è la forma ridotta dell'acido piruvico, prodotta dalla LDH",
    "Il piruvato nella cellula è sempre legato al coenzima A",
@@ -22591,12 +22656,12 @@
   "opts": [
    "GLUT1",
    "GLUT2",
-   "GLUT4",
+   "GLUT5",
    "Tutti lo trasportano allo stesso modo",
    "Nessuno: il fruttosio entra per diffusione"
   ],
   "ans": 0,
-  "why": "Secondo la sbobina il fruttosio entra con GLUT2 e GLUT4, non con GLUT1. Non è nelle sbobine, ma il trasportatore specifico del fruttosio nell'intestino è GLUT5.",
+  "why": "Secondo la sbobina il fruttosio entra nel fegato con GLUT2, non con GLUT1. Non è nelle sbobine, ma il trasportatore specifico del fruttosio nell'intestino è GLUT5 (Lehninger), mentre GLUT4 lo trasporta poco.",
   "note": null,
   "fixed": false
  },
@@ -23786,14 +23851,14 @@
   "src": "Biochimica II",
   "q": "Che cosa hanno in comune e in che cosa differiscono il complesso della PDH e quello dell'α-chetoglutarato deidrogenasi?",
   "opts": [
-   "Stessi coenzimi ed E3 identico; diversi E1 ed E2; niente regolazione covalente",
+   "Stessi coenzimi ed E3 identico; diversi E1 ed E2; solo la PDH è fosforilata",
    "Sono identici in tutte le subunità e differiscono solo per il substrato",
    "L'α-chetoglutarato deidrogenasi non usa la tiamina pirofosfato",
    "Entrambi sono regolati dalla stessa chinasi e dalla stessa fosfatasi, come risposta all'insulina",
    "La PDH produce GTP, mentre l'α-chetoglutarato deidrogenasi produce NADH"
   ],
   "ans": 0,
-  "why": "Coenzimi: TPP, lipoato, CoA, FAD, NAD⁺. L'α-KGDH non è regolata per fosforilazione ma è inibita dai suoi prodotti (succinil-CoA, NADH).",
+  "why": "Coenzimi: TPP, lipoato, CoA, FAD, NAD⁺. La PDH è regolata da PDH chinasi e PDH fosfatasi; l'α-KGDH non è regolata per fosforilazione ma è inibita dai suoi prodotti (succinil-CoA, NADH).",
   "note": null,
   "fixed": false
  },
@@ -25437,7 +25502,7 @@
   "level": "h",
   "page": "140",
   "src": "Biochimica II",
-  "q": "Dopo un digiuno prolungato il glucosio circolante è tutto di produzione endogena. Quali organi lo producono, e in che proporzione?",
+  "q": "Dopo un digiuno notturno il glucosio circolante è tutto di produzione endogena. Quali organi lo producono, e in che proporzione?",
   "opts": [
    "Fegato (circa 90%) e rene (circa 10%)",
    "Muscolo scheletrico e cuore",
@@ -25446,7 +25511,7 @@
    "Tessuto adiposo e intestino, in parti uguali"
   ],
   "ans": 0,
-  "why": "Serve la glucosio 6-fosfatasi, presente in fegato e rene; il contributo renale aumenta nel digiuno prolungato.",
+  "why": "Serve la glucosio 6-fosfatasi, presente in fegato e rene. Nel digiuno prolungato il contributo del rene cresce molto (fino a quasi la metà, non è nelle sbobine: Lehninger).",
   "note": null,
   "fixed": false
  },
@@ -28296,7 +28361,7 @@
    "Prima per idrofobicità, poi per massa in condizioni native"
   ],
   "ans": 0,
-  "why": "La prima dimensione non è denaturante: la proteina deve conservare la sua carica nativa per fermarsi al suo pI.",
+  "why": "Nella prima dimensione non si usa SDS, che coprirebbe le cariche proprie della proteina: la proteina deve conservare la sua carica intrinseca per fermarsi al suo pI. Poi l'SDS-PAGE la separa per massa.",
   "note": null,
   "fixed": false
  },
@@ -29676,15 +29741,15 @@
   "src": "Biochimica I",
   "q": "Che cosa distingue il beriberi umido da quello secco?",
   "opts": [
-   "Alla polineurite si aggiungono edema diffuso e insufficienza respiratoria",
+   "Alla polineurite si aggiungono edema diffuso e insufficienza cardiaca",
    "Manca la polineurite periferica e compaiono solo disturbi intestinali cronici",
    "È dovuto alla carenza di riboflavina invece che di tiamina",
    "Colpisce solo il sistema nervoso centrale e non quello periferico",
    "Compare solo nei bambini allattati con latte materno carente"
   ],
   "ans": 0,
-  "why": "Beriberi secco: polineurite periferica cronica. Umido: polineurite + edema diffuso e insufficienza respiratoria. È tipico di chi mangia riso brillato, privato della cuticola che contiene la B1.",
-  "note": null,
+  "why": "Beriberi secco: polineurite periferica cronica. Umido: polineurite + edema e scompenso cardiaco (la forma «del cuore», come dice anche la sbobina di Biochimica II). È tipico di chi mangia riso brillato, privato della cuticola che contiene la B1.",
+  "note": "Sbobina di Biochimica I, p. 157: per il beriberi umido scrive «insufficienza respiratoria»; la forma umida è quella cardiovascolare, con scompenso cardiaco (Lehninger; anche Biochimica II la chiama il beriberi «del cuore»).",
   "fixed": false
  },
  {
@@ -30645,14 +30710,14 @@
   "src": "Biochimica I",
   "q": "Che cosa sono due epimeri?",
   "opts": [
-   "Stereoisomeri che differiscono per la configurazione di un solo carbonio, non quello che definisce la serie D/L",
+   "Stereoisomeri che differiscono per la configurazione di un solo carbonio chirale",
    "Enantiomeri che differiscono per la configurazione di tutti i carboni chirali e sono immagini speculari",
-   "Stereoisomeri che differiscono solo per la configurazione del penultimo carbonio, quello che definisce la serie D/L",
+   "Stereoisomeri che differiscono per la configurazione di tutti i carboni chirali tranne uno",
    "Isomeri di struttura che differiscono per la posizione del gruppo carbonilico, come aldosi e chetosi",
    "Forme cicliche dello stesso zucchero che differiscono per la posizione dell'OH sul carbonio anomerico"
   ],
   "ans": 0,
-  "why": "Esempio: glucosio e galattosio, che differiscono solo al C4. Le forme che differiscono al carbonio anomerico sono gli anomeri.",
+  "why": "Esempio: glucosio e galattosio, che differiscono solo al C4. Le forme cicliche che differiscono al carbonio anomerico si chiamano anomeri.",
   "note": null,
   "fixed": false
  },
@@ -34623,8 +34688,8 @@
    "Circa 300 kbp"
   ],
   "ans": 0,
-  "why": "Plasmidi fino a 10 kbp, fago λ fino a 21 kbp, cosmidi 32–45 kbp, BAC 100–300 kbp, YAC fino a 150 kbp.",
-  "note": null,
+  "why": "Plasmidi fino a 10 kbp, fago λ fino a 21 kbp, cosmidi 32–45 kbp, BAC 100–300 kbp, YAC da circa 100 kb fino a oltre 1 Mb.",
+  "note": "Sbobina di Biochimica I, p. 261: dà agli YAC una capienza di 150 kbp; in realtà accolgono da circa 100 kb fino a oltre 1 Mb (Lehninger).",
   "fixed": false
  },
  {
@@ -35035,14 +35100,14 @@
   "q": "Si deve costruire una genoteca da frammenti di circa 200 kb. Quale vettore è adatto?",
   "opts": [
    "Un BAC, che veicola fra 100 e 300 kbp",
-   "Un YAC, che veicola fino a 150 kbp",
+   "Un vettore virale AAV, che veicola fino a 5 kbp",
    "Un cosmide, che veicola fra 32 e 45 kbp",
    "Il fago λ, che veicola fino a 21 kbp",
    "Un plasmide pUC, che veicola fino a 10 kbp"
   ],
   "ans": 0,
-  "why": "200 kb supera la capienza di YAC, cosmidi, fago λ e plasmidi: resta il cromosoma artificiale batterico.",
-  "note": null,
+  "why": "200 kb supera la capienza di cosmidi, fago λ, plasmidi e vettori AAV: serve un cromosoma artificiale batterico (BAC). Anche uno YAC andrebbe bene, ma non è tra le opzioni.",
+  "note": "Sbobina di Biochimica I, p. 261: dà agli YAC una capienza di 150 kbp; in realtà accolgono da circa 100 kb fino a oltre 1 Mb (Lehninger).",
   "fixed": false
  },
  {
@@ -38271,7 +38336,7 @@
    "Un ponte salino tra due arginine e un aspartato"
   ],
   "ans": 0,
-  "why": "L'ANP nasce come precursore di 50 amminoacidi e viene tagliato a 28; due cisteine formano un ponte disolfuro che chiude l'anello.",
+  "why": "L'ANP attivo ha 28 amminoacidi e deriva per taglio da un proormone più lungo (126 aa, Lehninger); due cisteine formano un ponte disolfuro che chiude l'anello.",
   "note": null,
   "fixed": false
  },
@@ -41387,7 +41452,7 @@
    "Non sappiamo formare l'anello pteridinico, che è solo vegetale"
   ],
   "ans": 0,
-  "why": "Piante e batteri sintetizzano l'acido p-amminobenzoico; noi no, perché non sappiamo formare quell'anello aromatico. Per questo i sulfamidici, che bloccano la sintesi batterica del PABA, non colpiscono le nostre cellule.",
+  "why": "Piante e batteri sintetizzano l'acido p-amminobenzoico e lo incorporano nel folato; noi non abbiamo questa via. Per questo i sulfamidici, analoghi del PABA che inibiscono la diidropteroato sintasi batterica, non colpiscono le nostre cellule.",
   "note": null,
   "fixed": false
  },
@@ -41570,15 +41635,15 @@
   "src": "Biologia molecolare",
   "q": "Come generano il radicale alcune ribonucleotide reduttasi di batteri anaerobi, che non possono usare l'ossigeno?",
   "opts": [
-   "Con un cluster ferro-zolfo o con un centro binucleare a manganese",
+   "Con un cluster Fe-S che, con la SAM, forma un radicale glicilico",
    "Con un radicale tirosilico generato dal centro diferrico e dall'O₂",
    "Con il NADPH che cede direttamente un elettrone al C2' del ribosio",
    "Con la tioredossina, che forma il radicale sulle sue due cisteine",
    "Con una flavina legata all'enzima che si riduce alla luce"
   ],
   "ans": 0,
-  "why": "La classe I usa l'O₂ e il centro diferrico di R2 per formare il radicale tirosilico. Altre classi, anche in anaerobiosi, hanno cluster Fe-S o un centro binucleare a manganese.",
-  "note": null,
+  "why": "La classe I usa l'O₂ e il centro diferrico di R2 per formare il radicale tirosilico. Negli anaerobi stretti (classe III) un cluster Fe-S con la SAM forma un radicale glicilico (non è nelle sbobine, Lehninger).",
+  "note": "Appunti di Biologia molecolare 2023/24, p. 85: tra le RNR che funzionano senza ossigeno mettono anche quelle con un centro binucleare a manganese; in realtà le RNR a manganese (classe Ib) usano comunque l'O₂ per generare il radicale tirosilico.",
   "fixed": false
  },
  {
@@ -42980,10 +43045,10 @@
    "L'aggiunta dell'intera molecola di glicina alla 5-fosforibosilamina da parte della GAR sintetasi",
    "Il trasferimento dell'ammino della glutammina al FGAR",
    "L'aggiunta dell'intero aspartato al CAIR",
-   "La carbossilazione dell'aminoimidazolo ribonucleotide (AIR) da parte della carbossilasi"
+   "La sintesi del PRPP dal ribosio 5-fosfato da parte della PRPP sintetasi"
   ],
   "ans": 0,
-  "why": "Usano ATP l'aggiunta della glicina (GAR sintetasi), l'ammino della glutammina (FGAM sintetasi), la chiusura dell'anello imidazolico (AIR sintetasi), la carbossilazione dell'AIR e l'aggiunta dell'aspartato. L'ultima chiusura, che forma l'IMP, non lo richiede.",
+  "why": "Usano ATP l'aggiunta della glicina (GAR sintetasi), l'ammino della glutammina (FGAM sintetasi), la chiusura dell'anello imidazolico (AIR sintetasi) e l'aggiunta dell'aspartato (SAICAR sintetasi); anche la sintesi del PRPP consuma ATP. Non è nelle sbobine, ma nell'uomo la carbossilazione dell'AIR usa direttamente la CO₂ senza ATP (Lehninger). L'ultima chiusura, che forma l'IMP, non lo richiede.",
   "note": "Sbobina di Biologia molecolare, lezione 8 (riassunto): dice che l'anello a 5 termini si chiude «mediante una reazione di idrolisi»; è una condensazione (con perdita di acqua) che consuma ATP, catalizzata dall'AIR sintetasi.",
   "fixed": false
  },
@@ -44351,7 +44416,7 @@
    "M2 è un recettore tirosin-chinasico che attiva la via di Ras e i fattori fos e jun"
   ],
   "ans": 0,
-  "why": "I muscarinici pari (M2, M4) inibiscono l'adenilato ciclasi; i dispari (M1, M3, M5) usano i fosfoinositidi. Nella lezione 3 la Gα attivata dall'acetilcolina apre i canali del K⁺.",
+  "why": "I muscarinici pari (M2, M4) inibiscono l'adenilato ciclasi; i dispari (M1, M3, M5) usano i fosfoinositidi. Attivato M2, la Gαi inibisce l'adenilato ciclasi e il dimero βγ liberato apre i canali del K⁺ (GIRK), iperpolarizzando la cellula (non è nelle sbobine, Lehninger).",
   "note": null,
   "fixed": false
  },

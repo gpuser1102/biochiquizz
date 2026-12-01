@@ -70,6 +70,23 @@ for k, rep in PATCH.items():
         i = x["opts"].index(old_t)
         assert i != x["ans"] and new_t not in x["opts"], k
         x["opts"][i] = new_t
+# revisione 4: correzioni di testo (EDIT) – domanda, opzione giusta, opzioni intere, why, note; l'ID resta invariato
+EDIT = {}
+for f in sorted(glob.glob(os.path.join(HERE, "opts_v3_*.py"))):
+    for k, v in getattr(importlib.import_module(os.path.basename(f)[:-3]), "EDIT", {}).items():
+        assert k not in EDIT and k in byid, k
+        EDIT[k] = v
+for k, d in EDIT.items():
+    x = byid[k]
+    assert set(d) <= {"q", "correct", "opts", "why", "note"}, k
+    if "opts" in d:
+        o = list(d["opts"]); assert len(o) == 5 and len(set(o)) == 5 and not x["fixed"], k
+        x["opts"], x["ans"] = o, 0
+    if "correct" in d:
+        assert d["correct"] not in x["opts"], k
+        x["opts"][x["ans"]] = d["correct"]
+    for f_ in ("q", "why", "note"):
+        if f_ in d: x[f_] = d[f_]
 miss = [x["id"] for x in B if len(x["opts"]) != 5]
 assert all(len(x["opts"]) in (4, 5) for x in B)
 if miss: print(f"ancora a 4 opzioni: {len(miss)} domande (da completare)")

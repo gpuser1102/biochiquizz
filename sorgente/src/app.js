@@ -132,11 +132,12 @@
 
   /* ---------------- Ripetizione spaziata: algoritmo SM-2 ----------------
      Card nuove → passi di apprendimento (1 min, 10 min) → ripasso a giorni con intervallo × facilità.
+     Card nuova giusta al primo colpo: niente passi, torna direttamente tra CFG.firstRightIvl giorni (più varietà nella sessione).
      Errore su una card imparata = "lapse": facilità −20%, intervallo azzerato a 1 giorno, ripasso tra 10 min.
      La giornata inizia alle 4 di mattina. */
   const MIN = 60e3, HOUR = 36e5, DAY = 864e5;
   const CFG = { learn: [1 * MIN, 10 * MIN], relearn: [10 * MIN], gradIvl: 1, easyIvl: 4, startEase: 2.5, minEase: 1.3,
-    easyBonus: 1.3, hardMult: 1.2, learnAhead: 20 * MIN, leech: 8, mature: 21, hardRelearn: [1 * MIN, 10 * MIN] };
+    easyBonus: 1.3, hardMult: 1.2, learnAhead: 20 * MIN, leech: 8, mature: 21, hardRelearn: [1 * MIN, 10 * MIN], firstRightIvl: 2, recentWin: 15 };
   const dayStart = t => { const d = new Date(t - 4 * HOUR); d.setHours(4, 0, 0, 0); return d.getTime(); };
   const today = () => { const d = new Date(dayStart(Date.now())); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
   const newState = () => ({ type: "new", step: 0, ease: CFG.startEase, ivl: 0, due: 0, lapses: 0, right: 0, wrong: 0, seen: 0 });
@@ -147,7 +148,10 @@
     if (st.type !== "review") {
       const relearning = st.type === "relearn";
       const steps = relearning ? (isHard() ? CFG.hardRelearn : CFG.relearn) : CFG.learn;
-      if (st.type === "new") st.type = "learn";
+      const firstTry = st.type === "new";
+      if (firstTry) st.type = "learn";
+      // giusta al primo colpo: salta i passi di apprendimento, non ritorna nella stessa sessione
+      if (firstTry && r >= 3) { st.ivl = r === 4 ? CFG.easyIvl : CFG.firstRightIvl; st.type = "review"; st.step = 0; st.due = dayStart(now) + st.ivl * DAY; return; }
       if (r === 1) { st.step = 0; st.due = now + steps[0]; return; }
       if (r === 2) { const cur = steps[st.step] || steps[0], nxt = steps[st.step + 1]; st.due = now + (nxt ? (cur + nxt) / 2 : cur * 1.5); return; }
       if (r === 3 && st.step + 1 < steps.length) { st.step++; st.due = now + steps[st.step]; return; }
@@ -221,7 +225,11 @@
       // ripasso extra: più probabili le card con facilità bassa o molti errori
       const list = pool.filter(c => fresh(c) && st(c));
       const src = list.length ? list : pool.filter(fresh).length ? pool.filter(fresh) : pool;
-      const w = src.map(c => st(c) ? (3.2 - st(c).ease) + st(c).lapses * .5 + (st(c).wrong > st(c).right ? 1 : 0) + .2 : 1);
+      // le card sempre giuste tornano raramente, quelle già viste oggi ancora meno
+      const sod = dayStart(now);
+      const w = src.map(c => { const x = st(c); if (!x) return 1;
+        const base = x.wrong === 0 && x.lapses === 0 ? .15 : (3.2 - x.ease) + x.lapses * .5 + (x.wrong > x.right ? 1 : 0) + .2;
+        return base * (x.last >= sod ? .3 : 1); });
       let x = Math.random() * w.reduce((a, b) => a + b, 0);
       for (let i = 0; i < src.length; i++) { x -= w[i]; if (x <= 0) return { c: src[i], extra: true }; }
       return { c: src[src.length - 1], extra: true };
@@ -795,7 +803,7 @@
     }
     doneShown = false;
     const c = Object.assign({}, pick.c, { extra: !!pick.extra });
-    shown++; recent.push(c.id); if (recent.length > Math.min(4, Math.max(1, eligible().length - 1))) recent.shift();
+    shown++; recent.push(c.id); while (recent.length > Math.min(CFG.recentWin, Math.max(1, eligible().length - 1))) recent.shift();
     const el = c.kind === "mol" ? molCard(c) : c.kind === "mv" ? mvCard(c) : c.kind === "rx" ? rxCard(c) : c.kind === "ex" ? examCard(c) : nxCard(c);
     feed().append(h("section", { class: "slide" }, el));
     fitCard(el);

@@ -43110,6 +43110,2609 @@
   "fixed": false
  },
  {
+  "id": "u1203-005",
+  "topic": "d1-metabolismo",
+  "level": "h",
+  "page": "7",
+  "src": "Biochimica I",
+  "q": "Il citosol contiene circa un migliaio di piccole molecole organiche (amminoacidi, nucleotidi, zuccheri fosforilati, acidi carbossilici). Perché non escono liberamente dalla cellula?",
+  "opts": [
+   "Sono legate covalentemente al citoscheletro, che le trattiene nel citosol",
+   "Sono troppo grandi per i pori della membrana, aperti solo ad acqua e gas",
+   "Sono apolari e restano sciolte tra le code idrofobiche del doppio strato",
+   "Si legano agli ioni del citosol e formano aggregati insolubili nel citoplasma",
+   "Sono polari o cariche, e il doppio strato lipidico non le lascia passare"
+  ],
+  "ans": 4,
+  "why": "La sbobina sottolinea che queste molecole sono polari o cariche e quindi solubili in acqua: per questo la membrana plasmatica, con il suo interno idrofobico, è impermeabile a esse e servono trasportatori.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-006",
+  "topic": "d1-acqua",
+  "level": "f",
+  "page": "9",
+  "src": "Biochimica I",
+  "q": "Quale solvente è adatto a sciogliere composti idrofobici come lipidi e cere?",
+  "opts": [
+   "Acqua pura",
+   "Salamoia",
+   "Acqua di mare",
+   "Cloroformio",
+   "Acqua zuccherata"
+  ],
+  "ans": 3,
+  "why": "I solventi apolari come cloroformio e benzene sciolgono le molecole idrofobiche; acqua e soluzioni acquose sciolgono sali e molecole polari o cariche.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-008",
+  "topic": "d1-acqua",
+  "level": "m",
+  "page": "9",
+  "src": "Biochimica I",
+  "q": "Quale di questi gruppi NON favorisce la solubilità in acqua di una biomolecola?",
+  "opts": [
+   "Un gruppo carbossilico ionizzato",
+   "Un gruppo amminico protonato",
+   "Una lunga catena idrocarburica",
+   "Un gruppo estere fosforico",
+   "Un gruppo anidride fosforica"
+  ],
+  "ans": 2,
+  "why": "Secondo la sbobina l'acqua scioglie le biomolecole con gruppi carichi: carbossili ionizzati, ammine protonate, esteri e anidridi fosforiche. Una catena idrocarburica è apolare e non forma legami a idrogeno.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-009",
+  "topic": "d1-acqua",
+  "level": "a",
+  "page": "8",
+  "src": "Biochimica I",
+  "q": "La sbobina dice che ogni molecola d'acqua forma legami a idrogeno con altre quattro «nel ghiaccio». Perché questa precisazione?",
+  "opts": [
+   "Nel liquido l'ossigeno perde la geometria tetraedrica e non forma più legami",
+   "Nel liquido ogni molecola fa più di quattro legami, perché è più vicina alle altre",
+   "Nel liquido le molecole si muovono e i legami si rompono e riformano di continuo",
+   "Nel liquido i legami a idrogeno diventano covalenti e non si contano più come tali",
+   "Nel liquido l'acqua è quasi tutta ionizzata e i legami uniscono solo H₃O⁺ e OH⁻"
+  ],
+  "ans": 2,
+  "why": "La geometria quasi tetraedrica permette quattro legami a idrogeno, realizzati in modo stabile nel reticolo del ghiaccio; nel liquido le molecole sono disordinate e in movimento, i legami si formano e si rompono continuamente e in media sono meno di quattro (circa 3,4 secondo Lehninger, non è nelle sbobine).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-010",
+  "topic": "d2-classificazione",
+  "level": "f",
+  "page": "16",
+  "src": "Biochimica I",
+  "q": "Quali amminoacidi conferiscono alle proteine la capacità di assorbire la luce a 280 nm?",
+  "opts": [
+   "I solforati: Cys e Met",
+   "I basici: Lys, Arg e His",
+   "Gli acidi: Asp e Glu",
+   "Gli alifatici: Val, Leu e Ile",
+   "Gli aromatici: Phe, Tyr e Trp"
+  ],
+  "ans": 4,
+  "why": "Gli anelli aromatici assorbono nell'ultravioletto e danno alle proteine l'assorbimento a 280 nm, sfruttato con lo spettrofotometro per rilevarle e dosarle.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-012",
+  "topic": "d2-classificazione",
+  "level": "a",
+  "page": "16, 33–34",
+  "src": "Biochimica I",
+  "q": "Due proteine pure, alla stessa concentrazione molare, danno assorbanze a 280 nm molto diverse. Qual è la spiegazione più probabile?",
+  "opts": [
+   "Hanno un diverso punto isoelettrico, che sposta il loro massimo di assorbimento",
+   "Hanno un diverso contenuto di triptofano e tirosina, quindi un diverso ε",
+   "Hanno un diverso numero di legami peptidici, che assorbono proprio a 280 nm",
+   "Hanno un diverso peso molecolare, e l'assorbanza dipende solo dalla massa",
+   "Hanno un diverso contenuto di α-eliche, che assorbono più dei foglietti β"
+  ],
+  "ans": 1,
+  "why": "Per la legge di Lambert-Beer A = ε·c·l: a parità di concentrazione e cammino ottico conta ε, che per una proteina deriva dagli amminoacidi aromatici che contiene (soprattutto il triptofano, poi la tirosina). I legami peptidici assorbono molto più in basso, intorno a 200–220 nm (non è nelle sbobine).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-014",
+  "topic": "d2-nutrizionale",
+  "level": "f",
+  "page": "20",
+  "src": "Biochimica I",
+  "q": "Quale di questi amminoacidi è essenziale?",
+  "opts": [
+   "Treonina",
+   "Alanina",
+   "Serina",
+   "Asparagina",
+   "Glutammato"
+  ],
+  "ans": 0,
+  "why": "Nella tabella della sbobina gli essenziali sono isoleucina, leucina, valina, istidina, lisina, metionina, fenilalanina, triptofano e treonina; alanina, serina, asparagina e glutammato sono non essenziali.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-015",
+  "topic": "d2-nutrizionale",
+  "level": "m",
+  "page": "20",
+  "src": "Biochimica I",
+  "q": "La tirosina è semiessenziale. Da quale amminoacido si ricava?",
+  "opts": [
+   "Triptofano",
+   "Isoleucina",
+   "Fenilalanina",
+   "Metionina",
+   "Glutammina"
+  ],
+  "ans": 2,
+  "why": "I semiessenziali si ricavano da altri amminoacidi se questi arrivano a sufficienza con la dieta: la tirosina dalla fenilalanina, la cisteina dalla metionina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-016",
+  "topic": "d2-nutrizionale",
+  "level": "m",
+  "page": "20",
+  "src": "Biochimica I",
+  "q": "Quale gruppo comprende solo amminoacidi condizionalmente essenziali, secondo la tabella della sbobina?",
+  "opts": [
+   "Leucina, lisina, valina e treonina",
+   "Alanina, serina, aspartato e glutammato",
+   "Cisteina, tirosina, metionina e fenilalanina",
+   "Istidina, triptofano, asparagina e serina",
+   "Arginina, glicina, glutammina e prolina"
+  ],
+  "ans": 4,
+  "why": "La tabella elenca come condizionalmente essenziali arginina, glicina, glutammina e prolina: l'organismo li sintetizza, ma in fasi come la crescita servono anche con la dieta. Leucina, lisina, valina e treonina sono essenziali.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-017",
+  "topic": "d2-nutrizionale",
+  "level": "l",
+  "page": "20",
+  "src": "Biochimica I",
+  "q": "La transaminasi che forma alanina dal piruvato (alanina transaminasi, ALT) è nota anche con quale sigla?",
+  "opts": [
+   "GOT, glutammato-ossalacetato transaminasi",
+   "GPT, glutammato-piruvato transaminasi",
+   "GTP, guanosina trifosfato transaminasi",
+   "LDH, lattato deidrogenasi piruvica",
+   "PDH, piruvato deidrogenasi transaminasi"
+  ],
+  "ans": 1,
+  "why": "L'ALT trasferisce il gruppo amminico dal glutammato al piruvato (che diventa alanina) formando α-chetoglutarato: per questo si chiama anche GPT. La GOT è l'aspartato transaminasi (AST).",
+  "note": "Sbobina di Biochimica I, p. 20: c'è scritto «catalizzata dalla GTP o alanina transaminasi»; la sigla corretta è GPT (glutammato-piruvato transaminasi), il GTP è un nucleotide (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-020",
+  "topic": "d4-hbmb",
+  "level": "m",
+  "page": "73",
+  "src": "Biochimica I",
+  "q": "Mioglobina e catene dell'emoglobina hanno un ripiegamento quasi identico. Secondo la sbobina, quale tratto cambia?",
+  "opts": [
+   "L'elica F, che nella mioglobina non coordina il ferro",
+   "L'elica E, assente nelle catene dell'emoglobina",
+   "L'elica A, che nella mioglobina è un foglietto β",
+   "L'elica D, molto più pronunciata nella mioglobina",
+   "L'elica H, che nell'emoglobina forma la tasca dell'eme"
+  ],
+  "ans": 3,
+  "why": "La sbobina indica come unica differenza del ripiegamento globale l'elica D, molto più pronunciata nella mioglobina (nelle catene α dell'emoglobina manca del tutto, Stryer). Le eliche E ed F, con le istidine distale e prossimale, sono conservate in entrambe.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-021",
+  "topic": "d4-hbmb",
+  "level": "h",
+  "page": "73–75",
+  "src": "Biochimica I",
+  "q": "Perché la mioglobina non mostra cooperatività, pur avendo un eme e una tasca simili a quelli di una subunità di emoglobina?",
+  "opts": [
+   "Il suo ferro è allo stato ferrico e lega l'O₂ in modo irreversibile",
+   "Non ha l'istidina prossimale, quindi il ferro non si muove con l'O₂",
+   "È una sola catena: non ha altre subunità a cui trasmettere il cambio",
+   "Ha affinità troppo bassa per legare più di un O₂ alla volta sull'eme",
+   "Lega quattro O₂ contemporaneamente, quindi la curva resta iperbolica"
+  ],
+  "ans": 2,
+  "why": "La cooperatività nasce dai contatti tra subunità: il cambio conformazionale di una subunità che lega l'O₂ si trasmette alle altre. La mioglobina ha solo struttura terziaria, un eme e un solo O₂: coefficiente di Hill 1 e curva iperbolica.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-022",
+  "topic": "d4-hbmb",
+  "level": "l",
+  "page": "72",
+  "src": "Biochimica I",
+  "q": "Quali residui, oltre all'istidina distale, creano l'ambiente idrofobico della tasca dell'eme nella mioglobina?",
+  "opts": [
+   "Aspartato E11 e lisina CD1",
+   "Serina E11 e glutammato CD1",
+   "Arginina E11 e istidina CD1",
+   "Glutammina E11 e tirosina CD1",
+   "Valina E11 e fenilalanina CD1"
+  ],
+  "ans": 4,
+  "why": "Le catene laterali apolari di Val E11 e Phe CD1 sporgono nella tasca, tengono fuori l'acqua e mantengono il ferro ferroso in grado di legare l'O₂ in modo reversibile.",
+  "note": "Sbobina di Biochimica I, p. 72: c'è scritto che l'ambiente idrofobico «deriva dall'alanina 11 e dalla fenilalanina CD1»; il residuo in posizione E11 è una valina (Val E11, Stryer).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-025",
+  "topic": "d6-cinetica",
+  "level": "m",
+  "page": "121",
+  "src": "Biochimica I",
+  "q": "Nello schema E + S ⇄ ES → E + P, quale costante di velocità è di secondo ordine?",
+  "opts": [
+   "k₂, perché trasforma ES in due prodotti",
+   "k₋₁, perché libera insieme E e S",
+   "kcat, perché dipende dalla [E] totale",
+   "k₁, perché dipende sia da [E] sia da [S]",
+   "Nessuna: sono tutte costanti di primo ordine"
+  ],
+  "ans": 3,
+  "why": "k₁ descrive la formazione di ES e dipende dalle concentrazioni di enzima e substrato (secondo ordine); k₋₁ e k₂ dipendono solo da [ES] (primo ordine).",
+  "note": "Sbobina di Biochimica I, p. 121: chiama k₁ «costante di formazione di prodotto» e k₂ «costante di decomposizione»; k₁ è la costante di formazione del complesso ES, k₂ quella della sua trasformazione in E + P (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-026",
+  "topic": "d6-cinetica",
+  "level": "a",
+  "page": "122",
+  "src": "Biochimica I",
+  "q": "Che cosa succede quando la [S] è molto più alta della Km?",
+  "opts": [
+   "Quasi tutto l'enzima è ES e v ≈ Vmax, indipendente da [S]",
+   "Quasi tutto l'enzima è libero e v cresce in modo lineare con [S]",
+   "Metà dell'enzima è legato come ES e v resta a metà della Vmax",
+   "La Km si abbassa e l'enzima diventa più affine per il substrato",
+   "Prevale la reazione inversa e v diminuisce al crescere di [S]"
+  ],
+  "ans": 0,
+  "why": "A saturazione l'enzima totale coincide con il complesso ES: la velocità dipende solo da [E]T e aggiungere substrato non la aumenta più. La Km è una costante e non cambia con [S].",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-027",
+  "topic": "d6-cinetica",
+  "level": "m",
+  "page": "123",
+  "src": "Biochimica I",
+  "q": "Un enzima ha Km = 0,1 mM per il substrato S e Km = 5 mM per il substrato S'. Che cosa concludi?",
+  "opts": [
+   "Ha più affinità per S, e arriva a metà Vmax a [S] più bassa",
+   "Ha più affinità per S', perché la sua Km è più grande",
+   "Trasforma S' più in fretta, perché la Km alta indica Vmax alta",
+   "Non può legare S', perché una Km così alta esclude il legame",
+   "Ha la stessa affinità, perché la Km non dipende dal substrato"
+  ],
+  "ans": 0,
+  "why": "Più bassa è la Km, più alta è l'affinità: con S l'enzima raggiunge metà della Vmax già a 0,1 mM. S' viene comunque trasformato, ma servono concentrazioni molto più alte.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-028",
+  "topic": "d6-cinetica",
+  "level": "h",
+  "page": "124",
+  "src": "Biochimica I",
+  "q": "Dopo un pasto la glicemia nella vena porta passa da circa 5 a 10 mM. Che cosa succede alla fosforilazione del glucosio nel fegato?",
+  "opts": [
+   "Resta uguale: l'esochinasi epatica è già satura e lavora alla sua Vmax",
+   "Diminuisce: il glucosio in eccesso inibisce la glucochinasi a Km alta",
+   "Aumenta: l'esochinasi ha Km alta e accelera solo a glicemia elevata",
+   "Aumenta: la glucochinasi ha Km alta e non è satura, l'esochinasi sì",
+   "Resta uguale: la glucochinasi ha Km bassa ed è già satura a digiuno"
+  ],
+  "ans": 3,
+  "why": "L'esochinasi, presente in tutte le cellule, ha Km bassa ed è satura già alla glicemia di digiuno. La glucochinasi epatica ha Km alta: a 10 mM lavora più in fretta che a 5 mM, così il fegato capta il glucosio in eccesso.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-029",
+  "topic": "d6-cinetica",
+  "level": "l",
+  "page": "125",
+  "src": "Biochimica I",
+  "q": "Nel grafico dei doppi reciproci (Lineweaver-Burk), quanto vale la pendenza della retta?",
+  "opts": [
+   "Km/Vmax",
+   "Vmax/Km",
+   "1/Vmax",
+   "−1/Km",
+   "Km·Vmax"
+  ],
+  "ans": 0,
+  "why": "Facendo il reciproco dell'equazione di Michaelis-Menten si ottiene 1/v₀ = (Km/Vmax)·(1/[S]) + 1/Vmax: la pendenza è Km/Vmax, l'intercetta sull'asse y 1/Vmax e quella sull'asse x −1/Km.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-030",
+  "topic": "d6-cinetica",
+  "level": "m",
+  "page": "122–123",
+  "src": "Biochimica I",
+  "q": "Che cosa distingue la curva v/[S] di un enzima allosterico da quella di Michaelis-Menten?",
+  "opts": [
+   "È iperbolica, ma la Km cambia con la quantità di enzima presente",
+   "È lineare, perché un enzima allosterico non si satura mai di substrato",
+   "È iperbolica, ma la Vmax non dipende più dalla quantità di enzima",
+   "È sigmoidale perché l'enzima ha un unico sito per il suo substrato",
+   "È sigmoidale e dipende anche da ligandi che si legano ad altri siti"
+  ],
+  "ans": 4,
+  "why": "Gli enzimi allosterici non seguono la cinetica di Michaelis-Menten: hanno curve sigmoidali e la loro attività è accelerata o rallentata da molecole che si legano ai siti allosterici, diversi dal sito attivo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-033",
+  "topic": "d6-inibizione",
+  "level": "a",
+  "page": "144–145",
+  "src": "Biochimica I",
+  "q": "Un inibitore competitivo, alla concentrazione usata, raddoppia la Km apparente (α = 2). A [S] = Km, quale frazione della Vmax ottieni?",
+  "opts": [
+   "Metà",
+   "Un quarto",
+   "Due terzi",
+   "Un terzo",
+   "Un sesto"
+  ],
+  "ans": 3,
+  "why": "v = Vmax·[S]/(α·Km + [S]) = Vmax·Km/(2Km + Km) = Vmax/3. Senza inibitore, a [S] = Km, la velocità sarebbe Vmax/2.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-034",
+  "topic": "d6-inibizione",
+  "level": "a",
+  "page": "147",
+  "src": "Biochimica I",
+  "q": "Nell'inibizione mista, a quali equilibri si riferiscono le due costanti di inibizione Kᵢ e K'ᵢ?",
+  "opts": [
+   "Kᵢ a E + S ⇄ ES, K'ᵢ a ES + I ⇄ ESI",
+   "Kᵢ a E + I ⇄ EI, K'ᵢ a E + S ⇄ ES",
+   "Kᵢ a ES ⇄ E + P, K'ᵢ a EI ⇄ E + I",
+   "Kᵢ a ESI ⇄ EI + S, K'ᵢ a E + S ⇄ ES",
+   "Kᵢ a E + I ⇄ EI, K'ᵢ a ES + I ⇄ ESI"
+  ],
+  "ans": 4,
+  "why": "L'inibitore misto lega sia l'enzima libero (equilibrio E + I ⇄ EI, costante Kᵢ, termine α) sia il complesso ES (ES + I ⇄ ESI, costante K'ᵢ, termine α'). Nel caso non competitivo puro α = α'.",
+  "note": "Sbobina di Biochimica I, p. 147: definisce Kᵢ come «costante dell'equilibrio tra enzima libero e complesso ES» e dice che nell'inibizione mista α e α' «sono identici»; Kᵢ riguarda l'equilibrio tra E ed EI, e α = α' vale solo per la non competitiva pura, caso particolare della mista (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-035",
+  "topic": "d6-inibizione",
+  "level": "h",
+  "page": "147",
+  "src": "Biochimica I",
+  "q": "Nel grafico dei doppi reciproci, dove si incrociano le rette con e senza un inibitore non competitivo puro?",
+  "opts": [
+   "Sull'asse y, in 1/Vmax, perché la Vmax non cambia",
+   "Sull'asse x, in −1/Km, perché la Km non cambia",
+   "Mai: sono parallele, perché la pendenza è la stessa",
+   "Sopra l'asse x a sinistra, perché cambiano Km e Vmax",
+   "Nell'origine, perché passano entrambe per lo zero"
+  ],
+  "ans": 1,
+  "why": "Il non competitivo puro abbassa la Vmax (intercetta 1/Vmax più alta) senza modificare la Km: le rette hanno la stessa intercetta −1/Km sull'asse x. Il punto d'incrocio non è scritto nel testo della sbobina (Lehninger); le rette parallele sono dell'incompetitivo, l'incrocio sull'asse y del competitivo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-036",
+  "topic": "d6-inibizione",
+  "level": "h",
+  "page": "23, 144",
+  "src": "Biochimica I",
+  "q": "Per capire se un inibitore è reversibile o irreversibile sottoponi l'enzima inibito a dialisi. Che cosa ti aspetti?",
+  "opts": [
+   "Se è irreversibile l'attività torna; se è reversibile l'enzima resta inattivo",
+   "In entrambi i casi l'attività torna, perché la dialisi rompe ogni legame",
+   "Se è reversibile l'attività torna; se è covalente l'enzima resta inattivo",
+   "In entrambi i casi l'enzima resta inattivo, perché la dialisi lo denatura",
+   "Torna solo con gli incompetitivi, perché si staccano insieme al substrato"
+  ],
+  "ans": 2,
+  "why": "La dialisi allontana le piccole molecole sfruttando le dimensioni maggiori delle proteine: un inibitore legato con legami non covalenti si dissocia e viene rimosso, uno legato covalentemente resta sull'enzima. L'uso della dialisi per distinguerli non è nelle sbobine (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-037",
+  "topic": "d6-regolazione",
+  "level": "m",
+  "page": "149",
+  "src": "Biochimica I",
+  "q": "Nell'aspartato transcarbamilasi, quale molecola agisce da modulatore allosterico omotropico?",
+  "opts": [
+   "Il CTP, prodotto finale della via",
+   "L'ATP, purina che segnala energia",
+   "L'aspartato, substrato dell'enzima",
+   "L'UTP, pirimidina simile al CTP",
+   "Il GTP, legato alle catene regolatrici"
+  ],
+  "ans": 2,
+  "why": "Il modulatore è omotropico quando è il substrato stesso: il legame dell'aspartato rende la curva sigmoidale (cooperatività). CTP e ATP si legano alle subunità regolatrici e sono modulatori eterotropici, il primo negativo (curva verso destra), il secondo positivo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-039",
+  "topic": "d6-regolazione",
+  "level": "a",
+  "page": "151",
+  "src": "Biochimica I",
+  "q": "Perché nel cuore prevale l'isoenzima H₄ della lattato deidrogenasi?",
+  "opts": [
+   "Lavora meglio in anaerobiosi e trasforma in fretta il piruvato in lattato",
+   "Ha bassa affinità per i substrati, così non si satura durante lo sforzo",
+   "Lavora meglio in aerobiosi: il piruvato lo inibisce e va ossidato",
+   "Non è inibito dal piruvato, quindi produce lattato anche a riposo",
+   "Usa il FAD al posto del NAD⁺, che nel cuore è più abbondante"
+  ],
+  "ans": 2,
+  "why": "Secondo la sbobina H₄ ha maggiore affinità per i substrati, è inibito dal piruvato e lavora meglio in ambiente aerobio: nel cuore, tessuto aerobio, il piruvato non diventa lattato ma viene ossidato nel mitocondrio. M₄ lavora meglio in anaerobiosi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-040",
+  "topic": "d6-regolazione",
+  "level": "f",
+  "page": "152",
+  "src": "Biochimica I",
+  "q": "Quali cellule producono l'enteropeptidasi (enterochinasi)?",
+  "opts": [
+   "Le cellule acinose del pancreas",
+   "Gli enterociti dell'intestino",
+   "Le cellule principali dello stomaco",
+   "Gli epatociti dei lobuli epatici",
+   "Le cellule β delle isole pancreatiche"
+  ],
+  "ans": 1,
+  "why": "Gli zimogeni sono prodotti dalle cellule acinose del pancreas esocrino; nel lume intestinale l'enteropeptidasi prodotta dagli enterociti converte il tripsinogeno in tripsina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-041",
+  "topic": "d6-regolazione",
+  "level": "h",
+  "page": "152–153",
+  "src": "Biochimica I",
+  "q": "Un neonato ha un deficit congenito di enteropeptidasi. Quali proteasi pancreatiche restano in gran parte inattive nel lume intestinale?",
+  "opts": [
+   "Solo la tripsina; gli altri zimogeni si attivano da soli",
+   "Solo chimotripsina ed elastasi, attivate dall'enterochinasi",
+   "Tripsina, chimotripsina, elastasi e carbossipeptidasi",
+   "Nessuna, perché la pepsina attiva tutti gli zimogeni",
+   "Solo la carbossipeptidasi, che dipende dall'enterochinasi"
+  ],
+  "ans": 2,
+  "why": "L'enteropeptidasi attiva il tripsinogeno; la tripsina poi si autoattiva e attiva chimotripsinogeno, procarbossipeptidasi e proelastasi. Senza il primo passaggio l'intera cascata resta quasi ferma e le proteine della dieta non vengono digerite.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-042",
+  "topic": "d6-regolazione",
+  "level": "m",
+  "page": "153",
+  "src": "Biochimica I",
+  "q": "Perché è proprio la tripsina a tagliare il chimotripsinogeno tra Arg15 e Ile16?",
+  "opts": [
+   "Taglia dopo residui aromatici, come l'isoleucina in posizione 16",
+   "Taglia dopo residui piccoli, come la serina in posizione 14",
+   "Taglia dopo residui acidi, come i quattro aspartati iniziali",
+   "Taglia dopo residui idrofobici, come la leucina in posizione 13",
+   "Taglia dopo residui basici, come l'arginina in posizione 15"
+  ],
+  "ans": 4,
+  "why": "La tasca di specificità della tripsina è profonda e accoglie le catene laterali basiche di lisina e arginina: il legame tagliato è quello che segue il residuo basico. I residui aromatici sono riconosciuti dalla chimotripsina.",
+  "note": "Sbobina di Biochimica I, p. 153 (e p. 132): c'è scritto che la tripsina «riconosce legami peptidici contenenti aa aromatici» (o con catene idrofobiche); la tripsina taglia dopo Lys e Arg, è la chimotripsina a preferire gli aromatici, come la stessa sbobina dice a p. 135 (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-046",
+  "topic": "d6-marcatori",
+  "level": "a",
+  "page": "128",
+  "src": "Biochimica I",
+  "q": "Perché è utile che la sintesi degli acidi grassi (citosol) e la loro ossidazione (mitocondrio) stiano in compartimenti diversi?",
+  "opts": [
+   "La sintesi richiede ossigeno, che si trova solo dentro il mitocondrio",
+   "Due vie opposte separate non si annullano e si regolano a parte",
+   "L'ossidazione richiede NADPH, che si produce soltanto nel citosol",
+   "Gli acidi grassi non possono mai attraversare la membrana mitocondriale",
+   "La sintesi ha bisogno degli enzimi idrolitici che stanno nei lisosomi"
+  ],
+  "ans": 1,
+  "why": "La sbobina sottolinea che la compartimentazione è fondamentale nel controllo metabolico; tenendo separate due vie opposte si evita un ciclo inutile che consumerebbe energia e ognuna può essere regolata per conto suo (il motivo non è nelle sbobine, Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-047",
+  "topic": "d6-marcatori",
+  "level": "h",
+  "page": "129–130",
+  "src": "Biochimica I",
+  "q": "Dopo una maratona un atleta ha la creatina chinasi totale molto alta, ma la frazione CK-MB è normale. Come interpreti il dato?",
+  "opts": [
+   "L'aumento viene dal cuore, che contiene soprattutto CK-MM",
+   "È in corso un infarto, perché la CK-MB sale dopo la CK totale",
+   "L'aumento viene dal cervello, che contiene soprattutto CK-MB",
+   "Il dato è impossibile: la CK totale sale solo con la CK-MB",
+   "L'aumento viene dal muscolo scheletrico, ricco di CK-MM"
+  ],
+  "ans": 4,
+  "why": "Le isoforme della CK sono distribuite in modo diverso nei tessuti e indicano l'organo danneggiato: la CK-MB è tipica del miocardio, la CK-MM (CK3) del muscolo scheletrico, la CK-BB (CK1) del cervello. Il dettaglio delle isoforme per tessuto non è nelle sbobine (Lehninger).",
+  "note": "Sbobina di Biochimica I, pp. 129–130: l'enzima è chiamato «cheratinachinasi»; il nome corretto è creatina chinasi (CK), che non ha nulla a che fare con la cheratina.",
+  "fixed": false
+ },
+ {
+  "id": "u1203-049",
+  "topic": "d9-glicosidico",
+  "level": "a",
+  "page": "188",
+  "src": "Biochimica I",
+  "q": "Nel lattosio, quale residuo conserva il carbonio anomerico libero che rende lo zucchero riducente?",
+  "opts": [
+   "Il galattosio, con il C1 non impegnato nel legame",
+   "Il glucosio, con il C1 non impegnato nel legame",
+   "Il glucosio, con il C4 non impegnato nel legame",
+   "Il galattosio, con il C4 non impegnato nel legame",
+   "Nessuno, perché entrambi i C1 sono impegnati"
+  ],
+  "ans": 1,
+  "why": "Nel lattosio il C1 del galattosio (anomero β) è impegnato nel legame β(1→4) con il C4 del glucosio, che è all'estremità non riducente; il C1 del glucosio resta libero e ossidabile, quindi il lattosio è riducente.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-050",
+  "topic": "d9-glicosidico",
+  "level": "a",
+  "page": "189–190",
+  "src": "Biochimica I",
+  "q": "Perché le numerose ramificazioni del glicogeno ne permettono una mobilizzazione rapida?",
+  "opts": [
+   "Creano molte estremità riducenti, su cui la fosforilasi lavora insieme",
+   "I legami α(1→6) si idrolizzano più in fretta dei legami α(1→4)",
+   "Rendono il glicogeno solubile nel sangue, da cui esce dal fegato",
+   "Creano tante estremità non riducenti, su cui gli enzimi agiscono",
+   "Riducono le estremità, così gli enzimi trovano subito l'unica libera"
+  ],
+  "ans": 3,
+  "why": "Ogni ramificazione aggiunge un'estremità non riducente; gli enzimi che degradano o allungano il glicogeno agiscono proprio su queste estremità, quindi tante estremità significano molti punti di attacco contemporanei. L'estremità riducente è una sola e non è usata dagli enzimi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-052",
+  "topic": "d9-glicoproteine",
+  "level": "m",
+  "page": "193",
+  "src": "Biochimica I",
+  "q": "Nella marcatura delle idrolasi lisosomiali, che cosa fa la fosfodiesterasi della seconda tappa?",
+  "opts": [
+   "Stacca la N-acetilglucosammina e lascia il mannosio 6-fosfato",
+   "Aggiunge la N-acetilglucosammina fosfato al mannosio",
+   "Stacca il fosfato e lascia il mannosio libero sull'idrolasi",
+   "Trasferisce il mannosio 6-fosfato dal dolicolo all'asparagina",
+   "Lega l'idrolasi al recettore del mannosio sulla membrana"
+  ],
+  "ans": 0,
+  "why": "Prima una fosfotransferasi trasferisce N-acetilglucosammina fosfato da UDP-GlcNAc al mannosio (liberando UMP); poi la fosfodiesterasi stacca la N-acetilglucosammina e resta il mannosio 6-fosfato, il segnale per i lisosomi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-053",
+  "topic": "d9-glicoproteine",
+  "level": "h",
+  "page": "194",
+  "src": "Biochimica I",
+  "q": "Una glicoproteina ricombinante usata come farmaco viene prodotta senza i residui terminali di acido sialico. Che cosa ti aspetti?",
+  "opts": [
+   "Emivita lunga: senza acido sialico sfugge ai recettori del fegato",
+   "Nessun effetto: l'acido sialico serve solo al suo ripiegamento",
+   "Indirizzamento ai lisosomi della cellula che la sta producendo",
+   "Emivita breve: il fegato la riconosce e la toglie dal sangue",
+   "Attività maggiore, perché espone i siti di legame per il bersaglio"
+  ],
+  "ans": 3,
+  "why": "Finché l'acido sialico è presente i recettori epatici non legano la glicoproteina; quando manca, i residui sottostanti esposti vengono riconosciuti e la proteina è catturata ed eliminata. Una proteina asialo nasce quindi già «vecchia» e ha vita media breve.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-054",
+  "topic": "d10-steroidi",
+  "level": "f",
+  "page": "208",
+  "src": "Biochimica I",
+  "q": "Quale di queste molecole NON è un ormone steroideo?",
+  "opts": [
+   "Cortisolo",
+   "Aldosterone",
+   "Testosterone",
+   "Estradiolo",
+   "Adrenalina"
+  ],
+  "ans": 4,
+  "why": "Glucocorticoidi (cortisolo), mineralcorticoidi (aldosterone), androgeni (testosterone) ed estrogeni (estradiolo) derivano dal colesterolo; l'adrenalina è una catecolammina che deriva dalla tirosina (esempi specifici non nelle sbobine, Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-055",
+  "topic": "d10-steroidi",
+  "level": "l",
+  "page": "207",
+  "src": "Biochimica I",
+  "q": "Nel nucleo steroideo i sei carboni delle saldature tra gli anelli (5, 8, 9, 10, 13, 14) sono asimmetrici. Quanti stereoisomeri sono teoricamente possibili?",
+  "opts": [
+   "6",
+   "12",
+   "32",
+   "64",
+   "128"
+  ],
+  "ans": 3,
+  "why": "Con n centri chirali gli stereoisomeri possibili sono 2ⁿ: 2⁶ = 64 (la sbobina lo scrive come «26», cioè 2 alla 6).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-056",
+  "topic": "d10-steroidi",
+  "level": "a",
+  "page": "208",
+  "src": "Biochimica I",
+  "q": "La sbobina dice che gli ormoni sessuali e della corticale del surrene hanno un ruolo nell'espressione genica. Che cosa lo rende possibile?",
+  "opts": [
+   "Sono idrofilici: legano recettori di membrana che fosforilano il DNA",
+   "Sono idrofobici: attraversano la membrana e legano recettori interni",
+   "Sono proteine: entrano nel nucleo dai pori come i fattori trascrizionali",
+   "Sono polari: si sciolgono nel citosol e legano l'RNA polimerasi",
+   "Sono isoprenoidi: si intercalano nel DNA tra le coppie di basi"
+  ],
+  "ans": 1,
+  "why": "Derivando dal colesterolo, gli ormoni steroidei sono idrofobici: attraversano la membrana plasmatica e si legano a recettori intracellulari che agiscono come fattori di trascrizione (il meccanismo non è nelle sbobine, Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-057",
+  "topic": "d12-digestione",
+  "level": "f",
+  "page": "219",
+  "src": "Biochimica I",
+  "q": "In quale sede si riversano i sali biliari e gli enzimi idrolitici del pancreas per digerire i grassi?",
+  "opts": [
+   "Lume dello stomaco",
+   "Intestino tenue",
+   "Intestino crasso",
+   "Lume dell'esofago",
+   "Colecisti"
+  ],
+  "ans": 1,
+  "why": "La digestione e l'assorbimento dei grassi avvengono nell'intestino tenue, dove arrivano gli enzimi del pancreas e i sali biliari che emulsionano i lipidi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-058",
+  "topic": "d12-digestione",
+  "level": "h",
+  "page": "220",
+  "src": "Biochimica I",
+  "q": "Perché emulsionare i grassi con i sali biliari aumenta l'azione della lipasi pancreatica?",
+  "opts": [
+   "Moltiplica l'interfaccia olio-acqua, dove la lipasi si attiva",
+   "Scioglie i trigliceridi in acqua, dove la lipasi li idrolizza",
+   "Fornisce alla lipasi il Ca²⁺ che le serve come cofattore",
+   "Trasforma i trigliceridi in esteri più facili da idrolizzare",
+   "Attiva la lipasi con un taglio proteolitico, come la tripsina"
+  ],
+  "ans": 0,
+  "why": "La lipasi pancreatica si attiva solo all'interfaccia tra fase oleosa e fase acquosa (con un cambiamento conformazionale): le micelle formate dai sali biliari moltiplicano questa superficie. I trigliceridi non diventano solubili in acqua.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-059",
+  "topic": "d12-digestione",
+  "level": "h",
+  "page": "219–220",
+  "src": "Biochimica I",
+  "q": "Un paziente ha un'insufficienza pancreatica esocrina, con bile normale. Che cosa ti aspetti per i grassi della dieta?",
+  "opts": [
+   "Ben digeriti, perché i sali biliari bastano a idrolizzarli",
+   "Idrolizzati dalla bile, che contiene una sua lipasi",
+   "Assorbiti come trigliceridi interi, senza essere idrolizzati",
+   "Emulsionati ma poco idrolizzati, persi in parte con le feci",
+   "Digeriti ma trasportati nel sangue soltanto dall'albumina"
+  ],
+  "ans": 3,
+  "why": "I sali biliari emulsionano ma non idrolizzano: senza lipasi pancreatica i legami estere dei trigliceridi non vengono scissi e i grassi non sono assorbiti, quindi finiscono nelle feci (steatorrea, termine non nelle sbobine).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-060",
+  "topic": "d12-lipoproteine",
+  "level": "m",
+  "page": "221",
+  "src": "Biochimica I",
+  "q": "Che cosa catalizza la lecitina-colesterolo aciltrasferasi (LCAT)?",
+  "opts": [
+   "Il passaggio dell'acido grasso in posizione 1 della lecitina al colesterolo",
+   "L'idrolisi degli esteri del colesterolo in acidi grassi e colesterolo libero",
+   "Il trasferimento della colina della lecitina all'OH in C3 del colesterolo",
+   "L'idrolisi dei trigliceridi dei chilomicroni nei capillari dei tessuti",
+   "Il passaggio dell'acido grasso in posizione 2 della lecitina al colesterolo"
+  ],
+  "ans": 4,
+  "why": "La LCAT prende l'acido grasso in posizione 2 della fosfatidilcolina e lo lega all'OH del colesterolo: si formano un estere del colesterolo e la lisolecitina. Nella tabella della sbobina è attivata dall'apo A-I.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-061",
+  "topic": "d12-lipoproteine",
+  "level": "h",
+  "page": "221–222",
+  "src": "Biochimica I",
+  "q": "Un paziente ha un deficit genetico di apoproteina C-II. Che cosa ti aspetti nel sangue?",
+  "opts": [
+   "LDL molto basse, perché l'apo C-II è il ligando del recettore LDL",
+   "HDL molto alte, perché manca l'attivatore principale della LCAT",
+   "Chilomicroni e VLDL carichi di trigliceridi non idrolizzati",
+   "Chilomicroni assenti, perché l'apo C-II serve a formarli nell'intestino",
+   "Trigliceridi bassi, perché l'apo C-II è un inibitore della lipasi"
+  ],
+  "ans": 2,
+  "why": "Nella tabella della sbobina l'apo C-II attiva la lipoproteina lipasi dei capillari: senza di essa i trigliceridi di chilomicroni e VLDL non vengono scissi e restano in circolo. Il ligando del recettore LDL è l'apo B-100, l'attivatore della LCAT l'apo A-I.",
+  "note": "Sbobina di Biochimica I, p. 222: parla di «recettori dell'apo C-II» che bloccano la lipoproteina; l'apo C-II non ha un recettore proprio, è l'attivatore della lipoproteina lipasi ancorata all'endotelio (come dice correttamente la tabella di p. 221; Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-062",
+  "topic": "d12-lipoproteine",
+  "level": "l",
+  "page": "221",
+  "src": "Biochimica I",
+  "q": "Quale apoproteina, presente in VLDL e LDL, interagisce con il recettore delle LDL?",
+  "opts": [
+   "Apo B-48",
+   "Apo A-I",
+   "Apo C-II",
+   "Apo B-100",
+   "Apo A-IV"
+  ],
+  "ans": 3,
+  "why": "Nella tabella della sbobina l'apo B-100, sintetizzata dal fegato, sta in VLDL e LDL e interagisce con il recettore LDL; la B-48 è intestinale e sta nei chilomicroni, la A-I attiva la LCAT, la C-II la lipoproteina lipasi, la D trasferisce gli esteri del colesterolo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-063",
+  "topic": "d12-lipoproteine",
+  "level": "f",
+  "page": "221",
+  "src": "Biochimica I",
+  "q": "Perché le HDL sono chiamate «colesterolo buono» e le LDL «colesterolo cattivo»?",
+  "opts": [
+   "Le HDL portano colesterolo dal fegato ai tessuti, le LDL lo riportano indietro",
+   "Le HDL trasportano solo trigliceridi, le LDL solo esteri del colesterolo",
+   "Le HDL hanno poche proteine e alta densità, le LDL molte proteine",
+   "Le HDL portano colesterolo dai tessuti al fegato, le LDL ai tessuti",
+   "Le HDL sono di origine intestinale, le LDL di origine epatica"
+  ],
+  "ans": 3,
+  "why": "Le HDL, ricche di proteine, portano il colesterolo dai tessuti periferici al fegato ed evitano i depositi nelle placche; le LDL lo distribuiscono ai tessuti, nella direzione opposta.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-064",
+  "topic": "d12-lipoproteine",
+  "level": "a",
+  "page": "222",
+  "src": "Biochimica I",
+  "q": "Che cosa succede alle VLDL dopo che i capillari dei tessuti ne hanno estratto i trigliceridi?",
+  "opts": [
+   "Diventano IDL, che tornano al fegato o si riorganizzano in LDL",
+   "Diventano chilomicroni, che tornano all'intestino per essere ricaricati",
+   "Diventano HDL, che raccolgono il colesterolo dei tessuti periferici",
+   "Si degradano nei capillari e cedono tutto il loro colesterolo ai tessuti",
+   "Diventano VLDL più grandi, perché assorbono acqua dal plasma"
+  ],
+  "ans": 0,
+  "why": "Ciò che resta delle VLDL dopo l'azione della lipoproteina lipasi sono le IDL: tornano al fegato oppure si trasformano in LDL, che portano il colesterolo ai tessuti.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-101",
+  "topic": "bm2-sertre",
+  "level": "f",
+  "page": "appunti 2023/24, p. 21",
+  "src": "Biologia molecolare",
+  "q": "A che cosa contribuiscono, secondo gli appunti, le mutazioni dei recettori serin/treonin-chinasici?",
+  "opts": [
+   "All'immunodeficienza combinata grave, per difetto delle chinasi Jak",
+   "All'emocromatosi ereditaria, per eccesso di assorbimento del ferro",
+   "Al diabete di tipo 2, per perdita di risposta all'insulina nel muscolo",
+   "All'ipertensione, per aumento della secrezione di aldosterone",
+   "All'insorgenza, allo sviluppo e all'aggravamento di alcuni tumori"
+  ],
+  "ans": 4,
+  "why": "I recettori per TGF-β e BMP controllano crescita e differenziamento: le loro mutazioni contribuiscono all'insorgenza, allo sviluppo e all'aggravamento di alcune forme di cancro.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-102",
+  "topic": "bm2-sertre",
+  "level": "h",
+  "page": "lezione 2",
+  "src": "Biologia molecolare",
+  "q": "Che cosa distingue la via del TGF-β dalla via Jak-Stat delle citochine?",
+  "opts": [
+   "Nel TGF-β i fattori nucleari sono STAT; nelle citochine sono le Smad fosforilate",
+   "Nel TGF-β agisce una proteina G trimerica; nelle citochine agisce Ras con Raf",
+   "Nel TGF-β il recettore fosforila tirosine; nelle citochine fosforila serine e treonine",
+   "Nel TGF-β è chinasi il recettore stesso; nelle citochine la chinasi è Jak, associata",
+   "Nel TGF-β il recettore è nel nucleo; nelle citochine sta sulla membrana plasmatica"
+  ],
+  "ans": 3,
+  "why": "Il recettore del TGF-β ha un dominio C-terminale catalitico (serin/treonin-chinasi) e attiva direttamente le Smad. Il recettore delle citochine non ha attività enzimatica: lega chinasi Jak, che fosforilano il recettore e richiamano STAT. In entrambi i casi un fattore di trascrizione fosforilato va nel nucleo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-103",
+  "topic": "bm2-sertre",
+  "level": "m",
+  "page": "lezione 2",
+  "src": "Biologia molecolare",
+  "q": "In che stato si trova il dominio catalitico di un recettore serin/treonin-chinasico in assenza di ligando?",
+  "opts": [
+   "Attivo a metà, e il ligando ne raddoppia la velocità massima",
+   "Inattivo: diventa chinasi solo dopo il legame e la dimerizzazione",
+   "Attivo, ma rivolto verso l'esterno della cellula sul lato N-terminale",
+   "Attivo come fosfatasi, e il ligando lo converte in una chinasi",
+   "Inattivo perché legato a una proteina Hsp, come i recettori steroidei"
+  ],
+  "ans": 1,
+  "why": "Per tutti i recettori catalitici la sbobina sottolinea che senza ligando non c'è attività enzimatica: il legame del fattore sul dominio N-terminale extracellulare induce dimerizzazione e fosforilazione, e solo allora il dominio C-terminale citosolico agisce. Le Hsp riguardano i recettori steroidei.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-104",
+  "topic": "bm2-terapia",
+  "level": "h",
+  "page": "appunti 2023/24, p. 20",
+  "src": "Biologia molecolare",
+  "q": "In un tumore il recettore HER1 è così iperespresso da dimerizzare anche senza ligando. Quale strategia è più razionale?",
+  "opts": [
+   "Un farmaco che lega il fattore di crescita in circolo e lo sottrae al recettore",
+   "Un farmaco che aumenta la sintesi del fattore di crescita per desensibilizzare il recettore",
+   "Un farmaco che inibisce l'adenilato ciclasi, a valle del recettore iperespresso",
+   "Un anticorpo monoclonale che lega il recettore stesso, come il cetuximab",
+   "Un farmaco che blocca la β-arrestina per impedire l'internalizzazione del recettore"
+  ],
+  "ans": 3,
+  "why": "Se l'ipersintesi del recettore lo fa dimerizzare in assenza di fattore di crescita, sottrarre il ligando non serve: bisogna colpire il recettore (anticorpo monoclonale anti-HER1 o molecola anti-recettore). L'adenilato ciclasi non fa parte della via di Ras.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-105",
+  "topic": "bm2-terapia",
+  "level": "h",
+  "page": "lezione 2",
+  "src": "Biologia molecolare",
+  "q": "Un carcinoma con HER2 iperespresso porta anche una mutazione oncogenica di Raf. Perché il trastuzumab potrebbe dare scarso beneficio?",
+  "opts": [
+   "Perché Raf mutato fosforila HER2 sul dominio extracellulare e ne impedisce il legame con l'anticorpo",
+   "Perché Raf mutato aumenta la sintesi di HER2 a tal punto da saturare l'anticorpo in circolo",
+   "Perché Raf mutato attiva MEK anche senza Ras: il segnale riparte a valle del recettore bloccato",
+   "Perché Raf mutato trasforma HER2 in un recettore serin/treonin-chinasico non riconosciuto",
+   "Perché Raf mutato degrada l'anticorpo prima che raggiunga la membrana della cellula tumorale"
+  ],
+  "ans": 2,
+  "why": "La sbobina descrive che una mutazione oncogenica di Raf ripristina la segnalazione anche con Ras bloccato (N17Ras): MEK è a valle di Ras e Raf. Bloccare HER2 a monte non spegne una via già accesa più in basso (il concetto di resistenza non è nelle sbobine, ma segue dalla gerarchia della via).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-107",
+  "topic": "bm2-terapia",
+  "level": "a",
+  "page": "lezione 2",
+  "src": "Biologia molecolare",
+  "q": "Perché gli anticorpi monoclonali contro i recettori HER possono colpire in modo selettivo le cellule tumorali?",
+  "opts": [
+   "Perché le cellule sane non esprimono alcun recettore della famiglia HER",
+   "Perché gli anticorpi entrano solo nelle cellule che si dividono attivamente",
+   "Perché nelle cellule sane i recettori HER restano chiusi nel reticolo endoplasmatico",
+   "Perché bersagliano recettori attivati in modo anomalo durante la trasformazione",
+   "Perché gli anticorpi sono attivati solo dal pH acido dell'ambiente tumorale"
+  ],
+  "ans": 3,
+  "why": "La sbobina parla di anticorpi selettivi per recettori «attivati in maniera anomala durante la trasformazione delle cellule». I recettori HER sono espressi anche in diversi tipi cellulari sani, ma nei tumori sono mutati o iperespressi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-110",
+  "topic": "bm3-spegnimento",
+  "level": "h",
+  "page": "lezione 3",
+  "src": "Biologia molecolare",
+  "q": "In una cellula con un analogo non idrolizzabile del GTP, il recettore β-adrenergico lega la β-arrestina. Che cosa ci si aspetta?",
+  "opts": [
+   "Le Gα già caricate restano attive: la β-arrestina impedisce solo nuove attivazioni",
+   "Le Gα già caricate si spengono subito, perché la β-arrestina ne stimola la GTPasi",
+   "Le Gα già caricate tornano al recettore e vengono internalizzate insieme a esso",
+   "Le Gα già caricate si riassociano a βγ, perché l'analogo ha affinità alta per il trimero",
+   "Le Gα già caricate vengono defosforilate da una fosfatasi richiamata dalla PKA"
+  ],
+  "ans": 0,
+  "why": "La β-arrestina occupa la superficie del recettore che serve a legare la proteina G: blocca nuove attivazioni, ma lo spegnimento della Gα già attivata dipende dalla sua attività GTPasica. Con un GTP non idrolizzabile (come quello usato per cristallizzare Ras) la Gα resta legata al nucleotide e attiva.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-111",
+  "topic": "bm4-calmodulina",
+  "level": "l",
+  "page": "appunti 2023/24, p. 33",
+  "src": "Biologia molecolare",
+  "q": "Com'è organizzata la struttura della calmodulina?",
+  "opts": [
+   "Quattro subunità identiche, ognuna con un sito per il Ca²⁺ a mano EF",
+   "Un'unica catena a foglietto β, con quattro anse ricche di istidine che legano il Ca²⁺",
+   "Due catene unite da un ponte disolfuro, ciascuna con un unico sito per il Ca²⁺",
+   "Un dimero di subunità α e β, con il Ca²⁺ legato all'interfaccia tra le due",
+   "Un'unica catena: una lunga α-elica separa due domini a mano EF, con 2 Ca²⁺ ciascuno"
+  ],
+  "ans": 4,
+  "why": "La calmodulina è una sola catena polipeptidica: una lunga α-elica centrale separa due domini a mano EF; nei loop di ciascun dominio sono coordinati due Ca²⁺, per un totale di quattro.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-112",
+  "topic": "bm4-calmodulina",
+  "level": "m",
+  "page": "lezione 4",
+  "src": "Biologia molecolare",
+  "q": "Perché la Ca²⁺-calmodulina può influenzare anche la via del cAMP?",
+  "opts": [
+   "Perché il Ca²⁺ legato alla calmodulina viene trasformato in cAMP dall'adenilato ciclasi",
+   "Perché la calmodulina fosforila la subunità regolatrice della PKA e la stacca",
+   "Perché la calmodulina modula sia l'adenilato ciclasi sia le fosfodiesterasi",
+   "Perché la calmodulina è la subunità βγ della proteina Gs nelle cellule muscolari",
+   "Perché la calmodulina lega il cAMP al posto del Ca²⁺ quando il Ca²⁺ è basso"
+  ],
+  "ans": 2,
+  "why": "Tra gli enzimi modulati dalla Ca²⁺-calmodulina la sbobina cita l'adenilato ciclasi e le fosfodiesterasi dei nucleotidi ciclici: così il Ca²⁺ controlla sia la formazione sia la degradazione del cAMP.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-113",
+  "topic": "bm4-calmodulina",
+  "level": "h",
+  "page": "lezione 4",
+  "src": "Biologia molecolare",
+  "q": "Su una cellula muscolare liscia si applica un inibitore della calmodulina. Quale effetto è coerente con la sbobina?",
+  "opts": [
+   "Più contrazione, perché la calmodulina libera attiva la fosfatasi della miosina",
+   "Nessun effetto, perché nel muscolo liscio il Ca²⁺ agisce solo tramite troponina",
+   "Più glicogenosintesi e meno contrazione, per attivazione della fosforilasi chinasi",
+   "Meno contrazione: non si attiva la chinasi delle catene leggere della miosina",
+   "Più rilascio di Ca²⁺, perché la calmodulina chiude i recettori della rianodina"
+  ],
+  "ans": 3,
+  "why": "Nella muscolatura liscia la Ca²⁺-calmodulina attiva la chinasi delle catene leggere della miosina, che permette la contrazione. Bloccando la calmodulina il Ca²⁺ non attiva la chinasi. La calmodulina favorisce la riapertura dei recettori della rianodina, non la chiusura; la fosforilasi chinasi attivata degrada il glicogeno.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-114",
+  "topic": "bm4-calmodulina",
+  "level": "f",
+  "page": "lezione 4",
+  "src": "Biologia molecolare",
+  "q": "Quando la calmodulina inizia a legare il Ca²⁺?",
+  "opts": [
+   "Quando la PKA fosforila la calmodulina e ne apre i siti di legame",
+   "Quando sale il Ca²⁺ citosolico, aperti i canali per l'IP₃",
+   "Quando il Ca²⁺ citosolico scende sotto 10⁻⁸ M, a riposo",
+   "Quando il DAG la porta sulla membrana insieme alla PKC",
+   "Quando il Ca²⁺ viene pompato nel reticolo dalla Ca²⁺-ATPasi"
+  ],
+  "ans": 1,
+  "why": "A riposo il Ca²⁺ citosolico è circa 10⁻⁷–10⁻⁸ M. Quando si aprono i canali per l'IP₃ del reticolo il Ca²⁺ citosolico sale e viene coordinato dai domini a mano EF della calmodulina, che cambia conformazione.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-115",
+  "topic": "bm6-anp",
+  "level": "f",
+  "page": "appunti 2023/24, p. 50",
+  "src": "Biologia molecolare",
+  "q": "Rispetto alla vasopressina, che effetto ha l'ANP sull'eliminazione di acqua?",
+  "opts": [
+   "La riduce, perché aumenta le acquaporine nel tubulo",
+   "La aumenta, perché si oppone alla vasopressina",
+   "Non la modifica, perché agisce solo sul cuore",
+   "La riduce, perché stimola la secrezione di renina",
+   "La aumenta, perché ne potenzia l'azione sul rene"
+  ],
+  "ans": 1,
+  "why": "L'ANP aumenta la filtrazione glomerulare e l'escrezione di acqua, riduce il riassorbimento di Na⁺ e inibisce la renina: i fattori natriuretici antagonizzano l'azione della vasopressina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-116",
+  "topic": "bm6-anp",
+  "level": "h",
+  "page": "lezione 6",
+  "src": "Biologia molecolare",
+  "q": "Per quali due vie l'ANP riduce l'aldosterone?",
+  "opts": [
+   "Stimola l'ACE nel polmone e attiva la PKC delle cellule della corticale",
+   "Inibisce l'aminopeptidasi e blocca l'ingresso dell'aldosterone nel tubulo",
+   "Lega il recettore dell'aldosterone e aumenta la sintesi di vasopressina",
+   "Riduce la renina e, col cGMP, blocca sintesi e secrezione di aldosterone",
+   "Degrada l'angiotensinogeno e attiva una fosfodiesterasi del cAMP surrenale"
+  ],
+  "ans": 3,
+  "why": "L'ANP inibisce la secrezione di renina, quindi si forma meno angiotensina II/III; inoltre il cGMP prodotto dal suo recettore guanilato ciclasi antagonizza la PKC attivata dall'angiotensina e blocca sintesi e secrezione dell'aldosterone.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-117",
+  "topic": "bm6-anp",
+  "level": "a",
+  "page": "lezione 6",
+  "src": "Biologia molecolare",
+  "q": "Quale confronto tra vasopressina e ANP sul rene è corretto?",
+  "opts": [
+   "Vasopressina: recettore guanilato ciclasi e PKG. ANP: recettore a 7 eliche, Gs, cAMP e PKA",
+   "Vasopressina: recettore a 7 eliche, Gs, cAMP e PKA. ANP: recettore guanilato ciclasi e PKG",
+   "Vasopressina: recettore nucleare e sintesi di canali. ANP: recettore a 7 eliche e PLC",
+   "Vasopressina: recettore tirosin-chinasico e Ras. ANP: guanilato ciclasi citosolica a eme",
+   "Vasopressina: recettore a 7 eliche e PLC. ANP: recettore nucleare con dita di zinco Cys4"
+  ],
+  "ans": 1,
+  "why": "La vasopressina lega nei tubuli distali un recettore a 7 eliche accoppiato a Gs: cAMP, PKA ancorata da AKAP e acquaporine. L'ANP lega un recettore transmembrana con attività guanilato ciclasi: cGMP e PKG. La guanilato ciclasi a eme, citosolica, è quella dell'NO.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-118",
+  "topic": "bm6-anp",
+  "level": "l",
+  "page": "appunti 2023/24, p. 50",
+  "src": "Biologia molecolare",
+  "q": "Nello schema degli appunti sui recettori guanilato ciclasi, quale abbinamento ligando – recettore è corretto?",
+  "opts": [
+   "ANP – GC-B; BNP e CNP – GC-A",
+   "ANP e CNP – GC-A; BNP – GC-B",
+   "ANP, BNP e CNP – solo GC-A",
+   "ANP e BNP – sGC; CNP – GC-A",
+   "ANP e BNP – GC-A; CNP – GC-B"
+  ],
+  "ans": 4,
+  "why": "Lo schema mostra ANP e BNP sulla guanilato ciclasi di membrana GC-A e CNP sulla GC-B; la sGC (solubile) è quella attivata dall'NO prodotto dalla NOS. Il testo degli appunti parla solo dell'ANP.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-119",
+  "topic": "bm6-raa",
+  "level": "f",
+  "page": "appunti 2023/24, p. 53",
+  "src": "Biologia molecolare",
+  "q": "Da quale ghiandola viene secreto l'aldosterone?",
+  "opts": [
+   "Dalla midollare del surrene",
+   "Dalla neuroipofisi",
+   "Dalla corticale del surrene",
+   "Dall'apparato iuxtaglomerulare",
+   "Dai miociti dell'atrio"
+  ],
+  "ans": 2,
+  "why": "L'aldosterone è un mineralcorticoide steroideo secreto dalla corticale del surrene (zona glomerulare, nello schema) quando servono più Na⁺ e più pressione. La midollare secerne adrenalina, la neuroipofisi rilascia vasopressina, l'atrio l'ANP.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-120",
+  "topic": "bm6-raa",
+  "level": "m",
+  "page": "lezione 6",
+  "src": "Biologia molecolare",
+  "q": "Oltre ai canali del Na⁺, quale altro gene viene attivato dall'aldosterone nella cellula del tubulo?",
+  "opts": [
+   "Quello di un recettore a 7 eliche per l'angiotensina II, sulla membrana apicale",
+   "Quello dell'acquaporina 2, che viene portata in membrana da vescicole",
+   "Quello di uno scambiatore Na⁺/K⁺ della membrana basolaterale",
+   "Quello della renina, che viene secreta dalla stessa cellula del tubulo",
+   "Quello di una guanilato ciclasi di membrana sensibile all'ANP"
+  ],
+  "ans": 2,
+  "why": "Il complesso aldosterone-recettore aumenta l'espressione dei canali del Na⁺ e di uno «scambiatore Na/K» basolaterale, cioè la Na⁺/K⁺-ATPasi (la sbobina la chiama scambiatore: semplificazione accettabile). Le acquaporine sono regolate dalla vasopressina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-121",
+  "topic": "bm6-raa",
+  "level": "h",
+  "page": "lezione 6",
+  "src": "Biologia molecolare",
+  "q": "Un paziente iperteso assume un ACE-inibitore. Che cosa ci si aspetta?",
+  "opts": [
+   "Angiotensina I bassa, angiotensina II alta e aldosterone aumentato",
+   "Angiotensina I alta, angiotensina II bassa e aldosterone ridotto",
+   "Angiotensina I alta, angiotensina II alta e aldosterone invariato",
+   "Angiotensina I bassa, angiotensina II bassa e renina anch'essa ridotta",
+   "Angiotensina I invariata, angiotensina III alta e aldosterone aumentato"
+  ],
+  "ans": 1,
+  "why": "L'ACE converte l'angiotensina I in angiotensina II; bloccandolo l'angiotensina I si accumula, si formano meno angiotensina II e III e quindi meno aldosterone. Gli ACE-inibitori come antipertensivi sono citati in Biochimica II (p. 303); l'effetto sui singoli peptidi non è esplicitato nelle sbobine.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-122",
+  "topic": "bm6-raa",
+  "level": "a",
+  "page": "appunti 2023/24, p. 53",
+  "src": "Biologia molecolare",
+  "q": "Come agisce l'ACE sull'angiotensina I per formare l'angiotensina II?",
+  "opts": [
+   "Toglie l'Asp N-terminale, come un'aminopeptidasi",
+   "Taglia l'angiotensinogeno a monte di due leucine",
+   "Toglie un dipeptide C-terminale: da 10 a 8 residui",
+   "Aggiunge due residui C-terminali: da 8 a 10 residui",
+   "Toglie un tripeptide N-terminale: da 10 a 7 residui"
+  ],
+  "ans": 2,
+  "why": "L'angiotensina I è un decapeptide; l'ACE è una dipeptidil-carbossipeptidasi che stacca il dipeptide C-terminale (His-Leu) e dà l'ottapeptide angiotensina II, Asp…Phe (non è nelle sbobine, Lehninger). L'aminopeptidasi che toglie l'Asp N-terminale forma l'angiotensina III.",
+  "note": "Appunti 2023/24, p. 53 (e lezione 6): l'enzima di conversione è chiamato «ACE2» e l'angiotensina II è descritta come un peptide «dall'Asp alla Pro (7 aa)». L'enzima è l'ACE (l'ACE2 degrada l'angiotensina II) e l'angiotensina II è un ottapeptide che termina con Phe (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-123",
+  "topic": "bm7-gusto",
+  "level": "h",
+  "page": "lezione 7",
+  "src": "Biologia molecolare",
+  "q": "Nella percezione del dolce la PKA chiude i canali del K⁺. Perché questo depolarizza la cellula del gusto?",
+  "opts": [
+   "Perché il K⁺ non può più entrare, e manca la sua carica positiva dentro la cellula",
+   "Perché il K⁺ non può più uscire, e le cariche positive restano dentro la cellula",
+   "Perché il K⁺ trattenuto fuori dalla cellula richiama Cl⁻ dall'interno della cellula",
+   "Perché i canali chiusi diventano permeabili al Na⁺, che entra secondo gradiente",
+   "Perché il K⁺ viene pompato nel reticolo e libera Ca²⁺ nel citosol della cellula"
+  ],
+  "ans": 1,
+  "why": "Il K⁺ è più concentrato dentro la cellula e a riposo esce dai canali aperti, mantenendo il potenziale negativo. Chiudendo i canali l'efflusso di K⁺ si riduce, le cariche positive restano dentro e la membrana si depolarizza.",
+  "note": "Sbobina di Biologia molecolare, lezione 7: c'è scritto che la chiusura dei canali «riduce l'ingresso di K nella cellula». Il K⁺ esce dalla cellula secondo gradiente: la chiusura ne riduce l'uscita (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-124",
+  "topic": "bm7-gusto",
+  "level": "a",
+  "page": "appunti 2023/24, p. 60",
+  "src": "Biologia molecolare",
+  "q": "Che cosa hanno in comune la via del dolce (zucchero) e quella dei dolcificanti artificiali?",
+  "opts": [
+   "Entrambe aprono canali del Cl⁻ attivati dal Ca²⁺, come avviene nei neuroni olfattivi",
+   "Entrambe usano la Gα della gustducina per attivare l'adenilato ciclasi nella membrana apicale",
+   "Entrambe aprono canali cationici controllati dal cGMP, come nei bastoncelli della retina",
+   "Entrambe passano per le βγ della gustducina, che attivano la fosfolipasi C e liberano IP₃",
+   "Entrambe chiudono canali del K⁺ fosforilandoli, con la PKA nella prima e la PKC nella seconda"
+  ],
+  "ans": 4,
+  "why": "Con lo zucchero la Gα-gustducina attiva l'adenilato ciclasi e la PKA fosforila e chiude i canali del K⁺ basolaterali; con il dolcificante le βγ attivano la PLC e la PKC, che chiude gli stessi canali (e apre canali del Ca²⁺ che rinforzano la depolarizzazione).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-125",
+  "topic": "bm7-gusto",
+  "level": "f",
+  "page": "appunti 2023/24, p. 59",
+  "src": "Biologia molecolare",
+  "q": "Dove viene espressa la gustducina?",
+  "opts": [
+   "Nei neuroni olfattivi, insieme ai recettori guanilato ciclasi",
+   "Nei bastoncelli della retina, insieme alla rodopsina",
+   "In tutte le cellule epiteliali della mucosa della bocca",
+   "Nelle taste receptor cells, insieme ai recettori a 7 eliche",
+   "Nei miociti dell'atrio, insieme ai recettori per l'ANP"
+  ],
+  "ans": 3,
+  "why": "La gustducina è la proteina G del gusto: è espressa in modo selettivo nelle taste receptor cells, cellule epiteliali specializzate con proprietà neuronali, insieme ai recettori a 7 eliche. Nella retina la proteina G è la transducina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-126",
+  "topic": "bm7-olfatto",
+  "level": "f",
+  "page": "appunti 2023/24, p. 59",
+  "src": "Biologia molecolare",
+  "q": "In quale parte del neurone olfattivo avviene il legame della molecola odorosa?",
+  "opts": [
+   "Sull'assone, vicino alla sinapsi con il bulbo olfattivo",
+   "Sulle cellule di supporto, che poi passano il segnale al neurone",
+   "Sulle ciglia, dove arriva libera o con proteine di legame",
+   "Nel nucleo, dove si lega a un recettore intracellulare",
+   "Sulla lamina basale, dove si trovano i recettori a 7 eliche"
+  ],
+  "ans": 2,
+  "why": "I neuroni olfattivi hanno ciglia modificate: lì la molecola odorosa, libera o accompagnata da proteine di legame dello strato mucoso, raggiunge il suo recettore a 7 eliche accoppiato a proteina G.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-127",
+  "topic": "bm7-olfatto",
+  "level": "l",
+  "page": "appunti 2023/24, p. 59",
+  "src": "Biologia molecolare",
+  "q": "Come si chiama, nello schema degli appunti, la proteina G attivata dai recettori olfattivi?",
+  "opts": [
+   "Gustducina, come nel gusto",
+   "Transducina, come nella retina",
+   "Gq, che attiva la fosfolipasi C",
+   "Ras, che attiva Raf e le MAP chinasi",
+   "Golf, che attiva l'adenilato ciclasi"
+  ],
+  "ans": 4,
+  "why": "Nello schema la Gα-GTP olfattiva è indicata come Golf: attiva l'adenilato ciclasi e fa salire il cAMP. La gustducina è del gusto, la transducina della retina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-128",
+  "topic": "bm7-olfatto",
+  "level": "h",
+  "page": "appunti 2023/24, p. 59",
+  "src": "Biologia molecolare",
+  "q": "Un farmaco blocca i canali cationici controllati dal cAMP del neurone olfattivo. Che cosa succede quando arriva una molecola odorosa?",
+  "opts": [
+   "Il cAMP sale ma non entra Ca²⁺: i canali del Cl⁻ restano chiusi e la depolarizzazione manca",
+   "Il cAMP non sale, perché il blocco dei canali inibisce a monte l'adenilato ciclasi olfattiva",
+   "Il cAMP sale e i canali del Cl⁻ si aprono lo stesso, perché sono attivati dal cAMP stesso",
+   "Il cAMP sale e la depolarizzazione aumenta, perché il Ca²⁺ non chiude più i suoi canali",
+   "Il cAMP sale e si attiva la PKA, che apre i canali del K⁺ e depolarizza la cellula"
+  ],
+  "ans": 0,
+  "why": "La sequenza è: Golf → adenilato ciclasi → cAMP → apertura dei canali cationici cAMP-dipendenti → ingresso di Ca²⁺ → apertura dei canali del Cl⁻ → uscita di Cl⁻ e depolarizzazione. Senza ingresso di Ca²⁺ si perde anche la corrente di Cl⁻ che amplifica il segnale.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-129",
+  "topic": "bm7-olfatto",
+  "level": "m",
+  "page": "appunti 2023/24, p. 59",
+  "src": "Biologia molecolare",
+  "q": "Oltre al Ca²⁺ che richiude i canali, quali meccanismi spengono il segnale olfattivo nello schema degli appunti?",
+  "opts": [
+   "Una fosfatasi che toglie i fosfati alla Golf e un'arrestina che lega la molecola odorosa",
+   "Una fosfodiesterasi che idrolizza il cAMP e una chinasi che fosforila il recettore",
+   "Una guanilato ciclasi che consuma GTP e una lipasi che degrada la molecola odorosa",
+   "Una fosfolipasi C che consuma PIP₂ e una pompa che espelle il Ca²⁺ entrato",
+   "Una proteasi che taglia il recettore e una deaminasi che inattiva il cAMP"
+  ],
+  "ans": 1,
+  "why": "Nello schema: la Golf idrolizza il GTP e si spegne, una fosfodiesterasi idrolizza il cAMP, una chinasi del recettore lo fosforila e lo inattiva, e il Ca²⁺ riduce l'affinità dei canali per il cAMP; la molecola odorosa viene rimossa per metabolismo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-130",
+  "topic": "bm7-vitd",
+  "level": "m",
+  "page": "lezione 7",
+  "src": "Biologia molecolare",
+  "q": "Che cosa fa il recettore della vitamina D3 in assenza del suo ligando?",
+  "opts": [
+   "Lega già il DNA e attiva al massimo la trascrizione",
+   "Resta sulla membrana come canale per il Ca²⁺",
+   "Attiva la PKC e il diacilglicerolo nel citosol",
+   "Viene degradato subito nel proteasoma citosolico",
+   "Si trova nel nucleo ma non riconosce il DNA"
+  ],
+  "ans": 4,
+  "why": "Il VDR si trova nel nucleo ma non riconosce il DNA senza vitamina D3; quando la lega riconosce gli elementi di risposta e controlla geni come quelli delle ATPasi Ca²⁺-dipendenti.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-131",
+  "topic": "bm7-vitd",
+  "level": "l",
+  "page": "lezione 7",
+  "src": "Biologia molecolare",
+  "q": "Che cosa riconosce sul DNA il complesso vitamina D3 – recettore?",
+  "opts": [
+   "Il CRE, l'elemento di risposta al cAMP legato da CREB",
+   "Il VDRE, l'elemento di risposta alla vitamina D3",
+   "Il GRE, l'elemento di risposta ai glucocorticoidi",
+   "L'IRE, l'elemento di risposta al ferro sull'mRNA",
+   "Il RARE, l'elemento di risposta all'acido retinoico"
+  ],
+  "ans": 1,
+  "why": "Il recettore (VDR) riconosce sequenze consenso chiamate elementi di risposta alla vitamina D3 (VDRE, o VD3RE nella lezione 6), con dita di zinco Cys4.",
+  "note": "Sbobina di Biologia molecolare, lezione 7, e appunti 2023/24, p. 54: c'è scritto che il recettore «riconosce il VDR3, cioè la vitamina D3 responsive elements». VDR è il recettore; l'elemento di risposta sul DNA è il VDRE (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-132",
+  "topic": "bm7-vitd",
+  "level": "a",
+  "page": "appunti 2023/24, p. 54",
+  "src": "Biologia molecolare",
+  "q": "Quale osservazione fa pensare che gli effetti non genomici degli steroidi non passino per il recettore nucleare classico?",
+  "opts": [
+   "Richiedono ore, perché dipendono dalla sintesi di nuove proteine",
+   "Non sempre sono bloccati dagli antagonisti classici dei recettori",
+   "Avvengono solo nelle cellule che non hanno alcun recettore nucleare",
+   "Sono bloccati da inibitori della trascrizione come l'actinomicina",
+   "Compaiono solo con la vitamina D3 e mai con gli altri steroidi"
+  ],
+  "ans": 1,
+  "why": "Gli effetti non genomici sono rapidi (minuti), partono dalla membrana e sembrano mediati da recettori nucleari localizzati in membrana o da recettori di membrana specifici; non sempre sono bloccati dagli antagonisti classici. Riguardano molti steroidi (aldosterone, estradiolo, progesterone, glucocorticoidi, androgeni).",
+  "note": "Sbobina di Biologia molecolare, lezione 7, e appunti 2023/24, p. 54: c'è scritto che gli effetti non genomici «non sempre sono bloccati dai classici agonisti dei recettori». Si intendono gli antagonisti: un agonista non blocca il recettore.",
+  "fixed": false
+ },
+ {
+  "id": "u1203-133",
+  "topic": "bm8-folato",
+  "level": "f",
+  "page": "appunti 2023/24, p. 66",
+  "src": "Biologia molecolare",
+  "q": "Su quali atomi del tetraidrofolato vengono legate le unità monocarboniose?",
+  "opts": [
+   "N1 e N3",
+   "C6 e C9",
+   "N5 e N10",
+   "N8 e C7",
+   "C4a e N8"
+  ],
+  "ans": 2,
+  "why": "Le posizioni dove si legano le unità monocarboniose sono N5 (sull'anello pteridinico) e N10 (l'azoto del p-amminobenzoato), da sole o a ponte (N5,N10).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-134",
+  "topic": "bm8-folato",
+  "level": "l",
+  "page": "appunti 2023/24, p. 66",
+  "src": "Biologia molecolare",
+  "q": "Come si chiama la molecola formata da pterina e p-amminobenzoato, prima dell'aggiunta del glutammato?",
+  "opts": [
+   "Acido folinico",
+   "Diidrobiopterina",
+   "Acido orotico",
+   "Acido pteroilglutammico",
+   "Acido pteroico"
+  ],
+  "ans": 4,
+  "why": "2-ammino-4-ossi-6-metilpterina + PABA = acido pteroico; acido pteroico + glutammato (legame ammidico) = acido folico, cioè acido pteroilglutammico.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-135",
+  "topic": "bm8-folato",
+  "level": "m",
+  "page": "lezione 8",
+  "src": "Biologia molecolare",
+  "q": "Come si passa dal folato al tetraidrofolato?",
+  "opts": [
+   "Con due riduzioni successive della DHF reduttasi, con NADPH, passando per il DHF",
+   "Con una sola riduzione della metilen-THF reduttasi, che usa FADH₂ e forma metil-THF",
+   "Con due ossidazioni della metilen-THF deidrogenasi, con NADP⁺, passando per il metenile",
+   "Con l'aggiunta di glutammati dalla folil-poliglutammato sintetasi, che consuma ATP",
+   "Con una riduzione della diidrobiopterina reduttasi, che usa NADH come la tirosina idrossilasi"
+  ],
+  "ans": 0,
+  "why": "La diidrofolato reduttasi agisce due volte con NADPH: folato → diidrofolato → tetraidrofolato. La poliglutammazione trattiene il folato nella cellula ma non lo riduce.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-136",
+  "topic": "bm8-folato",
+  "level": "a",
+  "page": "appunti 2023/24, p. 66",
+  "src": "Biologia molecolare",
+  "q": "Da quali parti della molecola provengono N5 e N10 del tetraidrofolato?",
+  "opts": [
+   "Entrambi dall'anello pteridinico, uno per ciascun anello",
+   "N5 dal glutammato e N10 dall'anello pteridinico",
+   "N5 dall'anello pteridinico e N10 dall'azoto del PABA",
+   "N5 dall'azoto del PABA e N10 dal primo glutammato",
+   "Entrambi dal PABA, che porta due gruppi amminici"
+  ],
+  "ans": 2,
+  "why": "N5 fa parte dell'anello pteridinico; N10 è l'azoto amminico del p-amminobenzoato, legato al metilene (C9) della pterina. Per questo l'unità a ponte N5,N10 collega la pterina al PABA.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-137",
+  "topic": "bm9-scid",
+  "level": "m",
+  "page": "appunti 2023/24, p. 79",
+  "src": "Biologia molecolare",
+  "q": "Quale effetto collaterale a lungo termine ha la terapia enzimatica sostitutiva con adenosina deaminasi?",
+  "opts": [
+   "L'accumulo di inosina, che precipita nel rene come fa l'acido urico",
+   "Lo sviluppo di anticorpi che neutralizzano l'enzima somministrato",
+   "L'inserzione del gene in un punto non controllato del genoma",
+   "La comparsa di linfociti del donatore che attaccano il paziente",
+   "L'inibizione della ribonucleotide reduttasi da parte dell'enzima"
+  ],
+  "ans": 1,
+  "why": "Le iniezioni a vita dell'enzima correggono il difetto (sopravvivenza aumentata del 70% negli studi citati), ma a lungo termine il paziente può sviluppare anticorpi neutralizzanti: per questo l'enzima viene dato coniugato al PEG. L'inserzione casuale riguarda la terapia genica.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-138",
+  "topic": "bm9-scid",
+  "level": "a",
+  "page": "lezione 10",
+  "src": "Biologia molecolare",
+  "q": "Come si esegue la terapia genica «classica» della SCID descritta nella lezione?",
+  "opts": [
+   "Si inietta in vena un plasmide nudo, che entra solo nei linfociti",
+   "Si somministra l'mRNA dell'enzima, che viene tradotto nel fegato",
+   "Si trasfettano cellule del paziente con un retrovirus che si integra",
+   "Si trapiantano cellule di un donatore compatibile, che producono l'enzima",
+   "Si correggono in vivo le cellule staminali con proteine ricombinanti"
+  ],
+  "ans": 2,
+  "why": "Si prelevano cellule del paziente e si trasfettano con un vettore retrovirale che porta il gene dell'adenosina deaminasi funzionante; il genoma virale si integra stabilmente e il gene viene trascritto. I limiti: basso attecchimento, bassa trascrizione e inserzione non controllata.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-139",
+  "topic": "bm9-scid",
+  "level": "f",
+  "page": "appunti 2023/24, p. 79",
+  "src": "Biologia molecolare",
+  "q": "Quale approccio di terapia genica per la SCID si sta sperimentando attualmente, secondo le sbobine?",
+  "opts": [
+   "L'editing genomico con CRISPR-Cas9",
+   "Gli oligonucleotidi antisenso",
+   "L'RNA interference con siRNA",
+   "I vettori adenovirali non integranti",
+   "I liposomi con l'enzima purificato"
+  ],
+  "ans": 0,
+  "why": "Dopo terapia enzimatica (PEG-ADA), trapianto di midollo e terapia genica con retrovirus, le sbobine citano l'approccio basato su CRISPR-Cas9, usato per diverse malattie genetiche.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-140",
+  "topic": "bm10-timidilato",
+  "level": "m",
+  "page": "lezione 10",
+  "src": "Biologia molecolare",
+  "q": "Quale analogo del folato citato nella lezione inibisce, come il 5-fluorouracile, la timidilato sintasi?",
+  "opts": [
+   "Il composto DDATHF",
+   "Il composto ICI",
+   "L'azaserina",
+   "La tiazofurina",
+   "L'idrossiurea"
+  ],
+  "ans": 1,
+  "why": "L'ICI è un analogo del folato che inibisce la timidilato sintasi; il DDATHF inibisce la GART, l'azaserina è un antagonista della glutammina, la tiazofurina dà un analogo del NAD che blocca l'IMP deidrogenasi, l'idrossiurea blocca la ribonucleotide reduttasi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-141",
+  "topic": "bm10-timidilato",
+  "level": "a",
+  "page": "appunti 2023/24, p. 86–87",
+  "src": "Biologia molecolare",
+  "q": "Oltre a inibire la timidilato sintasi, in che altro modo il 5-fluorouracile danneggia la cellula?",
+  "opts": [
+   "Viene incorporato negli RNA: blocca la maturazione degli rRNA e altera lo splicing",
+   "Viene incorporato nelle proteine al posto della fenilalanina e ne altera il folding",
+   "Inibisce la DHF reduttasi e impedisce la riduzione del folato introdotto con la dieta",
+   "Si lega alla xantina ossidasi e fa accumulare ipoxantina tossica nella cellula",
+   "Blocca la PRPP amidotransferasi e quindi la sintesi de novo delle purine"
+  ],
+  "ans": 0,
+  "why": "Il 5-FU trasferito sul PRPP dà un nucleotide che, fosforilato a trifosfato, entra negli RNA: inibisce la maturazione dei precursori degli rRNA 18S e 28S e altera lo splicing degli mRNA. In più, come fluorodeossiUMP, inibisce la timidilato sintasi.",
+  "note": "Appunti 2023/24, p. 86–87 (e lezione 10): la fosforibosiltransferasi trasferirebbe il 5-FU sul PRPP formando direttamente il «5'-fluorodeossiUMP», che poi va negli RNA. Si forma prima il ribonucleotide FUMP (→ FUTP, incorporato nell'RNA); il FdUMP che inibisce la timidilato sintasi deriva dalla riduzione del ribonucleotide (Lehninger). Inoltre il fluoro è in posizione 5 della base, non 5'.",
+  "fixed": false
+ },
+ {
+  "id": "u1203-142",
+  "topic": "bm10-timidilato",
+  "level": "h",
+  "page": "appunti 2023/24, p. 88",
+  "src": "Biologia molecolare",
+  "q": "Cellule tumorali con un difetto del trasportatore del folato diventano resistenti al metotrexato. Perché?",
+  "opts": [
+   "Perché senza folato la DHF reduttasi non viene più sintetizzata e il farmaco non ha bersaglio",
+   "Perché il metotrexato entra con lo stesso trasportatore: arriva meno farmaco al bersaglio",
+   "Perché il folato non entrato si accumula fuori dalla cellula e lega il metotrexato in circolo",
+   "Perché il trasportatore difettoso pompa fuori dalla cellula il metotrexato già poliglutammato",
+   "Perché senza folato la cellula smette di dividersi e i farmaci antiproliferativi non agiscono"
+  ],
+  "ans": 1,
+  "why": "Il metotrexato entra nella cellula attraverso i trasportatori del folato: un loro difetto riduce l'ingresso del farmaco. Gli altri meccanismi citati sono l'amplificazione del gene della DHF reduttasi, la DHF reduttasi mutata e i bassi livelli di folil-poliglutammato sintetasi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-143",
+  "topic": "bm10-timidilato",
+  "level": "m",
+  "page": "lezione 10",
+  "src": "Biologia molecolare",
+  "q": "Quali reazioni blocca il metotrexato inibendo la DHF reduttasi?",
+  "opts": [
+   "Solo la riduzione del DHF prodotto dalla timidilato sintasi, non quella del folato",
+   "La riduzione del folato introdotto e quella del DHF della timidilato sintasi",
+   "La metilazione del dUMP, perché si lega al posto del dUMP nel sito attivo",
+   "Solo la riduzione del folato introdotto con la dieta, non quella del DHF",
+   "La riduzione dei ribonucleotidi a deossiribonucleotidi, insieme alla tioredossina"
+  ],
+  "ans": 1,
+  "why": "Il folato che entra va ridotto a DHF e poi a THF, e il DHF che si forma nella reazione della timidilato sintasi va riportato a THF: la DHF reduttasi fa entrambe le cose, e il metotrexato le blocca tutte e due. Il dUMP è il bersaglio del FdUMP, non del metotrexato.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-144",
+  "topic": "bm10-timidilato",
+  "level": "f",
+  "page": "appunti 2023/24, p. 87",
+  "src": "Biologia molecolare",
+  "q": "Oltre che nei tumori, in quale ambito si usano gli analoghi del folato come il metotrexato?",
+  "opts": [
+   "Come anticoagulanti nelle trombosi venose",
+   "Come antivirali nell'epatite C cronica",
+   "Come immunosoppressori nell'autoimmunità",
+   "Come ipoglicemizzanti nel diabete di tipo 2",
+   "Come antipertensivi nell'insufficienza cardiaca"
+  ],
+  "ans": 2,
+  "why": "Gli analoghi del folato riducono i deossinucleotidi trifosfati e bloccano le cellule in proliferazione: si usano nei tumori e, come immunosoppressori, nelle malattie autoimmuni.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-145",
+  "topic": "bm10-degradazione",
+  "level": "m",
+  "page": "lezione 10",
+  "src": "Biologia molecolare",
+  "q": "In che ordine si arriva dall'uridina monofosfato (UMP) all'apertura dell'anello pirimidinico?",
+  "opts": [
+   "Riduzione dell'anello, distacco del ribosio, distacco del fosfato, apertura",
+   "Distacco del ribosio, distacco del fosfato, apertura, riduzione dell'anello",
+   "Apertura dell'anello, riduzione, distacco del fosfato, distacco del ribosio",
+   "Distacco del fosfato, distacco del ribosio, riduzione, apertura dell'anello",
+   "Distacco del fosfato, apertura dell'anello, riduzione, distacco del ribosio"
+  ],
+  "ans": 3,
+  "why": "Prima si toglie il fosfato (uridina), poi lo zucchero (uracile libero); la diidropirimidina deidrogenasi (NADPH) riduce l'anello, che solo allora viene aperto per idrolisi dalla diidropirimidinasi. La riduzione è il passaggio che rende possibile l'apertura.",
+  "note": "Sbobina di Biologia molecolare, lezione 10: c'è scritto che il fosfato viene staccato da «nucleotide fosforilasi» e lo zucchero da «glicosidasi o nucleosidasi». Il fosfato è tolto da nucleotidasi; le fosforilasi (es. uridina fosforilasi) staccano lo zucchero come ribosio 1-fosfato (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-146",
+  "topic": "bm10-degradazione",
+  "level": "a",
+  "page": "lezione 10",
+  "src": "Biologia molecolare",
+  "q": "Nell'ultima idrolisi della degradazione dell'uracile si liberano NH₄⁺ e CO₂. Da quale gruppo provengono?",
+  "opts": [
+   "Dal carbossile della β-alanina, che viene ossidato",
+   "Dal gruppo carbammilico sull'azoto della β-alanina",
+   "Dal ribosio, staccato prima dell'apertura dell'anello",
+   "Dal NADPH usato per ridurre l'anello pirimidinico",
+   "Dal gruppo metilico in posizione 5 dell'anello"
+  ],
+  "ans": 1,
+  "why": "L'apertura dell'anello dà un N-carbammil-β-amminoacido; la successiva idrolisi stacca il gruppo carbammilico (ureido) come NH₄⁺ e CO₂ e libera il β-amminoacido (β-alanina dall'uracile). Il metile in C5 c'è solo nella timina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-148",
+  "topic": "bm11-cellule",
+  "level": "a",
+  "page": "lezione 11",
+  "src": "Biologia molecolare",
+  "q": "Quanto ferro rilasciano ogni giorno enterociti e macrofagi, secondo lo schema della lezione?",
+  "opts": [
+   "Enterociti 20–30 mg; macrofagi 1–2 mg",
+   "Enterociti 1–2 mg; macrofagi 20–30 mg",
+   "Enterociti 1–2 g; macrofagi 2,5 g",
+   "Enterociti 4 mg; macrofagi 300 mg",
+   "Enterociti 1–2 mg; macrofagi 1–2 mg"
+  ],
+  "ans": 1,
+  "why": "Gli enterociti rilasciano 1–2 mg di ferro al giorno (pari all'assorbimento con la dieta), i macrofagi 20–30 mg, riciclati dagli eritrociti invecchiati: la maggior parte del ferro plasmatico viene dal riciclo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-150",
+  "topic": "bm11-cellule",
+  "level": "h",
+  "page": "lezione 11",
+  "src": "Biologia molecolare",
+  "q": "Per abbassare il ferro plasmatico, perché bloccare la ferroportina dei macrofagi pesa più che bloccare quella degli enterociti?",
+  "opts": [
+   "Perché i macrofagi riciclano 20–30 mg di ferro al giorno, gli enterociti 1–2 mg",
+   "Perché gli enterociti non hanno ferroportina e rilasciano il ferro con il DMT1",
+   "Perché il ferro degli enterociti viaggia libero e non si lega alla transferrina",
+   "Perché i macrofagi sono le sole cellule che sintetizzano la transferrina circolante",
+   "Perché gli enterociti rilasciano il ferro come eme, che l'epcidina non controlla"
+  ],
+  "ans": 0,
+  "why": "Ogni giorno entrano solo 1–2 mg di ferro con la dieta, mentre i macrofagi rimettono in circolo 20–30 mg dalla lisi degli eritrociti. L'epcidina agisce su entrambi (e sugli epatociti), ma il flusso maggiore è quello del riciclo macrofagico: per questo nell'infiammazione il ferro sierico cala in fretta.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-151",
+  "topic": "bm11-cellule",
+  "level": "f",
+  "page": "lezione 11",
+  "src": "Biologia molecolare",
+  "q": "Quale cellula viene indicata come la più sensibile ai depositi di ferro dell'organismo?",
+  "opts": [
+   "Il precursore eritroide",
+   "L'enterocita duodenale",
+   "Il macrofago splenico",
+   "L'epatocita del fegato",
+   "Il neutrofilo circolante"
+  ],
+  "ans": 3,
+  "why": "L'epatocita può acquisire il ferro da varie fonti (anche ferro non legato alla transferrina), lo conserva nella ferritina, lo rilascia con ferroportina e ceruloplasmina ed è la cellula più sensibile ai depositi di ferro.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-153",
+  "topic": "bm11-epcidina",
+  "level": "h",
+  "page": "appunti 2023/24, p. 103",
+  "src": "Biologia molecolare",
+  "q": "Un soggetto trascorre alcune settimane in alta quota, in ipossia. Che cosa ci si aspetta per epcidina e ferro?",
+  "opts": [
+   "Epcidina alta: ferroportina degradata, meno assorbimento e ferro trattenuto nei macrofagi",
+   "Epcidina bassa: ferroportina attiva, più assorbimento e più rilascio dai macrofagi",
+   "Epcidina alta: più transferrina sintetizzata e più ferro portato al midollo osseo",
+   "Epcidina bassa: ferroportina degradata, ferro trattenuto negli enterociti duodenali",
+   "Epcidina invariata: l'ipossia agisce solo sull'EPO e non sul metabolismo del ferro"
+  ],
+  "ans": 1,
+  "why": "Ipossia ed eritropoiesi stimolata inibiscono la sintesi di epcidina: la ferroportina resta in membrana, aumentano assorbimento intestinale e rilascio da macrofagi ed epatociti, e il midollo riceve più ferro per l'emoglobina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-154",
+  "topic": "bm11-epcidina",
+  "level": "a",
+  "page": "appunti 2023/24, p. 103",
+  "src": "Biologia molecolare",
+  "q": "Perché nell'insufficienza renale cronica l'epcidina tende ad aumentare?",
+  "opts": [
+   "Perché la filtrazione glomerulare ridotta ne diminuisce l'eliminazione",
+   "Perché il rene danneggiato produce più EPO, che stimola l'epcidina",
+   "Perché la filtrazione glomerulare aumentata stimola il fegato a produrla",
+   "Perché il rene danneggiato perde ferro con le urine e il fegato reagisce",
+   "Perché l'ipossia renale stimola direttamente la sintesi epatica di epcidina"
+  ],
+  "ans": 0,
+  "why": "Nello schema degli appunti tra gli stimoli che aumentano l'epcidina c'è il calo della filtrazione glomerulare (↓GFR, insufficienza renale cronica, dialisi): il piccolo peptide viene eliminato meno dal rene (non è nelle sbobine, ma è la spiegazione corrente). L'EPO e l'ipossia invece la riducono.",
+  "note": "Appunti 2023/24, p. 103 (e lezione 11): nell'elenco degli stimoli che aumentano l'epcidina c'è scritto «aumento della filtrazione glomerulare». Lo schema della stessa pagina indica ↓GFR (insufficienza renale cronica, dialisi): è la riduzione della filtrazione ad aumentare l'epcidina.",
+  "fixed": false
+ },
+ {
+  "id": "u1203-155",
+  "topic": "bm11-epcidina",
+  "level": "h",
+  "page": "lezione 11",
+  "src": "Biologia molecolare",
+  "q": "Una mutazione rende la ferroportina insensibile all'epcidina. Quale quadro è più probabile?",
+  "opts": [
+   "Anemia sideropenica, perché il ferro resta intrappolato negli enterociti e nei macrofagi",
+   "Ferro normale, perché la sintesi di epcidina aumenta e compensa il difetto",
+   "Ferro plasmatico basso, perché la ferroportina mutata non esporta più il ferro",
+   "Accumulo di eme libero nel citosol degli eritrociti, con fotosensibilità",
+   "Sovraccarico di ferro, perché assorbimento e rilascio non si possono più frenare"
+  ],
+  "ans": 4,
+  "why": "Se l'epcidina non riesce a internalizzare e degradare la ferroportina, enterociti e macrofagi continuano a esportare ferro: aumentano saturazione della transferrina e depositi, come nell'emocromatosi da epcidina insufficiente (la mutazione della ferroportina non è nelle sbobine).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-201",
+  "topic": "d3-primaria",
+  "level": "f",
+  "page": "26",
+  "src": "Biochimica I",
+  "q": "Secondo la sbobina, dove passa il confine convenzionale tra peptide e polipeptide?",
+  "opts": [
+   "Peptide sotto i 20 residui, polipeptide sopra i 20",
+   "Peptide sotto i 100 residui, polipeptide sopra i 100",
+   "Peptide sotto i 50 residui, polipeptide sopra i 50",
+   "Peptide sotto i 10 residui, polipeptide sopra i 10",
+   "Peptide sotto i 500 residui, polipeptide sopra i 500"
+  ],
+  "ans": 2,
+  "why": "La sbobina fissa il limite a 50 amminoacidi: sotto è un peptide, sopra un polipeptide. È una convenzione: la lunghezza dipende dal messaggio dell'mRNA (codone di stop).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-204",
+  "topic": "d3-primaria",
+  "level": "h",
+  "page": "25",
+  "src": "Biochimica I",
+  "q": "Due proteine umane di 300 residui hanno il 90% di residui identici nelle stesse posizioni. Che cosa è più ragionevole aspettarsi?",
+  "opts": [
+   "Hanno funzioni diverse, perché basta un residuo a cambiare tutto",
+   "Hanno la stessa sequenza di DNA, perché il codice non è degenerato",
+   "Si ripiegano in modo diverso, perché il 10% basta a cambiare il fold",
+   "Sono la stessa proteina, diversa solo per modifiche post-traduzionali",
+   "Sono della stessa famiglia, con struttura e funzione simili tra loro"
+  ],
+  "ans": 4,
+  "why": "Dalla somiglianza di sequenza si identificano famiglie di proteine con caratteristiche strutturali e funzionali comuni, perché la sequenza determina il ripiegamento. Una singola sostituzione può essere grave, ma non è l'aspettativa generale; il codice genetico è degenerato.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-205",
+  "topic": "d3-terziaria",
+  "level": "m",
+  "page": "32",
+  "src": "Biochimica I",
+  "q": "Tra le forze che stabilizzano la struttura terziaria, quale è un legame covalente?",
+  "opts": [
+   "Il ponte disolfuro tra due cisteine affacciate",
+   "Il ponte salino tra una lisina e un glutammato",
+   "Il legame a idrogeno tra due serine vicine",
+   "L'interazione idrofobica tra leucina e valina",
+   "L'interazione di van der Waals tra due fenilalanine"
+  ],
+  "ans": 0,
+  "why": "Il ponte disolfuro è un legame covalente S–S che si forma per ossidazione di due cisteine vicine nello spazio, in ambiente ossidante. Ponti salini, legami a idrogeno e interazioni idrofobiche sono interazioni deboli.",
+  "note": "Sbobina di Biochimica I, p. 32: elenca i ponti disolfuro tra le «interazioni non covalenti» che stabilizzano la struttura tridimensionale. Il ponte disolfuro è un legame covalente, come dice la stessa sbobina a p. 24 (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-206",
+  "topic": "d3-terziaria",
+  "level": "f",
+  "page": "46",
+  "src": "Biochimica I",
+  "q": "Quale di queste proteine NON è una proteina globulare?",
+  "opts": [
+   "Mioglobina",
+   "Immunoglobulina G",
+   "Lisozima",
+   "Ribonucleasi A",
+   "α-Cheratina"
+  ],
+  "ans": 4,
+  "why": "L'α-cheratina è una proteina fibrosa (un solo tipo di struttura secondaria, funzione strutturale). Enzimi, proteine di trasporto, proteine regolatrici e immunoglobuline sono globulari.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-208",
+  "topic": "d3-terziaria",
+  "level": "a",
+  "page": "33–35",
+  "src": "Biochimica I",
+  "q": "Una proteina è insolubile in acqua, ha quasi solo un tipo di struttura secondaria ripetuto e una struttura terziaria semplice e allungata. Quale funzione è più probabile?",
+  "opts": [
+   "Catalitica, come enzima di una via metabolica del citosol",
+   "Strutturale, per dare resistenza o elasticità a un tessuto",
+   "Di trasporto dell'O₂, grazie a un gruppo prostetico legato",
+   "Regolatrice, con cambi conformazionali legati a un ligando",
+   "Di difesa, come un anticorpo che lega antigeni molto diversi"
+  ],
+  "ans": 1,
+  "why": "Sono i caratteri delle proteine fibrose (cheratine, collagene, fibroina): rigide, insolubili, con un elemento di struttura secondaria ripetuto, adatte a resistenza e protezione. Catalisi, trasporto e regolazione richiedono la forma globulare e cambi conformazionali.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-209",
+  "topic": "d3-terziaria",
+  "level": "l",
+  "page": "47",
+  "src": "Biochimica I",
+  "q": "Con quale altro nome la sbobina chiama i motivi, cioè le combinazioni di pochi elementi di struttura secondaria consecutivi?",
+  "opts": [
+   "Domini globulari",
+   "Strutture quaternarie",
+   "Ripiegamenti random coil",
+   "Strutture supersecondarie",
+   "Unità protomeriche"
+  ],
+  "ans": 3,
+  "why": "I motivi (strutture supersecondarie) sono due o più elementi di struttura secondaria uniti da connessioni, come il cappio β-α-β; più motivi formano un dominio.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-210",
+  "topic": "d4-eme",
+  "level": "f",
+  "page": "69",
+  "src": "Biochimica I",
+  "q": "Tra quali eliche della mioglobina (e di ciascuna catena dell'emoglobina) è compreso l'eme?",
+  "opts": [
+   "E ed F",
+   "C e D",
+   "A e B",
+   "G e H",
+   "B ed E"
+  ],
+  "ans": 0,
+  "why": "La tasca idrofobica a V che ospita l'eme è delimitata dalle eliche E ed F: sull'elica F c'è l'istidina prossimale F8, sulla E l'istidina distale E7.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-211",
+  "topic": "d4-eme",
+  "level": "l",
+  "page": "70",
+  "src": "Biochimica I",
+  "q": "Quali sostituenti porta la protoporfirina IX sui quattro anelli pirrolici?",
+  "opts": [
+   "4 vinili, 2 metili e 2 propionati",
+   "4 propionati, 2 metili e 2 vinili",
+   "4 metili, 2 vinili e 2 acetati",
+   "4 etili, 2 vinili e 2 propionati",
+   "4 metili, 2 vinili e 2 propionati"
+  ],
+  "ans": 4,
+  "why": "Otto sostituenti: 4 metili, 2 vinili e 2 gruppi propionato (la sbobina li chiama «propionilici»). Possono disporsi in 15 combinazioni; quella dell'eme è la protoporfirina IX.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-213",
+  "topic": "d4-eme",
+  "level": "m",
+  "page": "71",
+  "src": "Biochimica I",
+  "q": "Che cosa distingue l'eme a dall'eme b di emoglobina e mioglobina?",
+  "opts": [
+   "Due legami tioetere con cisteine della proteina",
+   "Il ferro stabilmente bloccato nello stato ferrico",
+   "L'assenza dei due gruppi propionato sugli anelli",
+   "Un atomo di rame al posto del ferro al centro",
+   "Una lunga catena isoprenica legata all'anello"
+  ],
+  "ans": 4,
+  "why": "Nell'eme a un sostituente è sostituito da una catena isoprenica (come nel citocromo a); i legami tioetere con due cisteine sono tipici dell'eme c. Non è nelle sbobine che l'eme a ha anche un gruppo formile al posto di un metile (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-214",
+  "topic": "d4-eme",
+  "level": "h",
+  "page": "72",
+  "src": "Biochimica I",
+  "q": "In una mioglobina mutante l'istidina distale E7 è sostituita da glicina. Che cosa ci si aspetta?",
+  "opts": [
+   "Il CO non si lega più e l'O₂ si lega con affinità molto maggiore",
+   "Il ferro si stacca dall'eme, perché manca il quinto ligando proteico",
+   "Il CO si lega più facilmente e l'O₂ perde il legame a H che lo stabilizza",
+   "La proteina diventa cooperativa e la curva di saturazione è sigmoide",
+   "L'eme si ossida subito, perché la glicina coordina il ferro al posto dell'O₂"
+  ],
+  "ans": 2,
+  "why": "L'His E7 fa un legame a idrogeno con l'O₂ legato e con il suo ingombro sfavorisce il CO, che si legherebbe perpendicolare all'eme. Senza di essa il CO è meno ostacolato e l'O₂ è meno stabilizzato. Il quinto ligando è l'His F8, che resta; un monomero non diventa cooperativo.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-215",
+  "topic": "d4-legame",
+  "level": "f",
+  "page": "76",
+  "src": "Biochimica I",
+  "q": "Come si chiama la conformazione della deossiemoglobina, a bassa affinità per l'O₂?",
+  "opts": [
+   "R (rilassata)",
+   "M (meta)",
+   "F (fetale)",
+   "T (tesa)",
+   "C (carbammino)"
+  ],
+  "ans": 3,
+  "why": "La deossiemoglobina è un tetramero rigido, la forma T, tenuto insieme da ponti salini; la rotazione di circa 15° di α1β1 rispetto ad α2β2 porta alla forma R, ad alta affinità.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-217",
+  "topic": "d4-legame",
+  "level": "m",
+  "page": "75",
+  "src": "Biochimica I",
+  "q": "Perché il primo O₂ si lega all'emoglobina con difficoltà?",
+  "opts": [
+   "Deve spostare il 2,3-BPG, che occupa i siti di legame dell'eme",
+   "Deve rompere i ponti salini che tengono rigida la forma T",
+   "Deve ridurre il ferro, che nella forma T è allo stato ferrico",
+   "Deve competere con il CO, sempre legato alla prima subunità",
+   "Deve aspettare che la CO₂ si stacchi dal ferro di quell'eme"
+  ],
+  "ans": 1,
+  "why": "Il legame del primo O₂ deve indurre un cambio conformazionale nella sua subunità e nei contatti con le altre, rompendo la rete di ponti salini della forma T; le subunità successive legano con affinità maggiore. Il 2,3-BPG sta nella cavità centrale, non sull'eme.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-218",
+  "topic": "d4-legame",
+  "level": "l",
+  "page": "77",
+  "src": "Biochimica I",
+  "q": "Nella forma T, con quali residui della catena α2 forma ponti salini l'Arg141 C-terminale della catena α1?",
+  "opts": [
+   "Asp126 e Lys127",
+   "Asp94 e Lys40",
+   "Lys82 e His143",
+   "Val1 e His2",
+   "Tyr140 e Val93"
+  ],
+  "ans": 0,
+  "why": "La catena laterale dell'Arg141 fa un ponte salino con l'Asp126 e il suo carbossile terminale con la Lys127 di α2; con l'N-terminale di α2 interagisce tramite uno ione cloruro. Asp94 e Lys40 sono i partner dell'His146 delle catene β.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-219",
+  "topic": "d4-legame",
+  "level": "h",
+  "page": "78",
+  "src": "Biochimica I",
+  "q": "Immagina un'emoglobina che non riesce mai a lasciare la forma T. Che cosa succederebbe?",
+  "opts": [
+   "Si saturerebbe nei polmoni ma non cederebbe O₂ ai tessuti periferici",
+   "Avrebbe una curva iperbolica identica a quella della mioglobina",
+   "Sarebbe più cooperativa, perché tutti i ponti salini resterebbero",
+   "Cederebbe tutto l'O₂ già nei polmoni, prima di arrivare ai tessuti",
+   "Nei polmoni si caricherebbe solo in parte e porterebbe poco O₂"
+  ],
+  "ans": 4,
+  "why": "Con tutti i siti a bassa affinità, anche alla pO₂ alveolare la saturazione resterebbe parziale e la quantità di O₂ trasportata sarebbe bassa. Il problema opposto (si carica ma non cede) è quello di un'emoglobina bloccata in R. La cooperatività nasce proprio dalla transizione T → R.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-220",
+  "topic": "d4-modulatori",
+  "level": "f",
+  "page": "82",
+  "src": "Biochimica I",
+  "q": "Da quale intermedio della glicolisi si forma il 2,3-BPG negli eritrociti?",
+  "opts": [
+   "3-Fosfoglicerato",
+   "Fosfoenolpiruvato",
+   "Fruttosio 1,6-bisfosfato",
+   "1,3-Bisfosfoglicerato",
+   "Diidrossiacetone fosfato"
+  ],
+  "ans": 3,
+  "why": "Una mutasi sposta il fosfato dalla posizione 1 alla 2 dell'1,3-bisfosfoglicerato; il 2,3-BPG rientra nella glicolisi solo quando una fosfatasi toglie il fosfato in 2, dando 3-fosfoglicerato.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-221",
+  "topic": "d4-modulatori",
+  "level": "m",
+  "page": "83",
+  "src": "Biochimica I",
+  "q": "Perché il 2,3-BPG si stacca quando l'emoglobina passa alla forma R?",
+  "opts": [
+   "Il ferro dell'eme lo ossida e ne libera i due gruppi fosfato",
+   "Le istidine del sito si deprotonano tutte a pH alcalino",
+   "L'O₂ lo sposta occupando lo stesso sito di legame",
+   "La cavità centrale tra le subunità si restringe e lo espelle",
+   "La CO₂ lo sostituisce legandosi agli stessi residui"
+  ],
+  "ans": 3,
+  "why": "Il 2,3-BPG si lega nel canale centrale della deossiemoglobina; nella transizione T → R il canale si restringe e il 2,3-BPG esce. Per questo il suo legame stabilizza la forma T e abbassa l'affinità per l'O₂.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-222",
+  "topic": "d4-modulatori",
+  "level": "m",
+  "page": "83",
+  "src": "Biochimica I",
+  "q": "Dopo l'aumento del 2,3-BPG, quale adattamento a lungo termine all'alta quota descrive la sbobina?",
+  "opts": [
+   "Più eritropoietina dai reni e più globuli rossi",
+   "Più HbF negli eritrociti e meno HbA",
+   "Più anidrasi carbonica e più bicarbonato nel sangue",
+   "Più metaemoglobina reduttasi e più NADH",
+   "Più HbA2 nel sangue al posto dell'HbA"
+  ],
+  "ans": 0,
+  "why": "Nelle prime ore raddoppia il 2,3-BPG, che sposta la curva a destra; poi il rene produce più eritropoietina, che aumenta la produzione di globuli rossi.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-224",
+  "topic": "d4-modulatori",
+  "level": "h",
+  "page": "83",
+  "src": "Biochimica I",
+  "q": "In una variante dell'emoglobina le Lys82 delle catene β sono sostituite da un residuo neutro. Che cosa ci si aspetta?",
+  "opts": [
+   "Lega più 2,3-BPG: curva a destra e più O₂ ceduto ai tessuti",
+   "Perde l'effetto Bohr, perché la Lys82 è il principale sensore di pH",
+   "Lega meno 2,3-BPG: curva a sinistra e meno O₂ ceduto ai tessuti",
+   "Perde la cooperatività, perché la Lys82 fa i contatti di impaccamento",
+   "Non cambia nulla, perché il 2,3-BPG lega le catene α e non le β"
+  ],
+  "ans": 2,
+  "why": "La Lys82 è una delle cariche positive delle catene β che trattengono il 2,3-BPG: togliendola il legame si indebolisce, la forma T è meno stabilizzata e l'affinità per l'O₂ sale, come nell'HbF. Il sensore di pH principale è l'His146.",
+  "note": "Sbobina di Biochimica I, p. 83: c'è scritto che nel sito del 2,3-BPG sporgono «le estremità amminiche delle catene α con l'istidina in posizione 2». Sono gli N-terminali (Val1) e le His2 delle catene β, insieme a Lys82 e His143 β (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-225",
+  "topic": "d4-hbf",
+  "level": "f",
+  "page": "86",
+  "src": "Biochimica I",
+  "q": "Dove avviene l'eritropoiesi nell'embrione, prima di passare al fegato fetale?",
+  "opts": [
+   "Nel midollo osseo rosso",
+   "Nella milza fetale",
+   "Nel timo embrionale",
+   "Nel sacco vitellino",
+   "Nella placenta materna"
+  ],
+  "ans": 3,
+  "why": "Nell'embrione i globuli rossi si formano nel sacco vitellino, poi nel fegato del feto; il midollo osseo resta la sede dell'eritropoiesi per tutta la vita.",
+  "note": "Sbobina di Biochimica I, p. 86: c'è scritto che il fegato fetale viene sostituito nel terzo trimestre dalla milza e poi dal midollo. In realtà la milza dà solo un contributo minore accanto al fegato, e nel terzo trimestre l'eritropoiesi passa al midollo osseo.",
+  "fixed": false
+ },
+ {
+  "id": "u1203-227",
+  "topic": "d4-hbf",
+  "level": "l",
+  "page": "87",
+  "src": "Biochimica I",
+  "q": "Su quali cromosomi si trovano, nell'ordine, il gene della mioglobina e i geni delle catene α?",
+  "opts": [
+   "16 e 11",
+   "11 e 22",
+   "22 e 16",
+   "22 e 11",
+   "16 e 22"
+  ],
+  "ans": 2,
+  "why": "La mioglobina è sul cromosoma 22; le catene α (e le ζ) sul 16, con 2 geni α per cromosoma (4 in tutto); la β e le simili (ε, γ, δ) sull'11.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-228",
+  "topic": "d4-hbf",
+  "level": "a",
+  "page": "85",
+  "src": "Biochimica I",
+  "q": "Perché un neonato con β-talassemia major in genere sta bene nei primi mesi di vita?",
+  "opts": [
+   "Ha ancora molta HbA2, α2δ2, che sostituisce del tutto l'HbA",
+   "Ha ancora molta Gower-1, ζ2ε2, che resta fino al primo anno",
+   "Le catene α in eccesso formano tetrameri α4 ben funzionanti",
+   "Riceve la mioglobina materna attraverso la placenta",
+   "Ha ancora molta HbF, α2γ2, che non richiede catene β"
+  ],
+  "ans": 4,
+  "why": "L'HbF (α2γ2) prevale fino ai primi mesi e diminuisce mentre sale la sintesi delle catene β: finché c'è HbF il difetto delle β non pesa. Il decorso clinico della talassemia non è nelle sbobine (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-229",
+  "topic": "d4-hbf",
+  "level": "h",
+  "page": "85",
+  "src": "Biochimica I",
+  "q": "Un eritrocita produce poco NADPH. Quale passaggio della difesa antiossidante si inceppa?",
+  "opts": [
+   "La superossido dismutasi non converte più il superossido in H₂O₂",
+   "La metaemoglobina reduttasi resta senza NADPH e il Fe³⁺ si accumula",
+   "La glutatione reduttasi non rigenera il GSH e l'H₂O₂ si accumula",
+   "L'anidrasi carbonica si blocca e il bicarbonato si accumula",
+   "La glutatione perossidasi usa NADPH al posto del GSH e si blocca"
+  ],
+  "ans": 2,
+  "why": "La glutatione reduttasi usa NADPH per riportare GSSG a GSH; senza GSH la glutatione perossidasi non elimina l'H₂O₂, con danno a lipidi di membrana e proteine. La metaemoglobina reduttasi usa NADH. Il deficit di G6PD come causa non è nelle sbobine (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-230",
+  "topic": "d4-hbf",
+  "level": "h",
+  "page": "88",
+  "src": "Biochimica I",
+  "q": "Si scopre una variante dell'emoglobina con un residuo di superficie sostituito, lontano dalla tasca dell'eme e dalle interfacce. Che cosa è più probabile?",
+  "opts": [
+   "Blocca la transizione T → R, come le mutazioni dell'interfaccia α1β2",
+   "Fa perdere l'eme, perché la tasca idrofobica si riempie d'acqua",
+   "Ossida il ferro e causa una metaemoglobinemia congenita con cianosi",
+   "Abolisce l'effetto Bohr, come la sostituzione His146 → Asp delle β",
+   "È silente: la funzione resta normale e la variante non dà malattia"
+  ],
+  "ans": 4,
+  "why": "Delle oltre 500 varianti note molte sono silenti: le sostituzioni senza effetto stanno verso l'esterno, fuori dalle zone di contatto. Quelle patologiche si concentrano nella tasca dell'eme e nelle interfacce, soprattutto α1β2.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-231",
+  "topic": "d13-studio",
+  "level": "f",
+  "page": "230",
+  "src": "Biochimica I",
+  "q": "Perché i coloranti intercalanti usati per vedere il DNA nei gel vanno maneggiati con cautela?",
+  "opts": [
+   "Sono potenziali cancerogeni, perché si inseriscono tra le basi impilate",
+   "Sono forti ossidanti, perché rompono i legami a idrogeno tra le basi",
+   "Sono corrosivi, perché idrolizzano i legami fosfodiestere del DNA",
+   "Sono radioattivi, perché emettono fluorescenza sotto la luce UV",
+   "Sono tossici per il fegato, perché vengono metabolizzati in fenoli"
+  ],
+  "ans": 0,
+  "why": "Sono molecole idrofobiche con anelli aromatici eterociclici che si inseriscono tra le basi impilate: alterano la struttura del DNA e sono potenzialmente cancerogeni. Diventano fluorescenti solo a contatto con il DNA.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-232",
+  "topic": "d13-studio",
+  "level": "a",
+  "page": "230",
+  "src": "Biochimica I",
+  "q": "Che cosa serve, oltre al campione, per misurare la concentrazione di DNA con il fluorimetro?",
+  "opts": [
+   "Il coefficiente di estinzione del DNA a 260 nm e il cammino ottico",
+   "Un bianco senza fluorescenza e standard noti per la retta di taratura",
+   "Un campione di proteine pure, per sottrarre l'assorbanza a 280 nm",
+   "Un gel di agarosio con un marcatore di lunghezza nota per il confronto",
+   "Un'aliquota denaturata al calore, per misurare l'effetto ipercromico"
+  ],
+  "ans": 1,
+  "why": "La fluorimetria richiede un controllo negativo per lo zero e standard a concentrazione nota per costruire la retta di taratura; è circa 1000 volte più sensibile della spettrofotometria e le proteine non interferiscono.",
+  "note": "Sbobina di Biochimica I, p. 230: per la retta di taratura del fluorimetro c'è scritto che «si registra l'assorbimento». Il fluorimetro eccita il campione e misura la fluorescenza emessa, non l'assorbanza (lo dice la stessa sbobina poco dopo).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-233",
+  "topic": "d13-studio",
+  "level": "l",
+  "page": "230",
+  "src": "Biochimica I",
+  "q": "Quale rapporto A260/A280 indica un RNA puro, secondo la sbobina?",
+  "opts": [
+   "Circa 1,6–1,8",
+   "Circa 1,0–1,3",
+   "Circa 2,0–2,3",
+   "Circa 0,5–0,6",
+   "Circa 3,0–3,5"
+  ],
+  "ans": 2,
+  "why": "Per l'RNA il rapporto deve essere almeno 2,0–2,3; per il DNA almeno 1,6 (fino a circa 2). Valori più bassi indicano in genere proteine contaminanti, che assorbono a 280 nm.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-234",
+  "topic": "d13-studio",
+  "level": "a",
+  "page": "229",
+  "src": "Biochimica I",
+  "q": "Perché il DNA a doppia elica assorbe a 260 nm meno di quello denaturato?",
+  "opts": [
+   "I legami a idrogeno tra le basi assorbono la luce al posto loro",
+   "Lo scheletro zucchero-fosfato scherma le basi dalla luce UV",
+   "Nella doppia elica metà delle basi è nascosta nel solco minore",
+   "L'impilamento delle basi nella doppia elica ne riduce l'assorbimento",
+   "Il DNA nativo è superavvolto e quindi espone meno basi alla luce"
+  ],
+  "ans": 3,
+  "why": "Le basi impilate interagiscono tra loro e assorbono meno (ipocromismo); quando la doppia elica si separa l'impilamento si perde e l'assorbanza sale (effetto ipercromico).",
+  "note": "Sbobina di Biochimica I, p. 229: c'è scritto che «nella doppia elica sono le basi azotate impilate ad assorbire la luce UV», come se l'impilamento causasse l'assorbimento. In realtà l'impilamento lo riduce, e con la denaturazione le basi separate assorbono di più (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-235",
+  "topic": "m9-adipochine",
+  "level": "m",
+  "page": "286",
+  "src": "Biochimica II",
+  "q": "Che effetto ha sull'appetito l'α-MSH, derivato dalla POMC dei neuroni del nucleo arcuato?",
+  "opts": [
+   "Lo aumenta, stimolando la produzione di neuropeptide Y",
+   "Lo riduce, perché è un segnale anoressigeno di sazietà",
+   "Lo riduce, bloccando la secrezione pancreatica di insulina",
+   "Lo aumenta, bloccando la secrezione adiposa di leptina",
+   "Nessuno, perché agisce solo sui melanociti della pelle"
+  ],
+  "ans": 1,
+  "why": "Leptina e insulina stimolano i neuroni del nucleo arcuato a produrre POMC; l'α-MSH che ne deriva è un segnale anoressigeno e riduce la fame, mentre il neuropeptide Y la stimola. Il bersaglio dell'α-MSH (recettore MC4R) non è nelle sbobine (Lehninger).",
+  "note": "Sbobina di Biochimica II, p. 286: c'è scritto che «quando stiamo al sole abbiamo anche fame perché l'α-MSH... è un inibitore dell'appetito» (frase contraddittoria) e che i neuroni del nucleo arcuato producono la POMC «nell'ipofisi». L'α-MSH riduce l'appetito, e la POMC che regola la fame è prodotta dai neuroni del nucleo arcuato dell'ipotalamo (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-237",
+  "topic": "m9-adipochine",
+  "level": "a",
+  "page": "287",
+  "src": "Biochimica II",
+  "q": "Quale sequenza descrive la trasduzione del segnale della leptina nell'ipotalamo?",
+  "opts": [
+   "Leptina → recettore 7TM → proteina Gs → AMPc → PKA → CREB nel nucleo",
+   "Leptina → recettore nucleare nel citosol → complesso che lega il DNA",
+   "Leptina → recettore che si autofosforila su Tyr → Ras → MAP chinasi",
+   "Leptina → recettore → Gq → fosfolipasi C → IP₃ → Ca²⁺ → calmodulina",
+   "Leptina → recettore dimero → JAK fosforila Tyr → dimeri di STAT nel nucleo"
+  ],
+  "ans": 4,
+  "why": "Il legame induce la dimerizzazione del recettore; JAK fosforila residui di Tyr del recettore, le STAT legate vengono fosforilate, dimerizzano ed entrano nel nucleo, dove regolano geni come quello della POMC. Il recettore non ha attività chinasica propria.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-238",
+  "topic": "m9-adipochine",
+  "level": "h",
+  "page": "286",
+  "src": "Biochimica II",
+  "q": "Un topo ha il gene della leptina (OB) normale ma il recettore della leptina non funzionante. Che cosa ti aspetti?",
+  "opts": [
+   "Obesità, con leptina nel sangue quasi assente",
+   "Magrezza, con leptina nel sangue molto alta",
+   "Peso normale, perché basta l'insulina sull'arcuato",
+   "Obesità, con leptina nel sangue molto alta",
+   "Magrezza, con neuropeptide Y quasi assente"
+  ],
+  "ans": 3,
+  "why": "Il tessuto adiposo in eccesso produce molta leptina, ma il segnale non viene ricevuto: manca la sazietà, il neuropeptide Y non viene frenato e la termogenesi non si accende, come nel topo ob. Il topo con il recettore mutato (db) non è nelle sbobine (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-240",
+  "topic": "m7-tg",
+  "level": "m",
+  "page": "206",
+  "src": "Biochimica II",
+  "q": "Come si è arrivati a scoprire la gliceroneogenesi?",
+  "opts": [
+   "Misurando il glicerolo nelle urine dopo una dieta priva di carboidrati",
+   "Cercando la glicerolo chinasi nel tessuto adiposo e non trovandola",
+   "Osservando che il fegato non esportava VLDL in assenza di glicerolo",
+   "Studiando pazienti diabetici trattati con dosi alte di cortisolo",
+   "Notando che gli adipociti senza insulina non riesterificavano mai"
+  ],
+  "ans": 1,
+  "why": "Non trovando la glicerolo chinasi nel tessuto adiposo, si è capito che l'adipocita forma il glicerolo 3-fosfato con una via diversa da quella epatica: piruvato → ossalacetato → PEP (PEPCK) → DHAP → glicerolo 3-fosfato.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-241",
+  "topic": "m7-tg",
+  "level": "h",
+  "page": "206",
+  "src": "Biochimica II",
+  "q": "Un paziente assume da mesi alte dosi di cortisolo. Che effetto ti aspetti nel tessuto adiposo, secondo la sbobina?",
+  "opts": [
+   "Più gliceroneogenesi, meno acidi grassi liberi e meno insulino-resistenza",
+   "Meno gluconeogenesi epatica, meno glicemia e meno insulino-resistenza",
+   "Più glicerolo chinasi, più trigliceridi e meno acidi grassi nel sangue",
+   "Meno gliceroneogenesi, più acidi grassi liberi e più insulino-resistenza",
+   "Nessun effetto, perché la PEPCK adiposa non risponde al cortisolo"
+  ],
+  "ans": 3,
+  "why": "Nell'adipocita il cortisolo inibisce la PEPCK (nel fegato la induce): si forma meno glicerolo 3-fosfato, si riesterificano meno acidi grassi e quelli liberi nel sangue aumentano, con più insulino-resistenza.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-242",
+  "topic": "m7-fosfolipidi",
+  "level": "f",
+  "page": "207",
+  "src": "Biochimica II",
+  "q": "Quando l'inositolo si lega al CDP-diacilglicerolo per formare il fosfatidilinositolo, quale nucleotide si libera?",
+  "opts": [
+   "CDP",
+   "CTP",
+   "CMP",
+   "AMP",
+   "UMP"
+  ],
+  "ans": 2,
+  "why": "Il fosfatidato reagisce con il CTP formando CDP-diacilglicerolo; l'inositolo attacca il fosfato legato al diacilglicerolo ed esce il CMP. Lo stesso CMP esce nella sintesi della cardiolipina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-243",
+  "topic": "m7-fosfolipidi",
+  "level": "m",
+  "page": "208",
+  "src": "Biochimica II",
+  "q": "Secondo la sbobina, quale amminoacido è il precursore delle teste etanolammina e colina dei fosfolipidi?",
+  "opts": [
+   "Serina",
+   "Glicina",
+   "Metionina",
+   "Treonina",
+   "Cisteina"
+  ],
+  "ans": 0,
+  "why": "La serina, simile all'etanolammina ma con un carbossile in più, è il precursore di queste teste. Non è nelle sbobine che la fosfatidilserina si decarbossila a fosfatidiletanolammina e questa si metila a fosfatidilcolina, con i metili dalla S-adenosilmetionina (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-244",
+  "topic": "m7-fosfolipidi",
+  "level": "h",
+  "page": "207–208",
+  "src": "Biochimica II",
+  "q": "Un inibitore blocca la fosfatidato fosfatasi. Quali sintesi ne risentono, secondo lo schema della sbobina?",
+  "opts": [
+   "Calano fosfatidilinositolo e cardiolipina; trigliceridi e fosfatidilcolina no",
+   "Calano solo i trigliceridi; i fosfolipidi di membrana restano invariati",
+   "Calano tutti i glicerolipidi, perché il fosfatidato non si forma più",
+   "Calano trigliceridi e fosfatidilcolina; fosfatidilinositolo e cardiolipina no",
+   "Non cala nulla, perché il DAG si forma anche dal CDP-diacilglicerolo"
+  ],
+  "ans": 3,
+  "why": "Il fosfatidato è il bivio: attivato a CDP-diacilglicerolo dà fosfatidilinositolo e cardiolipina; defosforilato a diacilglicerolo dà trigliceridi, fosfatidilcolina, fosfatidiletanolammina e fosfatidilserina. Bloccando la fosfatasi si perde il ramo del DAG, il fosfatidato si forma ancora.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-245",
+  "topic": "m7-chetoni",
+  "level": "f",
+  "page": "190",
+  "src": "Biochimica II",
+  "q": "Quale prodotto della chetogenesi non serve come fonte di energia e viene eliminato con il respiro?",
+  "opts": [
+   "Acetoacetato",
+   "Acetato",
+   "Butirrato",
+   "Acetone",
+   "Malonato"
+  ],
+  "ans": 3,
+  "why": "L'acetone si forma dall'acetoacetato per decarbossilazione (spontanea o dell'acetoacetato decarbossilasi) quando l'acetoacetato è abbondante; è volatile e si espira. Acetoacetato e D-β-idrossibutirrato sono i corpi chetonici usati per energia.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-246",
+  "topic": "m7-chetoni",
+  "level": "m",
+  "page": "191",
+  "src": "Biochimica II",
+  "q": "Arrivato al neurone, che cosa succede per prima cosa al β-idrossibutirrato?",
+  "opts": [
+   "Viene riossidato ad acetoacetato, con formazione di NADH",
+   "Viene attivato dal succinil-CoA a β-idrossibutirril-CoA",
+   "Viene decarbossilato ad acetone, che entra nel ciclo di Krebs",
+   "Viene scisso dalla tiolasi in due molecole di acetil-CoA",
+   "Viene fosforilato dall'ATP e poi avviato verso la glicolisi"
+  ],
+  "ans": 0,
+  "why": "Il β-idrossibutirrato va prima riossidato ad acetoacetato; poi la β-chetoacil-CoA transferasi trasferisce il CoA dal succinil-CoA all'acetoacetato e la tiolasi scinde l'acetoacetil-CoA in due acetil-CoA.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-247",
+  "topic": "m7-chetoni",
+  "level": "a",
+  "page": "190",
+  "src": "Biochimica II",
+  "q": "Quante molecole di acetil-CoA servono, al netto, per formare una molecola di acetoacetato nel fegato?",
+  "opts": [
+   "3, perché tutte e tre restano nello scheletro dell'acetoacetato",
+   "1, perché l'acetoacetato nasce dalla carbossilazione di un acetil-CoA",
+   "2, perché ne entrano tre ma una si libera scindendo l'HMG-CoA",
+   "4, perché due formano l'acetoacetil-CoA e due l'HMG-CoA",
+   "6, perché ne servono due per ogni condensazione e scissione"
+  ],
+  "ans": 2,
+  "why": "Due acetil-CoA formano l'acetoacetil-CoA, un terzo dà l'HMG-CoA; l'HMG-CoA liasi libera acetoacetato e riforma un acetil-CoA. Il bilancio netto è di 2 acetil-CoA per acetoacetato (4 atomi di carbonio).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-248",
+  "topic": "m7-chetoni",
+  "level": "h",
+  "page": "191",
+  "src": "Biochimica II",
+  "q": "Nei primi giorni di digiuno nel sangue aumenta molto più il β-idrossibutirrato dell'acetoacetato. Qual è la spiegazione più coerente?",
+  "opts": [
+   "Il β-idrossibutirrato si forma direttamente dall'HMG-CoA, senza acetoacetato",
+   "L'acetoacetato viene tutto decarbossilato ad acetone ed espirato dal fegato",
+   "Il cervello consuma solo acetoacetato e lascia nel sangue il β-idrossibutirrato",
+   "Il rene riassorbe il β-idrossibutirrato e perde con le urine l'acetoacetato",
+   "Il mitocondrio epatico è ricco di NADH dalla β-ossidazione e riduce l'acetoacetato"
+  ],
+  "ans": 4,
+  "why": "L'acetoacetato viene ridotto a D-β-idrossibutirrato da una reazione che usa NADH, abbondante nel mitocondrio epatico mentre la β-ossidazione è attiva; il cervello usa entrambi, riossidando il β-idrossibutirrato. Il ruolo del rapporto NADH/NAD⁺ non è nelle sbobine (Lehninger).",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-250",
+  "topic": "m8-digestione",
+  "level": "m",
+  "page": "231",
+  "src": "Biochimica II",
+  "q": "Quale ormone stimola il pancreas a secernere il bicarbonato che neutralizza il chimo acido?",
+  "opts": [
+   "Colecistochinina",
+   "Secretina",
+   "Gastrina",
+   "Grelina",
+   "Insulina"
+  ],
+  "ans": 1,
+  "why": "La secretina, liberata dal duodeno quando arriva il chimo acido, stimola il pancreas a secernere bicarbonato, che porta il pH intorno a 8, adatto alle proteasi pancreatiche (non è nelle sbobine, Lehninger).",
+  "note": "Sbobina di Biochimica II, p. 231: c'è scritto che la colecistochinina «favorisce il nuovo pH dell'intestino» e i sali biliari compaiono tra gli ormoni. Il bicarbonato pancreatico è stimolato dalla secretina; la CCK stimola la secrezione degli enzimi pancreatici e la contrazione della colecisti; i sali biliari non sono ormoni (Lehninger).",
+  "fixed": false
+ },
+ {
+  "id": "u1203-251",
+  "topic": "m8-digestione",
+  "level": "a",
+  "page": "232",
+  "src": "Biochimica II",
+  "q": "Secondo la sbobina, quale apporto proteico giornaliero serve a un atleta agonista di 70 kg?",
+  "opts": [
+   "Circa 70–84 g",
+   "Circa 56 g",
+   "Circa 140–175 g",
+   "Circa 35–42 g",
+   "Circa 210 g"
+  ],
+  "ans": 0,
+  "why": "Per l'attività sportiva intensa la sbobina indica 1–1,2 g/kg al giorno, circa il 20% in più degli 0,8 g/kg dell'adulto: 70 × 1–1,2 = 70–84 g. 56 g è il fabbisogno di un adulto sedentario dello stesso peso.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-252",
+  "topic": "m8-digestione",
+  "level": "a",
+  "page": "232",
+  "src": "Biochimica II",
+  "q": "Durante un digiuno, da dove vengono gli amminoacidi usati per la gluconeogenesi?",
+  "opts": [
+   "Da un deposito di amminoacidi liberi accumulato nel fegato",
+   "Dalla demolizione di proteine muscolari come actina e miosina",
+   "Dalle proteine plasmatiche, che fanno da riserva di amminoacidi",
+   "Dagli acidi grassi, che il fegato trasforma per transaminazione",
+   "Dal glicogeno muscolare, che contiene amminoacidi legati"
+  ],
+  "ans": 1,
+  "why": "Non esistono depositi di amminoacidi: le proteine sono tutte strutturali o funzionali. Dopo i pasti gli amminoacidi liberi sono pochissimi; quando servono alla gluconeogenesi si demoliscono proteine muscolari come miosina e actina.",
+  "note": null,
+  "fixed": false
+ },
+ {
+  "id": "u1203-253",
+  "topic": "m8-digestione",
+  "level": "a",
+  "page": "230",
+  "src": "Biochimica II",
+  "q": "Un paziente assume da mesi omeprazolo. Che cosa succede alla digestione delle proteine?",
+  "opts": [
+   "Si blocca del tutto, perché senza HCl non si attiva neanche la tripsina",
+   "Lo stomaco attiva più pepsina, perché la pompa H⁺/K⁺ frena il pepsinogeno",
+   "Le proteine passano intatte nel sangue, perché manca la denaturazione acida",
+   "La gastrina non si forma più e il pancreas smette di secernere proteasi",
+   "Lo stomaco attiva meno pepsina e denatura meno, ma il pancreas completa"
+  ],
+  "ans": 4,
+  "why": "L'omeprazolo inibisce la pompa H⁺/K⁺ della cellula parietale: meno acido significa meno attivazione del pepsinogeno e meno denaturazione. La tripsina però è attivata dall'enteropeptidasi intestinale, e le proteasi pancreatiche a pH circa 8 completano la digestione.",
+  "note": null,
+  "fixed": false
+ },
+ {
   "id": "x1c-01",
   "topic": "m1-catabolismo",
   "level": "a",

@@ -66,8 +66,8 @@ q("m3c-05", T, "m", "92", "Come sono disposti i trasportatori della catena?", [
   "In ordine di potenziale di riduzione crescente, dal NADH (−0,32 V) all'O₂ (+0,81 V)", "In ordine di massa", "In ordine casuale", "In ordine di potenziale decrescente"], 0,
   "Gli elettroni scendono «in discesa» verso l'accettore più affine.")
 q("m3c-06", T, "m", "95", "Da quali fonti il coenzima Q riceve elettroni?", [
-  "Complesso I, complesso II, glicerolo 3-P deidrogenasi della navetta, β-ossidazione", "Solo dal complesso I", "Dal citocromo c", "Dal complesso IV"], 0,
-  "Convoglia gli elettroni di tutti gli enzimi flavinici.")
+  "Complesso I e II, glicerolo 3-P deidrogenasi, β-ossidazione e diidroorotato deidrogenasi", "Solo dal complesso I", "Dal citocromo c", "Dal complesso IV"], 0,
+  "Convoglia gli elettroni degli enzimi flavinici della membrana mitocondriale interna: complesso I, complesso II, glicerolo 3-P deidrogenasi (navetta), acil-CoA deidrogenasi della β-ossidazione (via ETF) e diidroorotato deidrogenasi, l'unico enzima mitocondriale della sintesi delle pirimidine, che ossida il diidroorotato a orotato riducendo l'ubichinone.")
 q("m3c-07", T, "a", "104", "Se blocchi il complesso III con antimicina A, in che stato saranno i trasportatori?", [
   "Ridotti quelli a monte (NADH, complesso I, Q), ossidati quelli a valle (citocromo c, complesso IV)",
   "Tutti ossidati", "Tutti ridotti", "Ossidati a monte, ridotti a valle"], 0,

@@ -232,7 +232,7 @@ NEW = {
                "In ordine di massa molecolare, dal complesso più grande a quello più piccolo",
                "In ordine casuale: gli elettroni passano dove trovano un trasportatore libero",
                "In ordine di potenziale crescente, dal FADH₂ (+0,81 V) all'O₂ (−0,32 V)"],
-    "m3c-06": ["Complesso I, complesso II, glicerolo 3-P deidrogenasi della navetta, β-ossidazione",
+    "m3c-06": ["Complesso I e II, glicerolo 3-P deidrogenasi, β-ossidazione e diidroorotato deidrogenasi",
                "Solo dal complesso I, che è l'unico a ossidare un coenzima ridotto",
                "Dal citocromo c e dal complesso IV, che glieli restituiscono",
                "Dal complesso III e dal complesso IV, in ordine di potenziale",

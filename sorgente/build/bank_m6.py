@@ -6,7 +6,7 @@ q("m6r-01", T, "f", "159", "Quali sono i due prodotti principali della via dei p
   "Il NADPH serve alle biosintesi riduttive e alla difesa antiossidante; il ribosio 5-P ai nucleotidi.")
 q("m6r-02", T, "f", "159", "Dove avviene la via dei pentoso fosfati?", ["Nel citosol", "Nella matrice mitocondriale", "Nel reticolo endoplasmatico", "Nel nucleo"], 0,
   "Come la glicolisi, con cui condivide intermedi.")
-q("m6r-03", T, "f", "160", "Quale enzima catalizza la prima reazione della via?", ["Glucosio 6-fosfato deidrogenasi", "Transchetolasi", "Esochinasi", "6-fosfogluconato deidrogenasi"], 0,
+q("m6r-03", T, "f", "160", "Quale enzima catalizza la prima reazione della via dei pentoso fosfati?", ["Glucosio 6-fosfato deidrogenasi", "Transchetolasi", "Esochinasi", "6-fosfogluconato deidrogenasi"], 0,
   "Ossida il glucosio 6-P a 6-fosfoglucono-δ-lattone, riducendo NADP⁺.")
 q("m6r-04", T, "m", "160–161", "Quanti NADPH produce la fase ossidativa per glucosio 6-fosfato?", ["2", "1", "3", "4"], 0,
   "Uno dalla G6PD, uno dalla 6-fosfogluconato deidrogenasi; si libera anche una CO₂.")

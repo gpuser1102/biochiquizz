@@ -11,7 +11,7 @@
 const FOGLI = {
   Segnalazioni: ['Ricevuta', 'Telefono (codice)', 'ID segnalazione', 'Versione app', 'ID card', 'Argomento', 'Motivo', 'Nota',
     'Domanda', 'Opzioni', 'Risposta giusta (app)', 'Risposta data', 'Modalità', 'Sistema', 'Stato'],
-  Utenti: ['Telefono (codice)', 'Prima visita', 'Ultima visita', 'Giorni attivi', 'Versione app', 'Sistema', 'Installata', 'Minuti di studio', 'Risposte'],
+  Utenti: ['Telefono (codice)', 'Prima visita', 'Ultima visita', 'Giorni attivi', 'Versione app', 'Sistema', 'Installata', 'Minuti di studio', 'Risposte', 'Ultima apertura da app installata'],
   Giorni: ['Giorno', 'Telefoni attivi', 'Nuovi telefoni', 'Minuti di studio', 'Risposte'],
   Argomenti: ['Argomento', 'Risposte', 'Corrette'],
   Tipi: ['Tipo di domanda', 'Risposte', 'Corrette'],
@@ -56,11 +56,13 @@ function registraAccesso_(r) {
   const u = foglio_('Utenti');
   const codici = u.getLastRow() > 1 ? u.getRange(2, 1, u.getLastRow() - 1, 1).getValues().flat().map(String) : [];
   const i = codici.indexOf(dev);
+  // «Installata» resta «sì» dalla prima apertura dalla schermata Home (riaprire il sito dal browser non la azzera);
+  // la colonna 10 dice quando è stata aperta dall'app installata l'ultima volta, così chi la disinstalla esce dal conteggio degli attivi.
   const installata = r.standalone ? 'sì' : 'no';
   let nuovo = false, primoOggi = false;
   if (i === -1) {
     nuovo = primoOggi = true;
-    u.appendRow([dev, ora_(), ora_(), 1, t_(r.version, 20), t_(r.platform, 20), installata]);
+    u.appendRow([dev, ora_(), ora_(), 1, t_(r.version, 20), t_(r.platform, 20), installata, '', '', r.standalone ? ora_() : '']);
   } else {
     const riga = i + 2;
     const ultima = String(u.getRange(riga, 3).getValue()).slice(0, 10);
@@ -69,7 +71,8 @@ function registraAccesso_(r) {
       u.getRange(riga, 4).setValue(Number(u.getRange(riga, 4).getValue() || 0) + 1);
     }
     u.getRange(riga, 3).setValue(ora_());   // giorno e ora dell'ultimo accesso
-    u.getRange(riga, 5, 1, 3).setValues([[t_(r.version, 20), t_(r.platform, 20), installata]]);
+    u.getRange(riga, 5, 1, 2).setValues([[t_(r.version, 20), t_(r.platform, 20)]]);
+    if (r.standalone) { u.getRange(riga, 7).setValue('sì'); u.getRange(riga, 10).setValue(ora_()); }
   }
   // tempo e risposte della sessione (inviati dall'app dalla versione 1.0.7)
   const us = r.usage || {};

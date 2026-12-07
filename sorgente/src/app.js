@@ -66,7 +66,21 @@
   if (S.scopeHint === undefined) S.scopeHint = !!S.welcomed;
   if (S.nudged === undefined) S.nudged = !!S.welcomed;
   // codice casuale del telefono: raggruppa le segnalazioni della stessa persona senza sapere chi è
+  // Su iPhone Safari e l'app installata hanno memorie separate: senza questo, chi installa dopo aver usato il sito risulta come due telefoni.
+  // Nel browser il codice viaggia nell'indirizzo (#d=CODICE.ora); l'app appena installata, ancora senza codice, lo adotta se è di meno di 2 ore fa.
+  const IN_APP = (() => { try { return matchMedia("(display-mode: standalone)").matches || navigator.standalone === true; } catch (e) { return false; } })();
+  if (!S.device && IN_APP) {
+    try {
+      const m = location.hash.match(/(?:^#|&)d=(T-[A-Z0-9]{4,10})\.([0-9a-z]+)/);
+      if (m && Date.now() - parseInt(m[2], 36) < 2 * 3600 * 1000) { S.device = m[1]; S.adopted = true; }
+    } catch (e) { }
+  }
   if (!S.device) S.device = "T-" + Math.random().toString(36).slice(2, 6).toUpperCase() + Math.random().toString(36).slice(2, 4).toUpperCase();
+  const marcaCodice = () => {
+    try { history.replaceState(null, "", location.pathname + location.search + (IN_APP ? "" : "#d=" + S.device + "." + Date.now().toString(36))); } catch (e) { }
+  };
+  marcaCodice();
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") marcaCodice(); });
   const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) { } };
 
   /* ---------------- Argomenti ---------------- */

@@ -47200,16 +47200,16 @@
   "level": "f",
   "page": "appunti 2023/24, p. 24",
   "src": "Biologia molecolare",
-  "q": "Con quale altro termine la sbobina indica la desensibilizzazione di un recettore a sette eliche?",
+  "q": "Un recettore a sette eliche ha ancora l'agonista legato ma non attiva più la proteina G. Con quali due termini la sbobina chiama questo fenomeno?",
   "opts": [
-   "Amplificazione",
-   "Trasduzione",
-   "Adattamento",
-   "Sensibilizzazione",
-   "Dimerizzazione"
+   "Amplificazione o trasduzione",
+   "Internalizzazione o riciclo",
+   "Desensibilizzazione o adattamento",
+   "Sensibilizzazione o potenziamento",
+   "Dimerizzazione o inattivazione"
   ],
   "ans": 2,
-  "why": "Gli appunti parlano di desensibilizzazione «o adattamento»: anche se lo stimolo persiste, il recettore non attiva più la risposta, per fosforilazione della coda C-terminale e internalizzazione.",
+  "why": "Gli appunti parlano di desensibilizzazione «o adattamento»: anche se lo stimolo persiste, il recettore non attiva più la risposta, per fosforilazione della coda C-terminale (PKA, βARK) e legame della β-arrestina. L'internalizzazione è uno dei meccanismi, non il nome del fenomeno. Attenzione: nella lezione sulla vista «adattamento visivo» indica il contrario, cioè il recupero della sensibilità quando la rodopsina si defosforila.",
   "note": null,
   "fixed": false
  },

@@ -275,14 +275,14 @@ q('u1205-125', C, 'f', A(20), "Come viene prodotto il trastuzumab, l'anticorpo m
 # ── Spegnimento e desensibilizzazione dei GPCR ──────────────────────────────
 C = "bm3-spegnimento"
 
-q('u1205-126', C, 'f', A(24), 'Con quale altro termine la sbobina indica la desensibilizzazione di un recettore a sette eliche?', [
-  'Amplificazione',
-  'Trasduzione',
-  'Adattamento',
-  'Sensibilizzazione',
-  'Dimerizzazione',
+q('u1205-126', C, 'f', A(24), "Un recettore a sette eliche ha ancora l'agonista legato ma non attiva più la proteina G. Con quali due termini la sbobina chiama questo fenomeno?", [
+  'Amplificazione o trasduzione',
+  'Internalizzazione o riciclo',
+  'Desensibilizzazione o adattamento',
+  'Sensibilizzazione o potenziamento',
+  'Dimerizzazione o inattivazione',
   ], 2,
-  'Gli appunti parlano di desensibilizzazione «o adattamento»: anche se lo stimolo persiste, il recettore non attiva più la risposta, per fosforilazione della coda C-terminale e internalizzazione.')
+  "Gli appunti parlano di desensibilizzazione «o adattamento»: anche se lo stimolo persiste, il recettore non attiva più la risposta, per fosforilazione della coda C-terminale (PKA, βARK) e legame della β-arrestina. L'internalizzazione è uno dei meccanismi, non il nome del fenomeno. Attenzione: nella lezione sulla vista «adattamento visivo» indica il contrario, cioè il recupero della sensibilità quando la rodopsina si defosforila.")
 
 q('u1205-127', C, 'h', A(25), 'Gli appunti descrivono due chinasi che fosforilano la coda C-terminale del recettore β-adrenergico: la PKA, attivata dal cAMP, e la βARK, richiamata dalle βγ. Che differenza funzionale ne deriva?', [
   "La βARK colpisce i recettori occupati dall'agonista; la PKA, via cAMP, anche quelli non occupati",

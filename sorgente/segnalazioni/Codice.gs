@@ -7,6 +7,11 @@
  *  - Utenti: una riga per telefono (codice casuale anonimo, nessun nome), con giorno e ora di prima e ultima visita
  *  - Giorni: per ogni giorno quanti telefoni hanno aperto l'app, quanti erano nuovi, minuti di studio e risposte
  *  - Argomenti, Tipi: risposte date (e corrette) per argomento e per tipo di domanda
+ *
+ * Pannello: ogni 10 minuti aggiornaPannello() scrive su Google Drive un file di riepilogo piccolo
+ * («Biochiquiz – riepilogo pannello.json») con tutto quello che serve al pannello, così il pannello
+ * non deve leggere il foglio intero (Google Drive ne passerebbe solo un estratto, tagliato).
+ * Da fare una volta sola dopo aver incollato il codice: scegli «installa» in alto e premi Esegui, poi autorizza.
  */
 const FOGLI = {
   Segnalazioni: ['Ricevuta', 'Telefono (codice)', 'ID segnalazione', 'Versione app', 'ID card', 'Argomento', 'Motivo', 'Nota',
@@ -127,4 +132,73 @@ function foglio_(nome) {
     f.getRange(1, 1, 1, FOGLI[nome].length).setValues([FOGLI[nome]]).setFontWeight('bold');
   }
   return f;
+}
+
+
+// ---------- Riepilogo per il pannello ----------
+const RIEPILOGO_ID = '1KkLkejdeaIM-vrO0zPEITfAqSobZ3USR';   // il file su Google Drive che il pannello legge
+
+// Da eseguire una volta a mano: crea l'aggiornamento automatico ogni 10 minuti e scrive subito il riepilogo
+function installa() {
+  ScriptApp.getProjectTriggers().filter(t => t.getHandlerFunction() === 'aggiornaPannello').forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('aggiornaPannello').timeBased().everyMinutes(10).create();
+  aggiornaPannello();
+}
+
+function aggiornaPannello() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const leggi = (nome, ncol) => {
+    const f = ss.getSheetByName(nome);
+    if (!f || f.getLastRow() < 2) return [];
+    return f.getRange(2, 1, f.getLastRow() - 1, ncol).getValues()
+      .map(r => r.map(c => c instanceof Date ? Utilities.formatDate(c, FUSO, 'yyyy-MM-dd HH:mm') : c));
+  };
+  const dati = { segnalazioni: leggi('Segnalazioni', 15), utenti: leggi('Utenti', 10), argomenti: leggi('Argomenti', 3), tipi: leggi('Tipi', 3), giorni: leggi('Giorni', 5) };
+  const adesso = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd HH:mm');
+  DriveApp.getFileById(RIEPILOGO_ID).setContent(JSON.stringify(costruisciRiepilogo_(dati, adesso)));
+}
+
+// Calcoli del riepilogo (le colonne di ogni elenco sono nell'ordine che il pannello si aspetta)
+function costruisciRiepilogo_(d, adesso) {
+  const testo = v => String(v == null ? '' : v).replace(/^'/, '').trim();
+  const num = v => { const n = Number(String(v == null ? '' : v).replace(',', '.')); return isFinite(n) ? Math.round(n * 10) / 10 : 0; };
+  const piene = righe => righe.filter(r => testo(r[0]) !== '');
+  const oggi = adesso.slice(0, 10);
+  const limite = new Date(Date.UTC(+oggi.slice(0, 4), +oggi.slice(5, 7) - 1, +oggi.slice(8, 10) - 14)).toISOString().slice(0, 10);
+
+  const utenti = piene(d.utenti).map(r => [testo(r[0]), testo(r[1]), testo(r[2]), num(r[3]), testo(r[4]), testo(r[5]), testo(r[6]), num(r[7]), num(r[8]), testo(r[9])]);
+  const studenti = utenti.filter(u => u[8] > 0).sort((a, b) => b[8] - a[8]);
+  const minuti = studenti.map(u => u[7]).sort((a, b) => a - b);
+  const mediana = minuti.length ? (minuti.length % 2 ? minuti[(minuti.length - 1) / 2] : (minuti[minuti.length / 2 - 1] + minuti[minuti.length / 2]) / 2) : 0;
+  const tondo = x => Math.round(x * 10) / 10;
+  const sintesi = [
+    utenti.length,
+    utenti.filter(u => u[6] === 'sì').length,
+    studenti.length,
+    studenti.length ? tondo(minuti.reduce((s, x) => s + x, 0) / studenti.length) : 0,
+    tondo(mediana),
+    tondo(utenti.reduce((s, u) => s + u[8], 0)),
+    studenti.filter(u => u[3] >= 2).length,
+    utenti.filter(u => u[6] === 'sì' && (u[9] || u[2]).slice(0, 10) >= limite).length,
+  ];
+  const perGiorno = {};
+  utenti.forEach(u => {
+    const g = u[1].slice(0, 10); if (!g) return;
+    const x = perGiorno[g] = perGiorno[g] || [g, 0, 0, 0];
+    x[1]++; if (u[6] === 'sì') x[2]++; if (u[8] > 0) x[3]++;
+  });
+  return {
+    versione: 1,
+    generato: adesso,
+    schede: {
+      segnalazioni: piene(d.segnalazioni).map(r => r.slice(0, 15).map(testo)),
+      utenti: utenti,
+      uso_argomenti: piene(d.argomenti).map(r => [testo(r[0]), num(r[1]), num(r[2])]),
+      uso_tipi: piene(d.tipi).map(r => [testo(r[0]), num(r[1]), num(r[2])]),
+      giorni: piene(d.giorni).map(r => [testo(r[0]).slice(0, 10), num(r[1]), num(r[2]), num(r[3]), num(r[4])]).sort((a, b) => a[0] < b[0] ? -1 : 1),
+      sintesi: [sintesi],
+      installazioni: Object.keys(perGiorno).sort().map(g => perGiorno[g]),
+      studenti: studenti.map(u => [u[0], u[8], u[7], u[3]]),
+    },
+  };
 }

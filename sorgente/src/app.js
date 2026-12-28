@@ -212,8 +212,12 @@
     if (d < 30) return d === 1 ? "domani" : `${d} g`;
     return `${(d / 30).toFixed(d < 300 ? 1 : 0).replace(".", ",")} mesi`;
   };
-  let shown = 0, recent = [], extraMode = false, doneShown = false;
+  let shown = 0, recent = [], extraMode = false, extraLeft = 0, doneShown = false;
   const newToday = () => ((S.days[today()] || {}).new || 0) + pendingNew.size;
+  // limite di card nuove di oggi: quello scelto in Altro più quelle chieste in più da «Altre domande nuove»
+  const newLimit = () => S.newPerDay + ((S.days[today()] || {}).more || 0);
+  const isUnseen = c => !pendingNew.has(c.id) && (!S.cards[c.id] || S.cards[c.id].type === "new");
+  const EXTRA_ROUND = 20; // il ripasso extra va a giri: poi si torna alla schermata di fine, dove si può passare alle domande nuove
   function pickNext() {
     const pool = eligible(); if (!pool.length) return null;
     const now = Date.now();
@@ -225,8 +229,8 @@
     if (l.length) return { c: l[0] };
     const rv = pool.filter(c => fresh(c) && st(c) && st(c).type === "review" && st(c).due <= now).sort(byDue);
     if (rv.length) return { c: rv[0] };
-    if (newToday() < S.newPerDay) {
-      let nw = pool.filter(c => fresh(c) && !pendingNew.has(c.id) && (!st(c) || st(c).type === "new"));
+    if (newToday() < newLimit()) {
+      let nw = pool.filter(c => fresh(c) && isUnseen(c));
       if (!isHard()) {
         const minLv = Math.min(...nw.map(c => LEVELS.indexOf(c.level)));
         nw = nw.filter(c => LEVELS.indexOf(c.level) === minLv);
@@ -235,6 +239,7 @@
     }
     l = pool.filter(c => fresh(c) && learning(c) && st(c).due <= now + CFG.learnAhead).sort(byDue);
     if (l.length) return { c: l[0] };
+    if (extraMode && extraLeft-- <= 0) extraMode = false;
     if (extraMode) {
       // ripasso extra: più probabili le card con facilità bassa o molti errori
       const list = pool.filter(c => fresh(c) && st(c));
@@ -800,14 +805,22 @@
     const pool = eligible();
     const next = pool.map(c => S.cards[c.id]).filter(Boolean).filter(x => x.type !== "new").map(x => x.due).sort((a, b) => a - b)[0];
     const d = S.days[today()] || { n: 0, ok: 0 };
-    const extraBtn = h("button", { class: "btn btn-ghost", type: "button" }, "Ripasso extra");
-    extraBtn.addEventListener("click", () => { extraMode = true; doneShown = false; extraBtn.disabled = true; if (appendSlide()) setTimeout(() => feed().scrollBy({ top: feed().clientHeight, behavior: "smooth" }), 50); });
+    const goOn = () => { doneShown = false; moreBtn.disabled = extraBtn.disabled = true; if (appendSlide()) setTimeout(() => feed().scrollBy({ top: feed().clientHeight, behavior: "smooth" }), 50); };
+    // domande mai viste ancora disponibili: si può andare avanti con quelle, non solo ripetere le stesse
+    const nMore = Math.min(S.newPerDay, pool.filter(isUnseen).length);
+    const moreBtn = h("button", { class: "btn btn-primary", type: "button" }, nMore === 1 ? "Un'altra domanda nuova" : `Altre ${nMore} domande nuove`);
+    moreBtn.addEventListener("click", () => {
+      const t = today(), day = S.days[t] = S.days[t] || { n: 0, ok: 0, new: 0 };
+      day.more = Math.max(0, newToday() - S.newPerDay) + nMore; extraMode = false; save(); goOn();
+    });
+    const extraBtn = h("button", { class: "btn btn-ghost", type: "button" }, "Ripeti quelle già viste");
+    extraBtn.addEventListener("click", () => { extraMode = true; extraLeft = EXTRA_ROUND; goOn(); });
     return h("article", { class: "card done-card" }, h("div", { class: "card-body", style: "justify-content:center;align-items:center;text-align:center" },
       h("div", { class: "tile t-sage", style: "width:56px;height:56px;border-radius:18px" }, svgIcon("check")),
       h("h2", { class: "q" }, "Per oggi hai finito"),
       h("p", { class: "lead" }, `${d.n} risposte oggi, ${d.n ? Math.round(d.ok / d.n * 100) : 0}% giuste. ` + (next ? `Prossimo ripasso: tra ${fmtIvl(next - Date.now())}.` : "")),
-      h("p", { class: "lead", style: "font-size:13px" }, `Card nuove: ${Math.min(newToday(), S.newPerDay)}/${S.newPerDay} oggi. Il limite si cambia in Altro.`),
-      extraBtn));
+      h("p", { class: "lead", style: "font-size:13px" }, `Card nuove: ${Math.min(newToday(), newLimit())}/${newLimit()} oggi. Il limite si cambia in Altro.`),
+      nMore ? moreBtn : null, extraBtn));
   }
   function appendSlide() {
     const pick = pickNext(); if (!pick) return false;
@@ -1105,7 +1118,7 @@
     root.append(h("h1", { class: "h1" }, "Statistiche"), h("p", { class: "lead" }, "Salvate solo su questo telefono."),
       h("div", { class: "stats-grid" },
         h("div", { class: "stat" }, h("div", { class: "num" }, String(dueToday)), h("div", { class: "lbl" }, "da ripassare oggi")),
-        h("div", { class: "stat" }, h("div", { class: "num" }, `${Math.min(nd, S.newPerDay)}/${S.newPerDay}`), h("div", { class: "lbl" }, "nuove oggi")),
+        h("div", { class: "stat" }, h("div", { class: "num" }, `${Math.min(nd, newLimit())}/${newLimit()}`), h("div", { class: "lbl" }, "nuove oggi")),
         h("div", { class: "stat" }, h("div", { class: "num" }, String(streak)), h("div", { class: "lbl" }, streak === 1 ? "giorno di fila" : "giorni di fila")),
         h("div", { class: "stat" }, h("div", { class: "num" }, String(tot)), h("div", { class: "lbl" }, "risposte in tutto")),
         h("div", { class: "stat" }, h("div", { class: "num" }, tot ? Math.round(ok / tot * 100) + "%" : "–"), h("div", { class: "lbl" }, "corrette")),
